@@ -1,0 +1,8 @@
+{
+  "n_variants": 2250,
+  "elapsed_sec": 2284.7549965381622,
+  "theta_ref": 0.7109375,
+  "gate2a_replay_dh": 0.0,
+  "gate2a_replay_dl": 0.0,
+  "gpu": "NVIDIA A100-SXM4-40GB"
+}

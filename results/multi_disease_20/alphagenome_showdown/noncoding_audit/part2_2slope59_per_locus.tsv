@@ -1,0 +1,591 @@
+grp	prior	locus_id	disease	tau_nc	tau_cd	delta_elbo
+A	20B 61M M4 Ratio	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	0.5	0.5	-1.5478524554055184
+A	20B 61M M4 Ratio	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	0.5	0.5	-0.44428308092756197
+A	20B 61M M4 Ratio	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	0.5	0.5	-0.5802578808506951
+A	20B 61M M4 Ratio	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	0.5	0.5	2.3395794764219318
+A	20B 61M M4 Ratio	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	0.5	0.5	4.489712777110981
+A	20B 61M M4 Ratio	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	0.5	0.5	-0.028461267123930156
+A	20B 61M M4 Ratio	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	0.5	0.5	-0.2991238144459203
+A	20B 61M M4 Ratio	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	0.5	0.5	0.6521917385980487
+A	20B 61M M4 Ratio	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	0.5	0.5	0.6739804695826024
+A	20B 61M M4 Ratio	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	0.5	0.5	1.7374519840232097
+A	20B 61M M4 Ratio	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	0.5	0.5	-0.14599568833364174
+A	20B 61M M4 Ratio	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	0.5	0.5	-0.11623486610187683
+A	20B 61M M4 Ratio	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	0.15	0.6	-2.727808191499207
+A	20B 61M M4 Ratio	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	0.15	0.6	0.0026609346095938236
+A	20B 61M M4 Ratio	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	0.15	0.6	0.2891949313125224
+A	20B 61M M4 Ratio	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	0.15	0.6	-0.6426458469795762
+A	20B 61M M4 Ratio	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	0.15	0.6	-0.08725141795002855
+A	20B 61M M4 Ratio	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	0.15	0.6	-0.11696041567483917
+A	20B 61M M4 Ratio	Major_Depression_L1_chr18_53226k	Major_Depression	0.15	0.6	-0.018024429155047983
+A	20B 61M M4 Ratio	Major_Depression_L2_chr18_37666k	Major_Depression	0.15	0.6	0.03904448891989887
+A	20B 61M M4 Ratio	Major_Depression_L3_chr4_139925k	Major_Depression	0.15	0.6	-0.05443593784002587
+A	20B 61M M4 Ratio	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	0.15	0.6	-0.4952062833472155
+A	20B 61M M4 Ratio	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	0.15	0.6	-0.06604810676071793
+A	20B 61M M4 Ratio	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	0.15	0.6	-0.2034460967988707
+A	20B 61M M4 Ratio	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	0.5	0.5	1.5093172424240038
+A	20B 61M M4 Ratio	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	0.5	0.5	0.8724554611835629
+A	20B 61M M4 Ratio	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	0.5	0.5	-0.1300640085246414
+A	20B 61M M4 Ratio	Migraine_L1_chr12_57133k	Migraine	0.5	0.5	0.14554458379279822
+A	20B 61M M4 Ratio	Migraine_L2_chr6_96611k	Migraine	0.5	0.5	-0.030280792503617704
+A	20B 61M M4 Ratio	Migraine_L3_chr12_4416k	Migraine	0.5	0.5	-0.13139946770388633
+A	20B 61M M4 Ratio	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	0.5	0.5	0.29345092782750726
+A	20B 61M M4 Ratio	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	0.5	0.5	2.2944989446550608
+A	20B 61M M4 Ratio	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	0.5	0.5	0.13887681998312473
+A	20B 61M M4 Ratio	Gout_Urate_L2_chr4_88124k	Gout_Urate	0.5	0.5	-0.8200077569636051
+A	20B 61M M4 Ratio	Gout_Urate_L3_chr2_27508k	Gout_Urate	0.5	0.5	0.8853110919881146
+A	20B 61M M4 Ratio	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	0.5	0.5	0.40790394274517894
+A	20B 61M M4 Ratio	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	0.5	0.5	0.26514300238341093
+A	20B 61M M4 Ratio	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	0.5	0.5	3.990308020496741
+A	20B 61M M4 Ratio	Hypertension_L1_chr10_114045k	Hypertension	0.5	0.5	1.4955804636701941
+A	20B 61M M4 Ratio	Hypertension_L2_chr4_155718k	Hypertension	0.5	0.5	-0.43295582360588014
+A	20B 61M M4 Ratio	Hypertension_L3_chr2_26691k	Hypertension	0.5	0.5	-0.6716906724032015
+A	20B 61M M4 Ratio	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	0.5	0.5	0.28305730840656906
+A	20B 61M M4 Ratio	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	0.5	0.5	-0.12253733142279088
+A	20B 61M M4 Ratio	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	0.5	0.5	-0.03974127897527069
+A	20B 61M M4 Ratio	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	0.5	0.5	0.3339525273768231
+A	20B 61M M4 Ratio	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	0.5	0.5	0.1772075300104916
+A	20B 61M M4 Ratio	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	0.5	0.5	0.27759984822478145
+A	20B 61M M4 Ratio	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	0.5	0.5	-0.9848780805477872
+A	20B 61M M4 Ratio	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	0.5	0.5	-0.46676877184654586
+A	20B 61M M4 Ratio	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	0.5	0.5	0.10359162106760778
+A	20B 61M M4 Ratio	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	0.5	0.5	0.2895074845800991
+A	20B 61M M4 Ratio	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	0.5	0.5	-0.1571390486060409
+A	20B 61M M4 Ratio	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	0.5	0.5	0.17893869368708692
+A	20B 61M M4 Ratio	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	0.5	0.5	-0.5088710845448077
+A	20B 61M M4 Ratio	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	0.5	0.5	0.1057786145247519
+A	20B 61M M4 Ratio	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	0.5	0.5	1.6126602647127584
+A	20B 61M M4 Ratio	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	0.5	0.5	-0.01885826454963535
+A	20B 61M M4 Ratio	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	0.5	0.5	0.01310415705665946
+A	20B 61M M4 Ratio	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	0.5	0.5	1.6884113382548094
+A	20B 61M PhyloP>0.3 Share	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	0.5	0.5	-1.6883453867631033
+A	20B 61M PhyloP>0.3 Share	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	0.5	0.5	-0.3127359361969866
+A	20B 61M PhyloP>0.3 Share	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	0.5	0.5	-0.4857730363146402
+A	20B 61M PhyloP>0.3 Share	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	0.5	0.5	0.6910594083892647
+A	20B 61M PhyloP>0.3 Share	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	0.5	0.5	5.034917682554806
+A	20B 61M PhyloP>0.3 Share	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	0.5	0.5	-0.014364888978889212
+A	20B 61M PhyloP>0.3 Share	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	0.5	0.5	-0.5756842154078186
+A	20B 61M PhyloP>0.3 Share	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	0.5	0.5	0.20497048704419285
+A	20B 61M PhyloP>0.3 Share	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	0.5	0.5	1.020060227252543
+A	20B 61M PhyloP>0.3 Share	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	0.5	0.5	2.091971316578565
+A	20B 61M PhyloP>0.3 Share	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	0.5	0.5	-0.14930342127627227
+A	20B 61M PhyloP>0.3 Share	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	0.5	0.5	-0.1048664045665646
+A	20B 61M PhyloP>0.3 Share	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	0.15	0.6	-3.258717738513951
+A	20B 61M PhyloP>0.3 Share	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	0.15	0.6	-0.029834237873728853
+A	20B 61M PhyloP>0.3 Share	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	0.15	0.6	0.19190360041102394
+A	20B 61M PhyloP>0.3 Share	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	0.15	0.6	-1.4803416306822328
+A	20B 61M PhyloP>0.3 Share	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	0.15	0.6	-0.06913311363314278
+A	20B 61M PhyloP>0.3 Share	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	0.15	0.6	-0.1596786387381144
+A	20B 61M PhyloP>0.3 Share	Major_Depression_L1_chr18_53226k	Major_Depression	0.15	0.6	-0.01820946956286207
+A	20B 61M PhyloP>0.3 Share	Major_Depression_L2_chr18_37666k	Major_Depression	0.15	0.6	0.03006372624076903
+A	20B 61M PhyloP>0.3 Share	Major_Depression_L3_chr4_139925k	Major_Depression	0.15	0.6	-0.0021850180346518755
+A	20B 61M PhyloP>0.3 Share	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	0.15	0.6	-0.6311773623456247
+A	20B 61M PhyloP>0.3 Share	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	0.15	0.6	-0.04937161778798327
+A	20B 61M PhyloP>0.3 Share	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	0.15	0.6	0.018335007946006954
+A	20B 61M PhyloP>0.3 Share	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	0.5	0.5	1.4931121931876987
+A	20B 61M PhyloP>0.3 Share	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	0.5	0.5	0.43825064273551106
+A	20B 61M PhyloP>0.3 Share	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	0.5	0.5	-0.10887130454648286
+A	20B 61M PhyloP>0.3 Share	Migraine_L1_chr12_57133k	Migraine	0.5	0.5	-0.2961553812492639
+A	20B 61M PhyloP>0.3 Share	Migraine_L2_chr6_96611k	Migraine	0.5	0.5	-0.056856582406908274
+A	20B 61M PhyloP>0.3 Share	Migraine_L3_chr12_4416k	Migraine	0.5	0.5	-0.037582250661216676
+A	20B 61M PhyloP>0.3 Share	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	0.5	0.5	0.024065073346719146
+A	20B 61M PhyloP>0.3 Share	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	0.5	0.5	2.4714871286414564
+A	20B 61M PhyloP>0.3 Share	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	0.5	0.5	0.2253765994682908
+A	20B 61M PhyloP>0.3 Share	Gout_Urate_L2_chr4_88124k	Gout_Urate	0.5	0.5	-0.2978766857413575
+A	20B 61M PhyloP>0.3 Share	Gout_Urate_L3_chr2_27508k	Gout_Urate	0.5	0.5	1.469867645035265
+A	20B 61M PhyloP>0.3 Share	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	0.5	0.5	-0.27339331211987883
+A	20B 61M PhyloP>0.3 Share	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	0.5	0.5	0.6139081970322877
+A	20B 61M PhyloP>0.3 Share	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	0.5	0.5	3.6271630285773426
+A	20B 61M PhyloP>0.3 Share	Hypertension_L1_chr10_114045k	Hypertension	0.5	0.5	1.291927220649086
+A	20B 61M PhyloP>0.3 Share	Hypertension_L2_chr4_155718k	Hypertension	0.5	0.5	-0.29076122562400997
+A	20B 61M PhyloP>0.3 Share	Hypertension_L3_chr2_26691k	Hypertension	0.5	0.5	-0.42406233435031027
+A	20B 61M PhyloP>0.3 Share	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	0.5	0.5	0.4227311055874452
+A	20B 61M PhyloP>0.3 Share	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	0.5	0.5	-0.018382025649771094
+A	20B 61M PhyloP>0.3 Share	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	0.5	0.5	-0.15347001212649047
+A	20B 61M PhyloP>0.3 Share	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	0.5	0.5	0.1339804130839184
+A	20B 61M PhyloP>0.3 Share	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	0.5	0.5	-0.12737284146714956
+A	20B 61M PhyloP>0.3 Share	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	0.5	0.5	0.1529740443220362
+A	20B 61M PhyloP>0.3 Share	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	0.5	0.5	-0.35414014413254336
+A	20B 61M PhyloP>0.3 Share	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	0.5	0.5	-0.11785850845626555
+A	20B 61M PhyloP>0.3 Share	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	0.5	0.5	0.08068883343366906
+A	20B 61M PhyloP>0.3 Share	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	0.5	0.5	0.3509277833509259
+A	20B 61M PhyloP>0.3 Share	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	0.5	0.5	-0.07646265400398988
+A	20B 61M PhyloP>0.3 Share	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	0.5	0.5	0.07530639053584309
+A	20B 61M PhyloP>0.3 Share	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	0.5	0.5	-0.3556033418281004
+A	20B 61M PhyloP>0.3 Share	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	0.5	0.5	0.14847336639650166
+A	20B 61M PhyloP>0.3 Share	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	0.5	0.5	1.8233141396194696
+A	20B 61M PhyloP>0.3 Share	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	0.5	0.5	-0.005783031461760402
+A	20B 61M PhyloP>0.3 Share	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	0.5	0.5	-0.044897021376527846
+A	20B 61M PhyloP>0.3 Share	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	0.5	0.5	1.7781600615708157
+A	20B 61M M4 Cons-Sharp Loss (log)	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	0.3	0.6	-1.3167057075770572
+A	20B 61M M4 Cons-Sharp Loss (log)	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	0.3	0.6	0.10000875766854733
+A	20B 61M M4 Cons-Sharp Loss (log)	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	0.3	0.6	-0.1456321285222657
+A	20B 61M M4 Cons-Sharp Loss (log)	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	0.3	0.6	-0.33929111014003865
+A	20B 61M M4 Cons-Sharp Loss (log)	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	0.3	0.6	4.517191411112435
+A	20B 61M M4 Cons-Sharp Loss (log)	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	0.3	0.6	-0.004610332223819569
+A	20B 61M M4 Cons-Sharp Loss (log)	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	0.3	0.6	-0.34223250776994973
+A	20B 61M M4 Cons-Sharp Loss (log)	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	0.3	0.6	0.5043002753518522
+A	20B 61M M4 Cons-Sharp Loss (log)	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	0.3	0.6	0.7807108734268695
+A	20B 61M M4 Cons-Sharp Loss (log)	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	0.3	0.6	1.8576525016105734
+A	20B 61M M4 Cons-Sharp Loss (log)	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	0.3	0.6	0.08612890794756822
+A	20B 61M M4 Cons-Sharp Loss (log)	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	0.3	0.6	-0.08357747929403558
+A	20B 61M M4 Cons-Sharp Loss (log)	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	0.5	0.75	-1.7609123813017504
+A	20B 61M M4 Cons-Sharp Loss (log)	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	0.5	0.75	-0.11406792302295798
+A	20B 61M M4 Cons-Sharp Loss (log)	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	0.5	0.75	0.1588377084772219
+A	20B 61M M4 Cons-Sharp Loss (log)	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	0.5	0.75	-0.4910281268385006
+A	20B 61M M4 Cons-Sharp Loss (log)	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	0.5	0.75	-0.16372929624048993
+A	20B 61M M4 Cons-Sharp Loss (log)	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	0.5	0.75	-0.05833696162153501
+A	20B 61M M4 Cons-Sharp Loss (log)	Major_Depression_L1_chr18_53226k	Major_Depression	0.5	0.75	-0.06872346962336451
+A	20B 61M M4 Cons-Sharp Loss (log)	Major_Depression_L2_chr18_37666k	Major_Depression	0.5	0.75	-0.0515242381952703
+A	20B 61M M4 Cons-Sharp Loss (log)	Major_Depression_L3_chr4_139925k	Major_Depression	0.5	0.75	0.1321720277192071
+A	20B 61M M4 Cons-Sharp Loss (log)	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	0.5	0.75	-0.551250311662443
+A	20B 61M M4 Cons-Sharp Loss (log)	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	0.5	0.75	-0.5278729097917676
+A	20B 61M M4 Cons-Sharp Loss (log)	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	0.5	0.75	-0.2888080438133329
+A	20B 61M M4 Cons-Sharp Loss (log)	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	0.5	0.75	2.2446115975035354
+A	20B 61M M4 Cons-Sharp Loss (log)	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	0.5	0.75	-0.23087378521449864
+A	20B 61M M4 Cons-Sharp Loss (log)	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	0.5	0.75	-0.2777049435535446
+A	20B 61M M4 Cons-Sharp Loss (log)	Migraine_L1_chr12_57133k	Migraine	0.5	0.75	-0.5050919711356983
+A	20B 61M M4 Cons-Sharp Loss (log)	Migraine_L2_chr6_96611k	Migraine	0.5	0.75	0.09630220325198025
+A	20B 61M M4 Cons-Sharp Loss (log)	Migraine_L3_chr12_4416k	Migraine	0.5	0.75	-0.08952111378312111
+A	20B 61M M4 Cons-Sharp Loss (log)	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	0.5	0.75	0.5357974991202354
+A	20B 61M M4 Cons-Sharp Loss (log)	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	0.5	0.75	1.7085162494331598
+A	20B 61M M4 Cons-Sharp Loss (log)	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	0.5	0.75	0.6186979445628822
+A	20B 61M M4 Cons-Sharp Loss (log)	Gout_Urate_L2_chr4_88124k	Gout_Urate	0.5	0.75	-0.8043142977403477
+A	20B 61M M4 Cons-Sharp Loss (log)	Gout_Urate_L3_chr2_27508k	Gout_Urate	0.5	0.75	1.73327955629793
+A	20B 61M M4 Cons-Sharp Loss (log)	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	0.5	0.75	-0.5338803335325792
+A	20B 61M M4 Cons-Sharp Loss (log)	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	0.5	0.75	0.5602581416023895
+A	20B 61M M4 Cons-Sharp Loss (log)	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	0.5	0.75	3.224138442776166
+A	20B 61M M4 Cons-Sharp Loss (log)	Hypertension_L1_chr10_114045k	Hypertension	0.5	0.75	0.8978459086501971
+A	20B 61M M4 Cons-Sharp Loss (log)	Hypertension_L2_chr4_155718k	Hypertension	0.5	0.75	-0.17358402092941105
+A	20B 61M M4 Cons-Sharp Loss (log)	Hypertension_L3_chr2_26691k	Hypertension	0.5	0.75	-0.29152498370967805
+A	20B 61M M4 Cons-Sharp Loss (log)	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	0.5	0.75	0.5390731821535155
+A	20B 61M M4 Cons-Sharp Loss (log)	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	0.5	0.75	0.11305629380512983
+A	20B 61M M4 Cons-Sharp Loss (log)	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	0.5	0.75	-0.2383291006553918
+A	20B 61M M4 Cons-Sharp Loss (log)	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	0.5	0.75	-0.02915378042962402
+A	20B 61M M4 Cons-Sharp Loss (log)	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	0.5	0.75	-0.015949831693433225
+A	20B 61M M4 Cons-Sharp Loss (log)	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	0.5	0.75	0.19929854478687048
+A	20B 61M M4 Cons-Sharp Loss (log)	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	0.15	0.6	-0.06806286994833499
+A	20B 61M M4 Cons-Sharp Loss (log)	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	0.15	0.6	0.052801737328991294
+A	20B 61M M4 Cons-Sharp Loss (log)	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	0.15	0.6	0.0287943608709611
+A	20B 61M M4 Cons-Sharp Loss (log)	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	0.15	0.6	-0.02733580493804766
+A	20B 61M M4 Cons-Sharp Loss (log)	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	0.15	0.6	0.15561656869977014
+A	20B 61M M4 Cons-Sharp Loss (log)	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	0.15	0.6	0.015779942717927042
+A	20B 61M M4 Cons-Sharp Loss (log)	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	0.15	0.6	-0.04090465256012976
+A	20B 61M M4 Cons-Sharp Loss (log)	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	0.15	0.6	0.12246915278956294
+A	20B 61M M4 Cons-Sharp Loss (log)	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	0.15	0.6	1.724374362733215
+A	20B 61M M4 Cons-Sharp Loss (log)	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	0.15	0.6	-0.027480827644467354
+A	20B 61M M4 Cons-Sharp Loss (log)	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	0.15	0.6	-0.014448153786361217
+A	20B 61M M4 Cons-Sharp Loss (log)	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	0.15	0.6	1.8708251054631546
+A	20B 61M DHS Share (0-cons)	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	0.5	1.0	-0.35874326509656385
+A	20B 61M DHS Share (0-cons)	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	0.5	1.0	0.17314737156266347
+A	20B 61M DHS Share (0-cons)	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	0.5	1.0	-0.4365855389623903
+A	20B 61M DHS Share (0-cons)	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	0.5	1.0	-0.4311343968147412
+A	20B 61M DHS Share (0-cons)	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	0.5	1.0	2.961583026772132
+A	20B 61M DHS Share (0-cons)	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	0.5	1.0	0.006048200943041593
+A	20B 61M DHS Share (0-cons)	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	0.5	1.0	-0.30662845983169973
+A	20B 61M DHS Share (0-cons)	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	0.5	1.0	0.1979925751220435
+A	20B 61M DHS Share (0-cons)	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	0.5	1.0	-1.273622970446013
+A	20B 61M DHS Share (0-cons)	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	0.5	1.0	-0.003873548652336467
+A	20B 61M DHS Share (0-cons)	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	0.5	1.0	-0.3356474032480037
+A	20B 61M DHS Share (0-cons)	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	0.5	1.0	-0.018382334521447774
+A	20B 61M DHS Share (0-cons)	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	0.15	1.0	-0.16357800512196263
+A	20B 61M DHS Share (0-cons)	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	0.15	1.0	-0.014847015881969128
+A	20B 61M DHS Share (0-cons)	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	0.15	1.0	0.04165215281682322
+A	20B 61M DHS Share (0-cons)	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	0.15	1.0	0.6395705243921839
+A	20B 61M DHS Share (0-cons)	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	0.15	1.0	-0.00041510723531246185
+A	20B 61M DHS Share (0-cons)	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	0.15	1.0	-0.016201662889216095
+A	20B 61M DHS Share (0-cons)	Major_Depression_L1_chr18_53226k	Major_Depression	0.15	1.0	0.017347067478112876
+A	20B 61M DHS Share (0-cons)	Major_Depression_L2_chr18_37666k	Major_Depression	0.15	1.0	0.04589548928197473
+A	20B 61M DHS Share (0-cons)	Major_Depression_L3_chr4_139925k	Major_Depression	0.15	1.0	-0.0007296346011571586
+A	20B 61M DHS Share (0-cons)	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	0.15	1.0	-0.09229353279806674
+A	20B 61M DHS Share (0-cons)	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	0.15	1.0	-0.05318552430253476
+A	20B 61M DHS Share (0-cons)	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	0.15	1.0	-0.14925118861719966
+A	20B 61M DHS Share (0-cons)	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	0.0	1.0	0.4248129795305431
+A	20B 61M DHS Share (0-cons)	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	0.0	1.0	0.0
+A	20B 61M DHS Share (0-cons)	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	0.0	1.0	0.0
+A	20B 61M DHS Share (0-cons)	Migraine_L1_chr12_57133k	Migraine	0.0	1.0	0.0
+A	20B 61M DHS Share (0-cons)	Migraine_L2_chr6_96611k	Migraine	0.0	1.0	0.016271721804514527
+A	20B 61M DHS Share (0-cons)	Migraine_L3_chr12_4416k	Migraine	0.0	1.0	0.0
+A	20B 61M DHS Share (0-cons)	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	0.0	1.0	0.0
+A	20B 61M DHS Share (0-cons)	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	0.0	1.0	0.0
+A	20B 61M DHS Share (0-cons)	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	0.0	1.0	0.0
+A	20B 61M DHS Share (0-cons)	Gout_Urate_L2_chr4_88124k	Gout_Urate	0.0	1.0	0.0046923167537897825
+A	20B 61M DHS Share (0-cons)	Gout_Urate_L3_chr2_27508k	Gout_Urate	0.0	1.0	0.9979134386521764
+A	20B 61M DHS Share (0-cons)	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	0.15	1.0	0.0623032950097695
+A	20B 61M DHS Share (0-cons)	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	0.15	1.0	-0.1410214506322518
+A	20B 61M DHS Share (0-cons)	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	0.15	1.0	2.681023820885457
+A	20B 61M DHS Share (0-cons)	Hypertension_L1_chr10_114045k	Hypertension	0.15	1.0	0.826085107633844
+A	20B 61M DHS Share (0-cons)	Hypertension_L2_chr4_155718k	Hypertension	0.15	1.0	0.04705436830408871
+A	20B 61M DHS Share (0-cons)	Hypertension_L3_chr2_26691k	Hypertension	0.15	1.0	-0.18986069120001048
+A	20B 61M DHS Share (0-cons)	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	0.15	1.0	0.04708247259259224
+A	20B 61M DHS Share (0-cons)	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	0.15	1.0	0.015432749409228563
+A	20B 61M DHS Share (0-cons)	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	0.15	1.0	0.044986932654865086
+A	20B 61M DHS Share (0-cons)	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	0.15	1.0	0.2077804288128391
+A	20B 61M DHS Share (0-cons)	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	0.15	1.0	0.11570751282852143
+A	20B 61M DHS Share (0-cons)	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	0.15	1.0	0.16571960679721087
+A	20B 61M DHS Share (0-cons)	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	0.15	1.0	0.11742316620075144
+A	20B 61M DHS Share (0-cons)	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	0.15	1.0	0.035363533068448305
+A	20B 61M DHS Share (0-cons)	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	0.15	1.0	-1.5446146368049085
+A	20B 61M DHS Share (0-cons)	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	0.15	1.0	-0.024540577702282462
+A	20B 61M DHS Share (0-cons)	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	0.15	1.0	0.03413986558734905
+A	20B 61M DHS Share (0-cons)	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	0.15	1.0	0.09066956852620933
+A	20B 61M DHS Share (0-cons)	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	0.15	1.0	-0.1291271048830822
+A	20B 61M DHS Share (0-cons)	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	0.15	1.0	-0.0047039499040693045
+A	20B 61M DHS Share (0-cons)	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	0.15	1.0	0.6155951410764828
+A	20B 61M DHS Share (0-cons)	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	0.15	1.0	-0.020940046524628997
+A	20B 61M DHS Share (0-cons)	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	0.15	1.0	0.008675804478116333
+A	20B 61M DHS Share (0-cons)	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	0.15	1.0	0.699322838219814
+A	AlphaGenome AVI (Phred linear)	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	0.3	0.6	-0.6389720990555361
+A	AlphaGenome AVI (Phred linear)	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	0.3	0.6	0.4936766639002599
+A	AlphaGenome AVI (Phred linear)	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	0.3	0.6	-0.02607372513739392
+A	AlphaGenome AVI (Phred linear)	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	0.3	0.6	1.211214329203358
+A	AlphaGenome AVI (Phred linear)	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	0.3	0.6	2.349385306122713
+A	AlphaGenome AVI (Phred linear)	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	0.3	0.6	-0.005911919171921909
+A	AlphaGenome AVI (Phred linear)	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	0.3	0.6	-0.5263643425423652
+A	AlphaGenome AVI (Phred linear)	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	0.3	0.6	-0.017726977006532252
+A	AlphaGenome AVI (Phred linear)	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	0.3	0.6	0.7693605670938268
+A	AlphaGenome AVI (Phred linear)	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	0.3	0.6	0.5298347268762882
+A	AlphaGenome AVI (Phred linear)	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	0.3	0.6	0.15407395805959823
+A	AlphaGenome AVI (Phred linear)	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	0.3	0.6	-0.13758306603267556
+A	AlphaGenome AVI (Phred linear)	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	0.3	0.6	-0.7010667706417735
+A	AlphaGenome AVI (Phred linear)	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	0.3	0.6	-0.016804169848910533
+A	AlphaGenome AVI (Phred linear)	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	0.3	0.6	-0.3846352562177344
+A	AlphaGenome AVI (Phred linear)	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	0.3	0.6	-1.2526048132567666
+A	AlphaGenome AVI (Phred linear)	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	0.3	0.6	0.1838514858536655
+A	AlphaGenome AVI (Phred linear)	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	0.3	0.6	0.053358917008154094
+A	AlphaGenome AVI (Phred linear)	Major_Depression_L1_chr18_53226k	Major_Depression	0.3	0.6	-0.009618966665584594
+A	AlphaGenome AVI (Phred linear)	Major_Depression_L2_chr18_37666k	Major_Depression	0.3	0.6	-0.01922737102722749
+A	AlphaGenome AVI (Phred linear)	Major_Depression_L3_chr4_139925k	Major_Depression	0.3	0.6	-0.1408832785091363
+A	AlphaGenome AVI (Phred linear)	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	0.3	0.6	-0.41944356239400804
+A	AlphaGenome AVI (Phred linear)	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	0.3	0.6	0.0908566844300367
+A	AlphaGenome AVI (Phred linear)	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	0.3	0.6	-0.015331765229348093
+A	AlphaGenome AVI (Phred linear)	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	0.3	0.6	1.405795838451013
+A	AlphaGenome AVI (Phred linear)	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	0.3	0.6	0.4022961154114455
+A	AlphaGenome AVI (Phred linear)	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	0.3	0.6	-0.029570246930234134
+A	AlphaGenome AVI (Phred linear)	Migraine_L1_chr12_57133k	Migraine	0.3	0.6	0.029621841269545257
+A	AlphaGenome AVI (Phred linear)	Migraine_L2_chr6_96611k	Migraine	0.3	0.6	0.15526108862832189
+A	AlphaGenome AVI (Phred linear)	Migraine_L3_chr12_4416k	Migraine	0.3	0.6	0.37255107681266963
+A	AlphaGenome AVI (Phred linear)	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	0.3	0.6	0.0485133184120059
+A	AlphaGenome AVI (Phred linear)	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	0.3	0.6	-0.42421188158914447
+A	AlphaGenome AVI (Phred linear)	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	0.3	0.6	-0.3672678670845926
+A	AlphaGenome AVI (Phred linear)	Gout_Urate_L2_chr4_88124k	Gout_Urate	0.3	0.6	-1.342214100935962
+A	AlphaGenome AVI (Phred linear)	Gout_Urate_L3_chr2_27508k	Gout_Urate	0.3	0.6	0.14379671844653785
+A	AlphaGenome AVI (Phred linear)	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	0.3	0.6	-0.21516761532984674
+A	AlphaGenome AVI (Phred linear)	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	0.3	0.6	-0.48090947163291276
+A	AlphaGenome AVI (Phred linear)	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	0.3	0.6	0.3180864457972348
+A	AlphaGenome AVI (Phred linear)	Hypertension_L1_chr10_114045k	Hypertension	0.3	0.6	1.165283028036356
+A	AlphaGenome AVI (Phred linear)	Hypertension_L2_chr4_155718k	Hypertension	0.3	0.6	0.14352453453466296
+A	AlphaGenome AVI (Phred linear)	Hypertension_L3_chr2_26691k	Hypertension	0.3	0.6	-0.10427776793949306
+A	AlphaGenome AVI (Phred linear)	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	0.3	0.6	0.5262299907626584
+A	AlphaGenome AVI (Phred linear)	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	0.3	0.6	0.024219523766078055
+A	AlphaGenome AVI (Phred linear)	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	0.3	0.6	-0.09248352947179228
+A	AlphaGenome AVI (Phred linear)	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	0.3	0.6	0.6943848320515826
+A	AlphaGenome AVI (Phred linear)	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	0.3	0.6	0.2916527420748025
+A	AlphaGenome AVI (Phred linear)	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	0.3	0.6	0.2636239710263908
+A	AlphaGenome AVI (Phred linear)	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	0.3	0.3	-0.40989938742131926
+A	AlphaGenome AVI (Phred linear)	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	0.3	0.3	0.19060870370594785
+A	AlphaGenome AVI (Phred linear)	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	0.3	0.3	0.03386107285041362
+A	AlphaGenome AVI (Phred linear)	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	0.3	0.3	-0.03046495372109348
+A	AlphaGenome AVI (Phred linear)	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	0.3	0.3	0.3410554582660552
+A	AlphaGenome AVI (Phred linear)	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	0.3	0.3	0.029713164767599665
+A	AlphaGenome AVI (Phred linear)	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	0.3	0.3	-0.34851332986727357
+A	AlphaGenome AVI (Phred linear)	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	0.3	0.3	-0.3326659359736368
+A	AlphaGenome AVI (Phred linear)	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	0.3	0.3	0.6174337211996317
+A	AlphaGenome AVI (Phred linear)	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	0.3	0.3	-0.033718185615725815
+A	AlphaGenome AVI (Phred linear)	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	0.3	0.3	0.021151665248908103
+A	AlphaGenome AVI (Phred linear)	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	0.3	0.3	0.7125046667642891
+A	AlphaGenome AVI (Phred>5 excess)	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	0.3	0.3	-0.3805865893373266
+A	AlphaGenome AVI (Phred>5 excess)	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	0.3	0.3	0.4565545684308745
+A	AlphaGenome AVI (Phred>5 excess)	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	0.3	0.3	-0.13059513334883377
+A	AlphaGenome AVI (Phred>5 excess)	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	0.3	0.3	1.3446344923286233
+A	AlphaGenome AVI (Phred>5 excess)	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	0.3	0.3	1.8288081384671386
+A	AlphaGenome AVI (Phred>5 excess)	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	0.3	0.3	0.003584946971386671
+A	AlphaGenome AVI (Phred>5 excess)	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	0.3	0.3	-0.04544790706131607
+A	AlphaGenome AVI (Phred>5 excess)	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	0.3	0.3	-0.06832191639114171
+A	AlphaGenome AVI (Phred>5 excess)	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	0.3	0.3	0.5348217100836337
+A	AlphaGenome AVI (Phred>5 excess)	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	0.3	0.3	0.1942486629486666
+A	AlphaGenome AVI (Phred>5 excess)	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	0.3	0.3	0.10594519448204665
+A	AlphaGenome AVI (Phred>5 excess)	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	0.3	0.3	-0.04387642080837395
+A	AlphaGenome AVI (Phred>5 excess)	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	0.3	0.6	-1.158653421953204
+A	AlphaGenome AVI (Phred>5 excess)	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	0.3	0.6	-0.033595896980841644
+A	AlphaGenome AVI (Phred>5 excess)	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	0.3	0.6	-0.12453889071184676
+A	AlphaGenome AVI (Phred>5 excess)	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	0.3	0.6	-1.3660847451974405
+A	AlphaGenome AVI (Phred>5 excess)	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	0.3	0.6	0.1549680614407407
+A	AlphaGenome AVI (Phred>5 excess)	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	0.3	0.6	0.010412229006760754
+A	AlphaGenome AVI (Phred>5 excess)	Major_Depression_L1_chr18_53226k	Major_Depression	0.3	0.6	0.0019121553050354123
+A	AlphaGenome AVI (Phred>5 excess)	Major_Depression_L2_chr18_37666k	Major_Depression	0.3	0.6	-0.012128491245675832
+A	AlphaGenome AVI (Phred>5 excess)	Major_Depression_L3_chr4_139925k	Major_Depression	0.3	0.6	-0.14926482981536537
+A	AlphaGenome AVI (Phred>5 excess)	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	0.3	0.6	-0.6001309945131652
+A	AlphaGenome AVI (Phred>5 excess)	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	0.3	0.6	0.1589519419358112
+A	AlphaGenome AVI (Phred>5 excess)	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	0.3	0.6	-0.04401712788967416
+A	AlphaGenome AVI (Phred>5 excess)	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	0.3	0.6	1.7115838688332587
+A	AlphaGenome AVI (Phred>5 excess)	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	0.3	0.6	0.6061610096367076
+A	AlphaGenome AVI (Phred>5 excess)	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	0.3	0.6	-0.09165990247856826
+A	AlphaGenome AVI (Phred>5 excess)	Migraine_L1_chr12_57133k	Migraine	0.3	0.6	-0.12430194357875735
+A	AlphaGenome AVI (Phred>5 excess)	Migraine_L2_chr6_96611k	Migraine	0.3	0.6	0.18625077162869275
+A	AlphaGenome AVI (Phred>5 excess)	Migraine_L3_chr12_4416k	Migraine	0.3	0.6	0.3890701556811109
+A	AlphaGenome AVI (Phred>5 excess)	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	0.3	0.6	-0.05065906164236367
+A	AlphaGenome AVI (Phred>5 excess)	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	0.3	0.6	-0.8260213867761195
+A	AlphaGenome AVI (Phred>5 excess)	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	0.3	0.6	-0.1665265499614179
+A	AlphaGenome AVI (Phred>5 excess)	Gout_Urate_L2_chr4_88124k	Gout_Urate	0.3	0.6	-1.5042126360349357
+A	AlphaGenome AVI (Phred>5 excess)	Gout_Urate_L3_chr2_27508k	Gout_Urate	0.3	0.6	-0.3657228441152256
+A	AlphaGenome AVI (Phred>5 excess)	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	0.3	0.3	-0.28581357665825635
+A	AlphaGenome AVI (Phred>5 excess)	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	0.3	0.3	-0.24684276070911437
+A	AlphaGenome AVI (Phred>5 excess)	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	0.3	0.3	0.07752235815860331
+A	AlphaGenome AVI (Phred>5 excess)	Hypertension_L1_chr10_114045k	Hypertension	0.3	0.3	0.7406208254396915
+A	AlphaGenome AVI (Phred>5 excess)	Hypertension_L2_chr4_155718k	Hypertension	0.3	0.3	0.16329535655677319
+A	AlphaGenome AVI (Phred>5 excess)	Hypertension_L3_chr2_26691k	Hypertension	0.3	0.3	-0.0788880061591044
+A	AlphaGenome AVI (Phred>5 excess)	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	0.3	0.3	0.28785673051606864
+A	AlphaGenome AVI (Phred>5 excess)	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	0.3	0.3	0.03062922554090619
+A	AlphaGenome AVI (Phred>5 excess)	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	0.3	0.3	-0.08981188596226275
+A	AlphaGenome AVI (Phred>5 excess)	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	0.3	0.3	0.8068877152400091
+A	AlphaGenome AVI (Phred>5 excess)	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	0.3	0.3	0.3579219102393836
+A	AlphaGenome AVI (Phred>5 excess)	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	0.3	0.3	0.26666471629869193
+A	AlphaGenome AVI (Phred>5 excess)	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	0.3	0.3	-0.40076794248307124
+A	AlphaGenome AVI (Phred>5 excess)	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	0.3	0.3	0.23552068579010665
+A	AlphaGenome AVI (Phred>5 excess)	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	0.3	0.3	0.02303227165248245
+A	AlphaGenome AVI (Phred>5 excess)	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	0.3	0.3	-0.0638212576159276
+A	AlphaGenome AVI (Phred>5 excess)	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	0.3	0.3	0.2499787817869219
+A	AlphaGenome AVI (Phred>5 excess)	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	0.3	0.3	-0.003277729920228012
+A	AlphaGenome AVI (Phred>5 excess)	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	0.3	0.3	-0.23965304368175566
+A	AlphaGenome AVI (Phred>5 excess)	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	0.3	0.3	-0.3415989639470354
+A	AlphaGenome AVI (Phred>5 excess)	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	0.3	0.3	0.7611963629024103
+A	AlphaGenome AVI (Phred>5 excess)	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	0.3	0.3	-0.03527790599036962
+A	AlphaGenome AVI (Phred>5 excess)	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	0.3	0.3	0.0008162835147231817
+A	AlphaGenome AVI (Phred>5 excess)	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	0.3	0.3	0.8748668621992692
+A	Borzoi Mean-6 PC0	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	0.0	0.6	-0.08436385710956529
+A	Borzoi Mean-6 PC0	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	0.0	0.6	0.0
+A	Borzoi Mean-6 PC0	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	0.0	0.6	0.0
+A	Borzoi Mean-6 PC0	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	0.0	0.6	0.0
+A	Borzoi Mean-6 PC0	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	0.0	0.6	1.3010250857041683
+A	Borzoi Mean-6 PC0	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	0.0	0.6	0.0
+A	Borzoi Mean-6 PC0	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	0.0	0.6	-0.5018642283976078
+A	Borzoi Mean-6 PC0	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	0.0	0.6	0.0
+A	Borzoi Mean-6 PC0	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	0.0	0.6	0.3320282071363181
+A	Borzoi Mean-6 PC0	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	0.0	0.6	-0.15355390436889138
+A	Borzoi Mean-6 PC0	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	0.0	0.6	0.0
+A	Borzoi Mean-6 PC0	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	0.0	0.6	-2.0074240941976313
+A	Borzoi Mean-6 PC0	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	0.3	1.0	-5.35352006796893
+A	Borzoi Mean-6 PC0	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	0.3	1.0	-0.13699466810066951
+A	Borzoi Mean-6 PC0	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	0.3	1.0	0.022010064982168842
+A	Borzoi Mean-6 PC0	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	0.3	1.0	0.5241904961294495
+A	Borzoi Mean-6 PC0	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	0.3	1.0	0.4898544153547846
+A	Borzoi Mean-6 PC0	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	0.3	1.0	0.32835554461053107
+A	Borzoi Mean-6 PC0	Major_Depression_L1_chr18_53226k	Major_Depression	0.3	1.0	-0.024212676333263516
+A	Borzoi Mean-6 PC0	Major_Depression_L2_chr18_37666k	Major_Depression	0.3	1.0	0.019562980567570776
+A	Borzoi Mean-6 PC0	Major_Depression_L3_chr4_139925k	Major_Depression	0.3	1.0	-0.002333481330424547
+A	Borzoi Mean-6 PC0	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	0.3	1.0	-0.1086108204908669
+A	Borzoi Mean-6 PC0	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	0.3	1.0	0.3728551088133827
+A	Borzoi Mean-6 PC0	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	0.3	1.0	-0.1340697163832374
+A	Borzoi Mean-6 PC0	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	0.3	0.6	0.9254747738596052
+A	Borzoi Mean-6 PC0	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	0.3	0.6	0.33491498115472496
+A	Borzoi Mean-6 PC0	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	0.3	0.6	-0.07240745984017849
+A	Borzoi Mean-6 PC0	Migraine_L1_chr12_57133k	Migraine	0.3	0.6	0.19208543351851404
+A	Borzoi Mean-6 PC0	Migraine_L2_chr6_96611k	Migraine	0.3	0.6	-0.05457114370074123
+A	Borzoi Mean-6 PC0	Migraine_L3_chr12_4416k	Migraine	0.3	0.6	0.1728985501686111
+A	Borzoi Mean-6 PC0	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	0.3	0.6	0.020572068635374308
+A	Borzoi Mean-6 PC0	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	0.3	0.6	-0.11215690546669066
+A	Borzoi Mean-6 PC0	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	0.3	0.6	-0.7594765222165734
+A	Borzoi Mean-6 PC0	Gout_Urate_L2_chr4_88124k	Gout_Urate	0.3	0.6	-0.0016655691142659634
+A	Borzoi Mean-6 PC0	Gout_Urate_L3_chr2_27508k	Gout_Urate	0.3	0.6	-0.31955901041510515
+A	Borzoi Mean-6 PC0	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	0.3	0.3	-0.21277540153823793
+A	Borzoi Mean-6 PC0	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	0.3	0.3	-0.0013101932127028704
+A	Borzoi Mean-6 PC0	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	0.3	0.3	0.37489748129155487
+A	Borzoi Mean-6 PC0	Hypertension_L1_chr10_114045k	Hypertension	0.3	0.3	0.2899588181171566
+A	Borzoi Mean-6 PC0	Hypertension_L2_chr4_155718k	Hypertension	0.3	0.3	-0.04446241317782551
+A	Borzoi Mean-6 PC0	Hypertension_L3_chr2_26691k	Hypertension	0.3	0.3	-0.09176808584015816
+A	Borzoi Mean-6 PC0	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	0.3	0.3	-0.005442295572720468
+A	Borzoi Mean-6 PC0	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	0.3	0.3	0.0650785235920921
+A	Borzoi Mean-6 PC0	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	0.3	0.3	-0.011409953236579895
+A	Borzoi Mean-6 PC0	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	0.3	0.3	0.1729413776192814
+A	Borzoi Mean-6 PC0	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	0.3	0.3	-0.09267105744220316
+A	Borzoi Mean-6 PC0	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	0.3	0.3	-0.09673155040945858
+A	Borzoi Mean-6 PC0	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	0.3	0.3	-0.17560224828775972
+A	Borzoi Mean-6 PC0	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	0.3	0.3	0.31538023278699256
+A	Borzoi Mean-6 PC0	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	0.3	0.3	-1.4852508190087974
+A	Borzoi Mean-6 PC0	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	0.3	0.3	-0.003050715589779429
+A	Borzoi Mean-6 PC0	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	0.3	0.3	0.06988840724807233
+A	Borzoi Mean-6 PC0	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	0.3	0.3	-0.015972328808857128
+A	Borzoi Mean-6 PC0	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	0.3	0.3	-0.17086391407065094
+A	Borzoi Mean-6 PC0	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	0.3	0.3	-0.3645265434170142
+A	Borzoi Mean-6 PC0	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	0.3	0.3	0.198390650912188
+A	Borzoi Mean-6 PC0	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	0.3	0.3	0.006088880123570561
+A	Borzoi Mean-6 PC0	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	0.3	0.3	-0.023111984482966363
+A	Borzoi Mean-6 PC0	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	0.3	0.3	0.47906374745070934
+A	CADD v1.7 PHRED (linear)	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	0.3	0.6	-0.7791588624822907
+A	CADD v1.7 PHRED (linear)	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	0.3	0.6	0.3580021688248962
+A	CADD v1.7 PHRED (linear)	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	0.3	0.6	0.04098767269169912
+A	CADD v1.7 PHRED (linear)	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	0.3	0.6	1.051081505138427
+A	CADD v1.7 PHRED (linear)	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	0.3	0.6	3.1749421899439767
+A	CADD v1.7 PHRED (linear)	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	0.3	0.6	-0.007112335762940347
+A	CADD v1.7 PHRED (linear)	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	0.3	0.6	-0.7325720699736848
+A	CADD v1.7 PHRED (linear)	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	0.3	0.6	0.3522337668109685
+A	CADD v1.7 PHRED (linear)	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	0.3	0.6	0.921192628564313
+A	CADD v1.7 PHRED (linear)	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	0.3	0.6	1.6105142719170544
+A	CADD v1.7 PHRED (linear)	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	0.3	0.6	-0.013904153667681385
+A	CADD v1.7 PHRED (linear)	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	0.3	0.6	-3.7452327974315267
+A	CADD v1.7 PHRED (linear)	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	0.15	0.6	-2.3493917945888825
+A	CADD v1.7 PHRED (linear)	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	0.15	0.6	0.08654424646374537
+A	CADD v1.7 PHRED (linear)	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	0.15	0.6	-0.11400044764013728
+A	CADD v1.7 PHRED (linear)	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	0.15	0.6	-0.49063744727754965
+A	CADD v1.7 PHRED (linear)	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	0.15	0.6	0.04173768540204037
+A	CADD v1.7 PHRED (linear)	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	0.15	0.6	-0.10594547411892563
+A	CADD v1.7 PHRED (linear)	Major_Depression_L1_chr18_53226k	Major_Depression	0.15	0.6	-0.02689360419753939
+A	CADD v1.7 PHRED (linear)	Major_Depression_L2_chr18_37666k	Major_Depression	0.15	0.6	0.012164451414719224
+A	CADD v1.7 PHRED (linear)	Major_Depression_L3_chr4_139925k	Major_Depression	0.15	0.6	-0.08230308268684894
+A	CADD v1.7 PHRED (linear)	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	0.15	0.6	-0.2291567464126274
+A	CADD v1.7 PHRED (linear)	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	0.15	0.6	-0.004012974968645722
+A	CADD v1.7 PHRED (linear)	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	0.15	0.6	0.01724230672698468
+A	CADD v1.7 PHRED (linear)	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	0.15	0.6	0.6652837212895975
+A	CADD v1.7 PHRED (linear)	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	0.15	0.6	0.47749674785882235
+A	CADD v1.7 PHRED (linear)	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	0.15	0.6	0.04491958150174469
+A	CADD v1.7 PHRED (linear)	Migraine_L1_chr12_57133k	Migraine	0.15	0.6	0.020242975908331573
+A	CADD v1.7 PHRED (linear)	Migraine_L2_chr6_96611k	Migraine	0.15	0.6	0.25754498434253037
+A	CADD v1.7 PHRED (linear)	Migraine_L3_chr12_4416k	Migraine	0.15	0.6	-0.03092293255031109
+A	CADD v1.7 PHRED (linear)	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	0.15	0.6	0.1971653571818024
+A	CADD v1.7 PHRED (linear)	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	0.15	0.6	2.5265198228880763
+A	CADD v1.7 PHRED (linear)	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	0.15	0.6	-0.28279303200542927
+A	CADD v1.7 PHRED (linear)	Gout_Urate_L2_chr4_88124k	Gout_Urate	0.15	0.6	-1.4484266466170084
+A	CADD v1.7 PHRED (linear)	Gout_Urate_L3_chr2_27508k	Gout_Urate	0.15	0.6	1.231858504586853
+A	CADD v1.7 PHRED (linear)	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	0.15	0.6	-0.09842538984958082
+A	CADD v1.7 PHRED (linear)	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	0.15	0.6	-0.11363453848753124
+A	CADD v1.7 PHRED (linear)	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	0.15	0.6	2.1891306159086525
+A	CADD v1.7 PHRED (linear)	Hypertension_L1_chr10_114045k	Hypertension	0.15	0.6	1.045877724303864
+A	CADD v1.7 PHRED (linear)	Hypertension_L2_chr4_155718k	Hypertension	0.15	0.6	0.007227986818179488
+A	CADD v1.7 PHRED (linear)	Hypertension_L3_chr2_26691k	Hypertension	0.15	0.6	-0.060117683140560985
+A	CADD v1.7 PHRED (linear)	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	0.15	0.6	0.5501165773021057
+A	CADD v1.7 PHRED (linear)	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	0.15	0.6	-0.012856356799602509
+A	CADD v1.7 PHRED (linear)	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	0.15	0.6	0.0004035107558593154
+A	CADD v1.7 PHRED (linear)	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	0.15	0.6	0.4433674319880083
+A	CADD v1.7 PHRED (linear)	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	0.15	0.6	0.28567832277622074
+A	CADD v1.7 PHRED (linear)	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	0.15	0.6	-0.004910878604277968
+A	CADD v1.7 PHRED (linear)	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	0.15	0.6	-0.26325555754010566
+A	CADD v1.7 PHRED (linear)	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	0.15	0.6	-0.13595949261798523
+A	CADD v1.7 PHRED (linear)	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	0.15	0.6	-0.0012911312223877758
+A	CADD v1.7 PHRED (linear)	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	0.15	0.6	-0.00694711935648229
+A	CADD v1.7 PHRED (linear)	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	0.15	0.6	0.18983737324742833
+A	CADD v1.7 PHRED (linear)	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	0.15	0.6	0.04372098061867291
+A	CADD v1.7 PHRED (linear)	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	0.15	0.6	-0.15787485730834305
+A	CADD v1.7 PHRED (linear)	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	0.15	0.6	-0.07808211073279381
+A	CADD v1.7 PHRED (linear)	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	0.15	0.6	0.8154034748440608
+A	CADD v1.7 PHRED (linear)	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	0.15	0.6	0.0015147726517170668
+A	CADD v1.7 PHRED (linear)	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	0.15	0.6	0.005578110809437931
+A	CADD v1.7 PHRED (linear)	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	0.15	0.6	0.9783810344524682
+B	AVI (lin) + 20B PhyloP>0.3	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	0.5	0.5	-1.4869362438330427
+B	AVI (lin) + 20B PhyloP>0.3	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	0.5	0.5	0.33691817621001974
+B	AVI (lin) + 20B PhyloP>0.3	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	0.5	0.5	-0.2860911434981972
+B	AVI (lin) + 20B PhyloP>0.3	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	0.5	0.5	1.5051119549025316
+B	AVI (lin) + 20B PhyloP>0.3	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	0.5	0.5	4.1759169212018605
+B	AVI (lin) + 20B PhyloP>0.3	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	0.5	0.5	-0.014494339236989617
+B	AVI (lin) + 20B PhyloP>0.3	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	0.5	0.5	-0.3715066380100325
+B	AVI (lin) + 20B PhyloP>0.3	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	0.5	0.5	0.1462442483752966
+B	AVI (lin) + 20B PhyloP>0.3	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	0.5	0.5	1.2392381684621796
+B	AVI (lin) + 20B PhyloP>0.3	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	0.5	0.5	2.095005387949641
+B	AVI (lin) + 20B PhyloP>0.3	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	0.5	0.5	0.17875180260307388
+B	AVI (lin) + 20B PhyloP>0.3	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	0.5	0.5	-0.21903307592583587
+B	AVI (lin) + 20B PhyloP>0.3	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	0.5	0.5	-0.3639466313761659
+B	AVI (lin) + 20B PhyloP>0.3	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	0.5	0.5	-0.060593522612180095
+B	AVI (lin) + 20B PhyloP>0.3	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	0.5	0.5	0.0007977464338182472
+B	AVI (lin) + 20B PhyloP>0.3	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	0.5	0.5	-0.7493214191199513
+B	AVI (lin) + 20B PhyloP>0.3	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	0.5	0.5	0.3321899995644344
+B	AVI (lin) + 20B PhyloP>0.3	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	0.5	0.5	0.013521317625418305
+B	AVI (lin) + 20B PhyloP>0.3	Major_Depression_L1_chr18_53226k	Major_Depression	0.5	0.5	-0.04292096017161384
+B	AVI (lin) + 20B PhyloP>0.3	Major_Depression_L2_chr18_37666k	Major_Depression	0.5	0.5	0.07552095747087151
+B	AVI (lin) + 20B PhyloP>0.3	Major_Depression_L3_chr4_139925k	Major_Depression	0.5	0.5	-0.17363124119583517
+B	AVI (lin) + 20B PhyloP>0.3	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	0.5	0.5	-0.6614978272700682
+B	AVI (lin) + 20B PhyloP>0.3	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	0.5	0.5	-0.024481290252879262
+B	AVI (lin) + 20B PhyloP>0.3	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	0.5	0.5	0.12000508379423991
+B	AVI (lin) + 20B PhyloP>0.3	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	0.5	0.5	1.4185392658691853
+B	AVI (lin) + 20B PhyloP>0.3	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	0.5	0.5	0.6688533745473251
+B	AVI (lin) + 20B PhyloP>0.3	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	0.5	0.5	-0.05946819786913693
+B	AVI (lin) + 20B PhyloP>0.3	Migraine_L1_chr12_57133k	Migraine	0.5	0.5	-0.09385555074550211
+B	AVI (lin) + 20B PhyloP>0.3	Migraine_L2_chr6_96611k	Migraine	0.5	0.5	0.03557822632137686
+B	AVI (lin) + 20B PhyloP>0.3	Migraine_L3_chr12_4416k	Migraine	0.5	0.5	0.34743775706738234
+B	AVI (lin) + 20B PhyloP>0.3	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	0.5	0.5	0.0500837592408061
+B	AVI (lin) + 20B PhyloP>0.3	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	0.5	0.5	1.9835155562032014
+B	AVI (lin) + 20B PhyloP>0.3	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	0.5	0.5	0.30153627414256334
+B	AVI (lin) + 20B PhyloP>0.3	Gout_Urate_L2_chr4_88124k	Gout_Urate	0.5	0.5	-0.9957729801535606
+B	AVI (lin) + 20B PhyloP>0.3	Gout_Urate_L3_chr2_27508k	Gout_Urate	0.5	0.5	1.6889916781510692
+B	AVI (lin) + 20B PhyloP>0.3	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	0.5	0.5	-0.3489963710308075
+B	AVI (lin) + 20B PhyloP>0.3	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	0.5	0.5	-0.11622584308497608
+B	AVI (lin) + 20B PhyloP>0.3	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	0.5	0.5	3.6037188190966845
+B	AVI (lin) + 20B PhyloP>0.3	Hypertension_L1_chr10_114045k	Hypertension	0.5	0.5	1.241383567568846
+B	AVI (lin) + 20B PhyloP>0.3	Hypertension_L2_chr4_155718k	Hypertension	0.5	0.5	0.015044856234453619
+B	AVI (lin) + 20B PhyloP>0.3	Hypertension_L3_chr2_26691k	Hypertension	0.5	0.5	-0.3999824342317879
+B	AVI (lin) + 20B PhyloP>0.3	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	0.5	0.5	0.4505124222487211
+B	AVI (lin) + 20B PhyloP>0.3	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	0.5	0.5	0.05964645859785378
+B	AVI (lin) + 20B PhyloP>0.3	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	0.5	0.5	-0.15644039935432374
+B	AVI (lin) + 20B PhyloP>0.3	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	0.5	0.5	0.7878159214742482
+B	AVI (lin) + 20B PhyloP>0.3	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	0.5	0.5	0.24745806911960244
+B	AVI (lin) + 20B PhyloP>0.3	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	0.5	0.5	0.3838697850005701
+B	AVI (lin) + 20B PhyloP>0.3	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	0.5	0.5	-0.6490070070140064
+B	AVI (lin) + 20B PhyloP>0.3	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	0.5	0.5	0.1089159315743018
+B	AVI (lin) + 20B PhyloP>0.3	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	0.5	0.5	0.0826938059180975
+B	AVI (lin) + 20B PhyloP>0.3	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	0.5	0.5	0.317486656451365
+B	AVI (lin) + 20B PhyloP>0.3	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	0.5	0.5	0.23538532714155735
+B	AVI (lin) + 20B PhyloP>0.3	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	0.5	0.5	0.09379071443981957
+B	AVI (lin) + 20B PhyloP>0.3	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	0.5	0.5	-0.571231926092878
+B	AVI (lin) + 20B PhyloP>0.3	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	0.5	0.5	-0.2677945620380342
+B	AVI (lin) + 20B PhyloP>0.3	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	0.5	0.5	1.70434524375014
+B	AVI (lin) + 20B PhyloP>0.3	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	0.5	0.5	-0.03932383260689676
+B	AVI (lin) + 20B PhyloP>0.3	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	0.5	0.5	0.004360862309113145
+B	AVI (lin) + 20B PhyloP>0.3	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	0.5	0.5	1.6982918662251905
+B	AVI (lin) + 20B M4 Ratio	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	0.3	0.6	-1.1599886130425148
+B	AVI (lin) + 20B M4 Ratio	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	0.3	0.6	0.15179177658865228
+B	AVI (lin) + 20B M4 Ratio	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	0.3	0.6	-0.19896618102211505
+B	AVI (lin) + 20B M4 Ratio	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	0.3	0.6	1.0695048959751148
+B	AVI (lin) + 20B M4 Ratio	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	0.3	0.6	4.343460756499553
+B	AVI (lin) + 20B M4 Ratio	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	0.3	0.6	-0.013960283395135775
+B	AVI (lin) + 20B M4 Ratio	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	0.3	0.6	-0.5994581836275756
+B	AVI (lin) + 20B M4 Ratio	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	0.3	0.6	0.24115175066981465
+B	AVI (lin) + 20B M4 Ratio	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	0.3	0.6	1.271660853875801
+B	AVI (lin) + 20B M4 Ratio	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	0.3	0.6	1.5884088263264857
+B	AVI (lin) + 20B M4 Ratio	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	0.3	0.6	0.08481519663473591
+B	AVI (lin) + 20B M4 Ratio	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	0.3	0.6	-0.12482243795238901
+B	AVI (lin) + 20B M4 Ratio	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	0.3	0.6	-2.0429342735224054
+B	AVI (lin) + 20B M4 Ratio	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	0.3	0.6	0.005649761886161286
+B	AVI (lin) + 20B M4 Ratio	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	0.3	0.6	0.12735993935348233
+B	AVI (lin) + 20B M4 Ratio	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	0.3	0.6	-0.9676053185539786
+B	AVI (lin) + 20B M4 Ratio	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	0.3	0.6	0.1892194356332766
+B	AVI (lin) + 20B M4 Ratio	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	0.3	0.6	-0.03779560819384642
+B	AVI (lin) + 20B M4 Ratio	Major_Depression_L1_chr18_53226k	Major_Depression	0.3	0.6	-0.0264068465330638
+B	AVI (lin) + 20B M4 Ratio	Major_Depression_L2_chr18_37666k	Major_Depression	0.3	0.6	0.042952257907018065
+B	AVI (lin) + 20B M4 Ratio	Major_Depression_L3_chr4_139925k	Major_Depression	0.3	0.6	-0.14470825955504552
+B	AVI (lin) + 20B M4 Ratio	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	0.3	0.6	-0.6605061118607409
+B	AVI (lin) + 20B M4 Ratio	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	0.3	0.6	-0.016609947488177568
+B	AVI (lin) + 20B M4 Ratio	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	0.3	0.6	-0.2129930680966936
+B	AVI (lin) + 20B M4 Ratio	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	0.15	0.6	1.72253605525475
+B	AVI (lin) + 20B M4 Ratio	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	0.15	0.6	0.36574670067057014
+B	AVI (lin) + 20B M4 Ratio	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	0.15	0.6	-0.014457248733378947
+B	AVI (lin) + 20B M4 Ratio	Migraine_L1_chr12_57133k	Migraine	0.15	0.6	0.0722543989541009
+B	AVI (lin) + 20B M4 Ratio	Migraine_L2_chr6_96611k	Migraine	0.15	0.6	0.06061226932797581
+B	AVI (lin) + 20B M4 Ratio	Migraine_L3_chr12_4416k	Migraine	0.15	0.6	0.08911974623333663
+B	AVI (lin) + 20B M4 Ratio	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	0.15	0.6	0.11655263183638453
+B	AVI (lin) + 20B M4 Ratio	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	0.15	0.6	2.1889586905017495
+B	AVI (lin) + 20B M4 Ratio	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	0.15	0.6	-0.3749830103479326
+B	AVI (lin) + 20B M4 Ratio	Gout_Urate_L2_chr4_88124k	Gout_Urate	0.15	0.6	-1.5217150266689714
+B	AVI (lin) + 20B M4 Ratio	Gout_Urate_L3_chr2_27508k	Gout_Urate	0.15	0.6	1.1520367348566651
+B	AVI (lin) + 20B M4 Ratio	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	0.3	0.6	0.15746533230412751
+B	AVI (lin) + 20B M4 Ratio	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	0.3	0.6	-0.16264493146445602
+B	AVI (lin) + 20B M4 Ratio	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	0.3	0.6	3.284848987823352
+B	AVI (lin) + 20B M4 Ratio	Hypertension_L1_chr10_114045k	Hypertension	0.3	0.6	1.274139721877873
+B	AVI (lin) + 20B M4 Ratio	Hypertension_L2_chr4_155718k	Hypertension	0.3	0.6	-0.03656740998849273
+B	AVI (lin) + 20B M4 Ratio	Hypertension_L3_chr2_26691k	Hypertension	0.3	0.6	-0.2680844699498266
+B	AVI (lin) + 20B M4 Ratio	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	0.3	0.6	0.4909510597353801
+B	AVI (lin) + 20B M4 Ratio	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	0.3	0.6	-0.038287929142825305
+B	AVI (lin) + 20B M4 Ratio	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	0.3	0.6	-0.11226658371742815
+B	AVI (lin) + 20B M4 Ratio	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	0.3	0.6	0.5541399047942832
+B	AVI (lin) + 20B M4 Ratio	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	0.3	0.6	0.25432518613524735
+B	AVI (lin) + 20B M4 Ratio	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	0.3	0.6	0.2853286375757307
+B	AVI (lin) + 20B M4 Ratio	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	0.3	0.6	-0.5296254009590484
+B	AVI (lin) + 20B M4 Ratio	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	0.3	0.6	-0.010698501311708242
+B	AVI (lin) + 20B M4 Ratio	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	0.3	0.6	0.05950548147666268
+B	AVI (lin) + 20B M4 Ratio	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	0.3	0.6	-0.03362230415950762
+B	AVI (lin) + 20B M4 Ratio	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	0.3	0.6	0.3126089203506126
+B	AVI (lin) + 20B M4 Ratio	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	0.3	0.6	0.08493203114630887
+B	AVI (lin) + 20B M4 Ratio	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	0.3	0.6	-0.3788595491787419
+B	AVI (lin) + 20B M4 Ratio	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	0.3	0.6	-0.102611422422342
+B	AVI (lin) + 20B M4 Ratio	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	0.3	0.6	1.7169965081848204
+B	AVI (lin) + 20B M4 Ratio	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	0.3	0.6	-0.028283014544285834
+B	AVI (lin) + 20B M4 Ratio	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	0.3	0.6	0.018557447707280517
+B	AVI (lin) + 20B M4 Ratio	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	0.3	0.6	1.983457427821122

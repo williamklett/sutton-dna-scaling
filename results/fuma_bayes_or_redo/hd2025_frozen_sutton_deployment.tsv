@@ -1,0 +1,4 @@
+Model	tau	delta_elbo	mean_bench_pip	top1_bench	n_bench	in_cs_bench	canon_top1_loci	mean_cs_size	vs_Unif_WL	p_perm_vs_Unif
+Uniform SuSiE (GWAS LD only)	0.0	0.0	0.3337608494024502	2	11	8	6/8	12.0	—	
+Frozen SUTTON (tau=0.25 from 494 Loci, PRIMARY)	0.25	2.122171869046724	0.40179595277155417	4	11	8	6/8	12.0	11W/0L	0.0009765625
+Frozen SUTTON (tau=0.50 sensitivity)	0.5	3.862405838768609	0.469074499991464	4	11	8	6/8	11.642857142857142	11W/0L	0.0009765625

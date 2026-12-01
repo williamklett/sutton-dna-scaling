@@ -1,0 +1,1141 @@
+table	prior	locus_id	disease	system	organ_axis	tau_lodo	elbo	delta_elbo	max_pip	n_cs	min_cs_size
+A_single	Uniform SuSiE	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	Metabolic	pancreas_metab	0.0	-810282.301036027	0.0	1.0	5	1
+A_single	Uniform SuSiE	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	Metabolic	pancreas_metab	0.0	-845840.8229817458	0.0	0.9806093731205449	3	1
+A_single	Uniform SuSiE	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	Metabolic	pancreas_metab	0.0	-817402.323709882	0.0	0.6022643840635715	2	2
+A_single	Uniform SuSiE	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.0	-420050.466063374	0.0	0.9999999999999993	5	1
+A_single	Uniform SuSiE	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.0	-420690.1514238979	0.0	0.9236762683485482	2	3
+A_single	Uniform SuSiE	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.0	-420726.6143361033	0.0	0.8661411825815509	1	2
+A_single	Uniform SuSiE	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	Oncology	bone_stromal	0.0	-196865.78812016617	0.0	0.9999999995894805	4	1
+A_single	Uniform SuSiE	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.0	-197342.01460684583	0.0	0.999571661497863	2	1
+A_single	Uniform SuSiE	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	Oncology	bone_stromal	0.0	-197469.2339772783	0.0	0.1521581851002216	2	12
+A_single	Uniform SuSiE	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	Oncology	kidney	0.0	-198251.81919310137	0.0	0.9999999999999996	5	1
+A_single	Uniform SuSiE	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.0	-198898.91784497877	0.0	1.0	4	1
+A_single	Uniform SuSiE	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.0	-198978.60936885423	0.0	0.06229722003917071	1	53
+A_single	Uniform SuSiE	Hypertension_L1_chr10_114045k	Hypertension	Cardiovascular	vascular_heart	0.0	-687487.6745280967	0.0	0.6522601273755432	4	5
+A_single	Uniform SuSiE	Hypertension_L2_chr4_155718k	Hypertension	Cardiovascular	vascular_heart	0.0	-687543.2708512985	0.0	0.22448558680042396	3	8
+A_single	Uniform SuSiE	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.0	-687480.199925586	0.0	0.29456658802096825	2	5
+A_single	Uniform SuSiE	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	Autoimmune	lymphoid	0.0	-738541.9652218928	0.0	0.4462271885939507	1	5
+A_single	Uniform SuSiE	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	Autoimmune	lymphoid	0.0	-738517.3044285211	0.0	0.9999666108286962	4	1
+A_single	Uniform SuSiE	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	Autoimmune	lymphoid	0.0	-738586.11794072	0.0	0.30742103063288173	2	14
+A_single	Uniform SuSiE	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	Autoimmune	myeloid	0.0	-56583.20780544429	0.0	0.9999999933640606	5	1
+A_single	Uniform SuSiE	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.0	-57001.86974894775	0.0	0.1950997009983536	1	25
+A_single	Uniform SuSiE	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	Autoimmune	myeloid	0.0	-57069.30702921497	0.0	0.9925493773635106	2	1
+A_single	Uniform SuSiE	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	Autoimmune	myeloid	0.0	-65171.13811283485	0.0	0.08580887785415814	1	22
+A_single	Uniform SuSiE	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.0	-65185.60768424735	0.0	0.24987194874401952	2	10
+A_single	Uniform SuSiE	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	Autoimmune	myeloid	0.0	-65194.00178536943	0.0	0.12086410049268304	1	25
+A_single	Uniform SuSiE	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.0	-114593.25276386512	0.0	0.9999892782207458	4	1
+A_single	Uniform SuSiE	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.0	-114623.81513160851	0.0	0.34407631022161367	1	9
+A_single	Uniform SuSiE	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.0	-114633.78282482288	0.0	0.23420008189799824	1	11
+A_single	Uniform SuSiE	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.0	-684836.8751201666	0.0	0.40291156498001446	3	3
+A_single	Uniform SuSiE	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	Neurologic	brain	0.0	-684934.877987866	0.0	0.9220426662923517	3	4
+A_single	Uniform SuSiE	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.0	-684916.8819163502	0.0	0.9999978530808012	2	1
+A_single	Uniform SuSiE	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	Neurologic	brain	0.0	-691645.8754743745	0.0	0.784008328308253	3	2
+A_single	Uniform SuSiE	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.0	-691548.7266891063	0.0	0.9999999993225324	1	1
+A_single	Uniform SuSiE	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	Neurologic	brain	0.0	-691685.5815221606	0.0	0.9999998913381544	3	1
+A_single	Uniform SuSiE	Major_Depression_L1_chr18_53226k	Major_Depression	Psychiatric	brain	0.0	-513594.0515382141	0.0	0.15562132514050564	2	52
+A_single	Uniform SuSiE	Major_Depression_L2_chr18_37666k	Major_Depression	Psychiatric	brain	0.0	-513566.2668067441	0.0	0.17865591171817563	0	58
+A_single	Uniform SuSiE	Major_Depression_L3_chr4_139925k	Major_Depression	Psychiatric	brain	0.0	-512347.7609881598	0.0	0.5424319124165835	1	7
+A_single	Uniform SuSiE	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	Psychiatric	brain	0.0	-586666.597882198	0.0	0.259740525423529	1	6
+A_single	Uniform SuSiE	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	Psychiatric	brain	0.0	-586668.2293368209	0.0	0.16155230906845885	1	19
+A_single	Uniform SuSiE	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	Psychiatric	brain	0.0	-586670.3417666624	0.0	0.13849562121360648	1	21
+A_single	Uniform SuSiE	Migraine_L1_chr12_57133k	Migraine	Neurologic	brain	0.0	-687556.5111589703	0.0	0.7910413679273087	1	2
+A_single	Uniform SuSiE	Migraine_L2_chr6_96611k	Migraine	Neurologic	brain	0.0	-687575.5750936683	0.0	0.2623185841268556	1	16
+A_single	Uniform SuSiE	Migraine_L3_chr12_4416k	Migraine	Neurologic	brain	0.0	-687597.8079194545	0.0	0.5223852138871644	1	5
+A_single	Uniform SuSiE	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	Autoimmune	lymphoid	0.0	-32918.34305948369	0.0	0.8782938792686943	1	8
+A_single	Uniform SuSiE	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.0	-32781.00521098633	0.0	0.9082165995445142	2	2
+A_single	Uniform SuSiE	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	Autoimmune	lymphoid	0.0	-32830.448841651785	0.0	0.4638285094567106	2	4
+A_single	Uniform SuSiE	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	Autoimmune	lymphoid	0.0	-511985.76334419206	0.0	0.21274517154840267	1	11
+A_single	Uniform SuSiE	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	Autoimmune	lymphoid	0.0	-511972.7526491341	0.0	0.9061524733882097	2	2
+A_single	Uniform SuSiE	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.0	-511880.6627184326	0.0	0.9999999956008445	3	1
+A_single	Uniform SuSiE	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.0	-1461579.3928030627	0.0	0.9877738812524166	3	1
+A_single	Uniform SuSiE	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.0	-1462439.5872476979	0.0	1.0	5	1
+A_single	Uniform SuSiE	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.0	-1462434.7097890028	0.0	0.9982473087769632	5	1
+A_single	Uniform SuSiE	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.0	-740121.2274030037	0.0	0.09773964030214144	1	48
+A_single	Uniform SuSiE	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.0	-740105.8965469863	0.0	0.14722303580999108	2	14
+A_single	Uniform SuSiE	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.0	-740110.9643875315	0.0	0.5488554633400325	1	5
+A_single	Uniform SuSiE	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.0	-558834.7130801658	0.0	0.5230637257164096	1	3
+A_single	Uniform SuSiE	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.0	-558866.9660299451	0.0	0.7850030014490935	1	2
+A_single	Uniform SuSiE	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.0	-558853.7542442118	0.0	0.48744722322588174	1	3
+A_single	Uniform SuSiE	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.0	-154313.15067094815	0.0	1.0	5	1
+A_single	Uniform SuSiE	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.0	-156207.74397091317	0.0	0.9896106151329855	5	1
+A_single	Uniform SuSiE	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.0	-156483.25458527906	0.0	0.9436581094873923	1	2
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420052.0022110652	-1.5361476911930367	0.9999999999999996	5	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420690.3002721632	-0.14884826529305428	0.9135572214386158	2	4
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420726.835877788	-0.2215416847029701	0.8944188139005693	1	2
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	Oncology	kidney	0.5	-198251.27369422745	0.5454988739220425	0.9999999999999998	5	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.5	-198897.8567502041	1.0610947746608872	1.0	4	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.5	-198978.61681435883	-0.007445504597853869	0.052701011822218535	1	53
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	Neurologic	brain	0.5	-691645.8316847953	0.04378957918379456	0.8234658369611574	2	2
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.5	-691548.8437868002	-0.11709769384469837	0.9999999999502261	2	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	Neurologic	brain	0.5	-691685.2162903645	0.36523179605137557	0.999999956634056	3	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32918.34947633832	-0.006416854630515445	0.8833505811386947	1	8
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32775.103805042374	5.901405943957798	0.9980357382226752	3	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32830.13103293924	0.3178087125415914	0.6154952657596116	2	4
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	Autoimmune	myeloid	0.5	-56583.884060514574	-0.6762550702842418	0.9999999995646605	5	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57002.21016671403	-0.3404177662814618	0.16007181529508863	1	26
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	Autoimmune	myeloid	0.5	-57069.270241503706	0.03678771126578795	0.9935866055703528	2	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114592.59902937968	0.6537344854441471	0.9999903505470518	5	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114622.95456509446	0.8605665140494239	0.5745037460613056	1	6
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114633.25948410908	0.5233407138002804	0.4309042798997621	1	8
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Major_Depression_L1_chr18_53226k	Major_Depression	Psychiatric	brain	0.5	-513594.09786507563	-0.046326861542183906	0.1493691083767873	2	52
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Major_Depression_L2_chr18_37666k	Major_Depression	Psychiatric	brain	0.5	-513566.23221995815	0.03458678594324738	0.17168485871169392	0	58
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Major_Depression_L3_chr4_139925k	Major_Depression	Psychiatric	brain	0.5	-512347.80618126853	-0.04519310873001814	0.4792145062146582	1	8
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511985.8361252365	-0.07278104446595535	0.4142286648353173	1	9
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511972.1119981535	0.6406509805819951	0.9661764877216243	2	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511881.0200692552	-0.3573508225963451	0.9999999915614753	3	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738541.3245332685	0.6406886243494228	0.8063171554846154	1	3
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738516.9463566073	0.35807191382627934	0.9999685254878772	3	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738586.8450987795	-0.7271580594824627	0.4394912646489906	1	11
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Migraine_L1_chr12_57133k	Migraine	Neurologic	brain	0.5	-687556.3721358525	0.1390231178374961	0.9079965172930528	1	2
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Migraine_L2_chr6_96611k	Migraine	Neurologic	brain	0.5	-687575.6201424765	-0.045048808213323355	0.2690220643668374	1	13
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Migraine_L3_chr12_4416k	Migraine	Neurologic	brain	0.5	-687597.5218824928	0.28603696171194315	0.4961169965821366	1	5
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1461579.36485094	0.027952122734859586	0.9879016994324747	3	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1462439.944329946	-0.3570822481997311	1.0	5	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1462435.8023763874	-1.092587384628132	0.9976537208368941	4	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.5	-154153.8499596063	159.30071134184254	1.0	5	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.5	-156207.84937668176	-0.10540576858329587	0.9886173799866222	5	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.5	-156483.83259954743	-0.578014268365223	0.9480829963337345	1	2
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-810282.7252774716	-0.4242414445616305	1.0	5	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-845840.831839424	-0.008857678156346083	0.9803031500243817	3	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-817399.9167369739	2.4069729080656543	0.9853075638364629	2	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Hypertension_L1_chr10_114045k	Hypertension	Cardiovascular	vascular_heart	0.5	-687487.3163484862	0.3581796104554087	0.7982750601073728	4	4
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Hypertension_L2_chr4_155718k	Hypertension	Cardiovascular	vascular_heart	0.5	-687543.3594548962	-0.08860359771642834	0.2152794021668365	3	8
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.5	-687480.4229055585	-0.22297997248824686	0.39247806480980807	2	6
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	Psychiatric	brain	0.5	-586666.6074705651	-0.009588367072865367	0.2524643329808065	1	6
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	Psychiatric	brain	0.5	-586668.1433645542	0.08597226673737168	0.47660272560091177	1	18
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	Psychiatric	brain	0.5	-586670.3605042984	-0.018737635924480855	0.14788772243578663	1	21
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558834.4148208688	0.29825929703656584	0.6696807644543976	1	2
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558867.1351735916	-0.16914364648982882	0.776670922223177	1	2
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558854.0148773303	-0.26063311845064163	0.4896876225027369	1	3
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	Oncology	bone_stromal	0.5	-196866.10684057995	-0.3187204137793742	0.9999999995279747	4	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.5	-197341.5375064571	0.4771003887290135	0.9995724760891639	2	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	Oncology	bone_stromal	0.5	-197470.7139465762	-1.4799692979140673	0.9213889990533365	2	2
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65171.15219944055	-0.01408660569722997	0.11804925292549084	1	22
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65185.501120817804	0.10656342954462161	0.2199066503688073	2	10
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65194.03399423489	-0.03220886545750545	0.10129489192490648	1	25
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.5	-684837.2451203968	-0.37000023026484996	0.45632745266777885	3	3
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	Neurologic	brain	0.5	-684935.7314965705	-0.8535087044583634	0.8983534146623289	3	4
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.5	-684916.5977417224	0.28417462785728276	0.9999983399617229	2	1
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740121.2164730537	0.010929950047284365	0.11688434785183666	1	48
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740105.9370380939	-0.04049110761843622	0.1386372200704633	2	14
+A_single	Borzoi Mean-6 PC0 (6,385 tracks)	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740110.1869858624	0.7774016690673307	0.8723684137928948	1	3
+A_single	Borzoi Max-6 PC0	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420053.2114349217	-2.7453715477022342	0.9999999999999996	5	1
+A_single	Borzoi Max-6 PC0	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420690.2214110195	-0.06998712162021548	0.9105285935381594	2	4
+A_single	Borzoi Max-6 PC0	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420726.6015052655	0.012830837804358453	0.9232409749017748	1	2
+A_single	Borzoi Max-6 PC0	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	Oncology	kidney	0.5	-198251.2660696476	0.5531234537775163	0.9999999999999998	5	1
+A_single	Borzoi Max-6 PC0	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.5	-198898.66497596126	0.25286901750951074	1.0	4	1
+A_single	Borzoi Max-6 PC0	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.5	-198978.61629526992	-0.006926415691850707	0.05368853055150169	1	53
+A_single	Borzoi Max-6 PC0	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	Neurologic	brain	0.5	-691646.0221425636	-0.14666818908881396	0.8030131823972402	2	2
+A_single	Borzoi Max-6 PC0	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.5	-691548.7810180353	-0.054328928934410214	0.9999999999295186	2	1
+A_single	Borzoi Max-6 PC0	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	Neurologic	brain	0.5	-691685.5329456441	0.048576516448520124	0.9999999303042589	3	1
+A_single	Borzoi Max-6 PC0	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32918.391425878195	-0.04836639450513758	0.8824136958563847	1	8
+A_single	Borzoi Max-6 PC0	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32774.63564777386	6.369563212472713	0.9981693875494269	3	1
+A_single	Borzoi Max-6 PC0	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32830.44912797925	-0.00028632746398216113	0.5927063009307236	2	4
+A_single	Borzoi Max-6 PC0	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	Autoimmune	myeloid	0.25	-56582.7454911171	0.46231432718923315	0.9999999982868334	5	1
+A_single	Borzoi Max-6 PC0	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.25	-57001.97072675847	-0.10097781071817735	0.17651337555879387	1	26
+A_single	Borzoi Max-6 PC0	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	Autoimmune	myeloid	0.25	-57069.31387307776	-0.006843862785899546	0.9929155279073391	2	1
+A_single	Borzoi Max-6 PC0	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.25	-114593.12408868958	0.12867517553968355	0.9999893197478144	4	1
+A_single	Borzoi Max-6 PC0	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.25	-114623.60083129174	0.21430031677300576	0.3392658601003544	1	9
+A_single	Borzoi Max-6 PC0	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.25	-114633.50220512622	0.28061969665577635	0.3026808118606268	1	10
+A_single	Borzoi Max-6 PC0	Major_Depression_L1_chr18_53226k	Major_Depression	Psychiatric	brain	0.25	-513594.0781116655	-0.02657345141051337	0.15282973006436085	2	52
+A_single	Borzoi Max-6 PC0	Major_Depression_L2_chr18_37666k	Major_Depression	Psychiatric	brain	0.25	-513566.25403168995	0.012775054143276066	0.17676506192050734	0	58
+A_single	Borzoi Max-6 PC0	Major_Depression_L3_chr4_139925k	Major_Depression	Psychiatric	brain	0.25	-512347.7676836781	-0.006695518270134926	0.5135303675865585	1	8
+A_single	Borzoi Max-6 PC0	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	Autoimmune	lymphoid	0.25	-511985.73305435345	0.030289838614407927	0.26881344530178386	1	10
+A_single	Borzoi Max-6 PC0	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	Autoimmune	lymphoid	0.25	-511972.4181877802	0.33446135389385745	0.9482280736089318	2	2
+A_single	Borzoi Max-6 PC0	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.25	-511880.7683454533	-0.10562702070455998	0.9999999946336037	3	1
+A_single	Borzoi Max-6 PC0	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	Autoimmune	lymphoid	0.25	-738541.4010370874	0.5641848053783178	0.7325302364988042	1	4
+A_single	Borzoi Max-6 PC0	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	Autoimmune	lymphoid	0.25	-738517.2056068442	0.09882167691830546	0.9999648951874791	3	1
+A_single	Borzoi Max-6 PC0	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	Autoimmune	lymphoid	0.25	-738586.1676049237	-0.04966420365963131	0.3257505952427405	2	14
+A_single	Borzoi Max-6 PC0	Migraine_L1_chr12_57133k	Migraine	Neurologic	brain	0.25	-687556.4295223478	0.08163662254810333	0.8380283885017101	1	2
+A_single	Borzoi Max-6 PC0	Migraine_L2_chr6_96611k	Migraine	Neurologic	brain	0.25	-687575.6100067032	-0.034913034876808524	0.2586274080582197	1	16
+A_single	Borzoi Max-6 PC0	Migraine_L3_chr12_4416k	Migraine	Neurologic	brain	0.25	-687597.7289064083	0.07901304622646421	0.5355782161488707	1	5
+A_single	Borzoi Max-6 PC0	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.25	-1461579.3853097337	0.0074933290015906096	0.9878032648676959	3	1
+A_single	Borzoi Max-6 PC0	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.25	-1462439.381858059	0.20538963889703155	1.0	5	1
+A_single	Borzoi Max-6 PC0	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.25	-1462435.3826332719	-0.6728442690800875	0.9970472998333041	4	1
+A_single	Borzoi Max-6 PC0	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.25	-154313.16995411203	-0.019283163885120302	1.0	5	1
+A_single	Borzoi Max-6 PC0	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.25	-156207.72814895827	0.015821954904822633	0.9893242490435407	5	1
+A_single	Borzoi Max-6 PC0	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.25	-156483.5019531731	-0.24736789404414594	0.947122538911576	1	2
+A_single	Borzoi Max-6 PC0	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	Metabolic	pancreas_metab	0.25	-810282.38954379	-0.0885077629936859	1.0	5	1
+A_single	Borzoi Max-6 PC0	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	Metabolic	pancreas_metab	0.25	-845840.8443427787	-0.02136103285010904	0.9805058201668705	3	1
+A_single	Borzoi Max-6 PC0	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	Metabolic	pancreas_metab	0.25	-817402.1825592197	0.14115066232625395	0.509567811240192	2	2
+A_single	Borzoi Max-6 PC0	Hypertension_L1_chr10_114045k	Hypertension	Cardiovascular	vascular_heart	0.25	-687487.1836194859	0.49090861075092107	0.7869802217904238	4	4
+A_single	Borzoi Max-6 PC0	Hypertension_L2_chr4_155718k	Hypertension	Cardiovascular	vascular_heart	0.25	-687543.3078041113	-0.03695281280670315	0.2319186268461595	3	8
+A_single	Borzoi Max-6 PC0	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.25	-687480.2666544904	-0.0667289043776691	0.32034827703882274	2	6
+A_single	Borzoi Max-6 PC0	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	Psychiatric	brain	0.25	-586666.6222515753	-0.024369377293623984	0.2576372137641064	1	6
+A_single	Borzoi Max-6 PC0	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	Psychiatric	brain	0.25	-586668.1959158613	0.03342095960397273	0.26529881604168637	1	19
+A_single	Borzoi Max-6 PC0	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	Psychiatric	brain	0.25	-586670.3647163004	-0.0229496379615739	0.14047987540969087	1	21
+A_single	Borzoi Max-6 PC0	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.25	-558834.5252946463	0.1877855195198208	0.6243088651822395	1	2
+A_single	Borzoi Max-6 PC0	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.25	-558867.0980041557	-0.1319742106134072	0.780742512399229	1	2
+A_single	Borzoi Max-6 PC0	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.25	-558853.8538348554	-0.0995906435418874	0.48468943669819886	1	3
+A_single	Borzoi Max-6 PC0	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	Oncology	bone_stromal	0.25	-196865.8841666533	-0.09604648713138886	0.999999999584797	4	1
+A_single	Borzoi Max-6 PC0	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.25	-197341.83990426623	0.17470257959212177	0.9995720957153486	2	1
+A_single	Borzoi Max-6 PC0	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	Oncology	bone_stromal	0.25	-197470.72669517502	-1.4927178967336658	0.9251866696904758	2	2
+A_single	Borzoi Max-6 PC0	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	Autoimmune	myeloid	0.25	-65171.16528751238	-0.027174677525181323	0.10931672599256004	1	22
+A_single	Borzoi Max-6 PC0	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.25	-65185.55328125822	0.05440298913163133	0.22613681307362565	2	10
+A_single	Borzoi Max-6 PC0	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	Autoimmune	myeloid	0.25	-65194.005230537565	-0.0034451681349310093	0.11259286494385301	1	25
+A_single	Borzoi Max-6 PC0	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.25	-684836.9892823825	-0.11416221596300602	0.4010975938533323	3	3
+A_single	Borzoi Max-6 PC0	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	Neurologic	brain	0.25	-684935.1011270296	-0.2231391635723412	0.9127340860221209	3	4
+A_single	Borzoi Max-6 PC0	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.25	-684916.7826680343	0.09924831590615213	0.9999982953809812	2	1
+A_single	Borzoi Max-6 PC0	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.25	-740121.2067595411	0.020643462659791112	0.11349818080968277	1	48
+A_single	Borzoi Max-6 PC0	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.25	-740105.9262517225	-0.029704736196435988	0.14545173788251642	2	14
+A_single	Borzoi Max-6 PC0	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.25	-740110.241098359	0.7232891725143418	0.8222543580818127	1	3
+A_single	Borzoi L2-102	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.25	-420051.3166141884	-0.8505508144153282	0.9999999999999993	5	1
+A_single	Borzoi L2-102	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.25	-420690.0877172538	0.06370664411224425	0.921043556289853	2	3
+A_single	Borzoi L2-102	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.25	-420726.4881184008	0.1262177025200799	0.9082729737264514	1	2
+A_single	Borzoi L2-102	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	Oncology	kidney	0.25	-198251.36978961443	0.4494034869421739	0.9999999999999998	5	1
+A_single	Borzoi L2-102	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.25	-198898.52999492368	0.38785005509271286	1.0	4	1
+A_single	Borzoi L2-102	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.25	-198978.61534258607	-0.0059737318370025605	0.05702846570153519	1	53
+A_single	Borzoi L2-102	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	Neurologic	brain	0.25	-691645.6900303863	0.18544398818630725	0.7890272704137897	2	2
+A_single	Borzoi L2-102	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.25	-691549.0288694843	-0.3021803779993206	0.9999999997306518	1	1
+A_single	Borzoi L2-102	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	Neurologic	brain	0.25	-691685.2753103821	0.3062117784284055	0.9999999422844525	3	1
+A_single	Borzoi L2-102	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	Autoimmune	lymphoid	0.25	-32918.40481759829	-0.06175811459979741	0.8779124048396744	1	8
+A_single	Borzoi L2-102	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.25	-32775.154952468016	5.850258518315968	0.9984715415922581	3	1
+A_single	Borzoi L2-102	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	Autoimmune	lymphoid	0.25	-32830.36443955237	0.0844020994118182	0.559782241341733	2	4
+A_single	Borzoi L2-102	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	Autoimmune	myeloid	0.5	-56583.05895550718	0.14884993711166317	0.999999999335603	5	1
+A_single	Borzoi L2-102	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57002.15564786497	-0.2858989172236761	0.18469827342176304	1	26
+A_single	Borzoi L2-102	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	Autoimmune	myeloid	0.5	-57069.718927166105	-0.41189795113314176	0.9909431259871141	2	1
+A_single	Borzoi L2-102	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114592.17861210198	1.0741517631395254	0.9999929090110194	5	1
+A_single	Borzoi L2-102	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114623.12878463148	0.6863469770323718	0.4226397172420333	1	7
+A_single	Borzoi L2-102	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114633.40298977721	0.3798350456636399	0.3625038536294234	1	9
+A_single	Borzoi L2-102	Major_Depression_L1_chr18_53226k	Major_Depression	Psychiatric	brain	0.5	-513594.1189714218	-0.06743320770328864	0.16098949091402126	2	51
+A_single	Borzoi L2-102	Major_Depression_L2_chr18_37666k	Major_Depression	Psychiatric	brain	0.5	-513566.3101500933	-0.04334334918530658	0.17327769953848227	0	58
+A_single	Borzoi L2-102	Major_Depression_L3_chr4_139925k	Major_Depression	Psychiatric	brain	0.5	-512347.70385456143	0.057133598369546235	0.4963179099843761	1	6
+A_single	Borzoi L2-102	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511985.6940986035	0.06924558855826035	0.34564268876198556	1	10
+A_single	Borzoi L2-102	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511971.7800028841	0.9726462499820627	0.9831483139631556	2	1
+A_single	Borzoi L2-102	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511880.94407592807	-0.28135749546345323	0.9999999922045547	3	1
+A_single	Borzoi L2-102	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	Autoimmune	lymphoid	0.25	-738541.6412457206	0.3239761722506955	0.6220910705546663	1	4
+A_single	Borzoi L2-102	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	Autoimmune	lymphoid	0.25	-738517.0935191576	0.21090936346445233	0.9999590099750258	3	1
+A_single	Borzoi L2-102	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	Autoimmune	lymphoid	0.25	-738586.1728823407	-0.05494162067770958	0.31233736698203884	2	14
+A_single	Borzoi L2-102	Migraine_L1_chr12_57133k	Migraine	Neurologic	brain	0.25	-687556.3381897676	0.1729692027438432	0.85762662583186	1	2
+A_single	Borzoi L2-102	Migraine_L2_chr6_96611k	Migraine	Neurologic	brain	0.25	-687575.5307335512	0.04436011705547571	0.331441448248336	1	15
+A_single	Borzoi L2-102	Migraine_L3_chr12_4416k	Migraine	Neurologic	brain	0.25	-687597.6340868678	0.17383258673362434	0.5281910501575835	1	5
+A_single	Borzoi L2-102	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.25	-1461579.4249802716	-0.0321772089228034	0.9871550683700004	3	1
+A_single	Borzoi L2-102	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.25	-1462437.646131337	1.9411163609474897	1.0	4	1
+A_single	Borzoi L2-102	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.25	-1462435.4102836293	-0.7004946265369654	0.9975878028529376	4	1
+A_single	Borzoi L2-102	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.25	-154154.07187193914	159.07879900900298	1.0	5	1
+A_single	Borzoi L2-102	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.25	-156207.8625029757	-0.11853206253726967	0.9900026136334253	5	1
+A_single	Borzoi L2-102	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.25	-156483.58817544254	-0.3335901634709444	0.9450677439556874	1	2
+A_single	Borzoi L2-102	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-810282.7675671354	-0.4665311083663255	1.0	5	1
+A_single	Borzoi L2-102	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-845840.8196430337	0.0033387121511623263	0.9830221038230762	3	1
+A_single	Borzoi L2-102	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-817400.1377543876	2.185955494409427	0.9954029012885464	2	1
+A_single	Borzoi L2-102	Hypertension_L1_chr10_114045k	Hypertension	Cardiovascular	vascular_heart	0.5	-687487.0067170161	0.6678110805805773	0.8538022195242072	5	4
+A_single	Borzoi L2-102	Hypertension_L2_chr4_155718k	Hypertension	Cardiovascular	vascular_heart	0.5	-687543.5265742402	-0.25572294171433896	0.22677316309022044	3	8
+A_single	Borzoi L2-102	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.5	-687480.3371169417	-0.13719135569408536	0.4352368255607295	2	6
+A_single	Borzoi L2-102	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	Psychiatric	brain	0.5	-586666.6931348266	-0.09525262855459005	0.26131015334968666	1	6
+A_single	Borzoi L2-102	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	Psychiatric	brain	0.5	-586668.0819601109	0.14737670996692032	0.3824754595545139	1	17
+A_single	Borzoi L2-102	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	Psychiatric	brain	0.5	-586670.38238165	-0.04061498760711402	0.1308914580653029	1	21
+A_single	Borzoi L2-102	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558834.2131744864	0.49990567937493324	0.7771756060000804	1	2
+A_single	Borzoi L2-102	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558867.6420561	-0.6760261548915878	0.7184619281417499	1	2
+A_single	Borzoi L2-102	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558854.0392327701	-0.28498855826910585	0.512833773487921	1	3
+A_single	Borzoi L2-102	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	Oncology	bone_stromal	0.5	-196870.28284758973	-4.494727423560107	0.9999999993337534	3	1
+A_single	Borzoi L2-102	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.5	-197341.27138540265	0.743221443175571	0.9994609396973921	2	1
+A_single	Borzoi L2-102	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	Oncology	bone_stromal	0.5	-197470.47858793443	-1.2446106561401393	0.8815057470721754	2	3
+A_single	Borzoi L2-102	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65171.152399599254	-0.014286764402640983	0.20969709249947543	1	22
+A_single	Borzoi L2-102	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65185.51150530443	0.09617894292023266	0.2858056846752727	2	10
+A_single	Borzoi L2-102	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65194.077377882735	-0.0755925133053097	0.11605958621361301	1	25
+A_single	Borzoi L2-102	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.5	-684837.361007412	-0.4858872453914955	0.4292966374506625	3	3
+A_single	Borzoi L2-102	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	Neurologic	brain	0.5	-684935.7969342254	-0.9189463593065739	0.8740443379752231	2	4
+A_single	Borzoi L2-102	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.5	-684916.6169775949	0.26493875531014055	0.9999983922074402	2	1
+A_single	Borzoi L2-102	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740121.1125486607	0.11485434300266206	0.17206976685467867	1	45
+A_single	Borzoi L2-102	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740105.9526928625	-0.05614587618038058	0.153527353414193	2	14
+A_single	Borzoi L2-102	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740110.3004708225	0.6639167090179399	0.8607252133106544	1	3
+A_single	Borzoi RNA-PC0	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420051.34363673767	-0.8775733636575751	0.9999999999999993	5	1
+A_single	Borzoi RNA-PC0	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420690.4826269579	-0.33120305999182165	0.9151325128374986	2	3
+A_single	Borzoi RNA-PC0	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420726.68362964824	-0.06929354491876438	0.8675440154025835	1	2
+A_single	Borzoi RNA-PC0	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	Oncology	kidney	0.5	-198251.77650007114	0.04269303023465909	0.9999999999999996	5	1
+A_single	Borzoi RNA-PC0	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.5	-198898.40998619195	0.5078587868192699	1.0	4	1
+A_single	Borzoi RNA-PC0	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.5	-198978.61814566315	-0.008776808914262801	0.05336130225931257	1	53
+A_single	Borzoi RNA-PC0	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	Neurologic	brain	0.5	-691645.5508111384	0.3246632361551747	0.8177658731401319	2	2
+A_single	Borzoi RNA-PC0	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.5	-691549.539076047	-0.8123869406990707	0.9999999996948883	1	1
+A_single	Borzoi RNA-PC0	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	Neurologic	brain	0.5	-691684.4354054505	1.1461167100351304	0.9999999708137625	3	1
+A_single	Borzoi RNA-PC0	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32918.19754340069	0.1455160830009845	0.8980986741785152	1	7
+A_single	Borzoi RNA-PC0	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32775.63458945962	5.370621526708419	0.9980591900689073	3	1
+A_single	Borzoi RNA-PC0	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32829.85317935709	0.5956622946978314	0.6932280168637999	2	3
+A_single	Borzoi RNA-PC0	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	Autoimmune	myeloid	0.5	-56583.28006827229	-0.07226282799820183	0.9999999995400848	5	1
+A_single	Borzoi RNA-PC0	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57002.12308799278	-0.25333904503349913	0.21451780538783805	1	24
+A_single	Borzoi RNA-PC0	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	Autoimmune	myeloid	0.5	-57069.26671815516	0.04031105981266592	0.993181597982735	2	1
+A_single	Borzoi RNA-PC0	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114593.45148658051	-0.19872271538770292	0.9999845107368135	3	1
+A_single	Borzoi RNA-PC0	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114622.9557300044	0.8594016041170107	0.4794250171562682	1	6
+A_single	Borzoi RNA-PC0	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114633.29110142431	0.4917233985615894	0.4213137021839586	1	9
+A_single	Borzoi RNA-PC0	Major_Depression_L1_chr18_53226k	Major_Depression	Psychiatric	brain	0.5	-513594.0602672092	-0.008728995104320347	0.15423324803402227	2	52
+A_single	Borzoi RNA-PC0	Major_Depression_L2_chr18_37666k	Major_Depression	Psychiatric	brain	0.5	-513566.2639274286	0.00287931552156806	0.17529323160631016	0	58
+A_single	Borzoi RNA-PC0	Major_Depression_L3_chr4_139925k	Major_Depression	Psychiatric	brain	0.5	-512347.7982906287	-0.03730246890336275	0.5245803595245784	1	8
+A_single	Borzoi RNA-PC0	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511985.94641956093	-0.18307536887004972	0.25745971806361956	1	11
+A_single	Borzoi RNA-PC0	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511972.60792983416	0.1447192999185063	0.9287868601779625	1	2
+A_single	Borzoi RNA-PC0	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511881.1637577799	-0.5010393473203294	0.9999999910058629	3	1
+A_single	Borzoi RNA-PC0	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738540.6813475335	1.2838743593310937	0.8948522512911863	1	3
+A_single	Borzoi RNA-PC0	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738516.9475932426	0.3568352784495801	0.9999687080447057	3	1
+A_single	Borzoi RNA-PC0	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738586.3318744061	-0.21393368602730334	0.2789742651717647	2	14
+A_single	Borzoi RNA-PC0	Migraine_L1_chr12_57133k	Migraine	Neurologic	brain	0.5	-687556.5644760497	-0.05331707943696529	0.8837553793672448	1	2
+A_single	Borzoi RNA-PC0	Migraine_L2_chr6_96611k	Migraine	Neurologic	brain	0.5	-687575.7440719274	-0.16897825908381492	0.2054615734514117	1	14
+A_single	Borzoi RNA-PC0	Migraine_L3_chr12_4416k	Migraine	Neurologic	brain	0.5	-687597.6670508541	0.14086860045790672	0.5187855965864597	1	5
+A_single	Borzoi RNA-PC0	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1461579.383362856	0.009440206689760089	0.9878017047360823	3	1
+A_single	Borzoi RNA-PC0	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1462439.6337756696	-0.0465279717464	1.0	5	1
+A_single	Borzoi RNA-PC0	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1462435.8049077904	-1.0951187876053154	0.9968820286117019	4	1
+A_single	Borzoi RNA-PC0	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.5	-154312.28440694508	0.8662640030670445	1.0	5	1
+A_single	Borzoi RNA-PC0	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.5	-156207.89438822275	-0.15041730957455002	0.9876731213369279	5	1
+A_single	Borzoi RNA-PC0	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.5	-156484.24470852254	-0.9901232434785925	0.9507391293572741	1	1
+A_single	Borzoi RNA-PC0	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	Metabolic	pancreas_metab	0.25	-810282.3467426284	-0.04570660134777427	1.0	5	1
+A_single	Borzoi RNA-PC0	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	Metabolic	pancreas_metab	0.25	-845840.8465299724	-0.02354822657071054	0.9808880703702523	3	1
+A_single	Borzoi RNA-PC0	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	Metabolic	pancreas_metab	0.25	-817402.0652625803	0.2584473016904667	0.5347899211966529	2	2
+A_single	Borzoi RNA-PC0	Hypertension_L1_chr10_114045k	Hypertension	Cardiovascular	vascular_heart	0.25	-687487.5871050594	0.08742303727194667	0.6932092544225887	4	5
+A_single	Borzoi RNA-PC0	Hypertension_L2_chr4_155718k	Hypertension	Cardiovascular	vascular_heart	0.25	-687543.2934832617	-0.02263196324929595	0.22441337698072528	3	8
+A_single	Borzoi RNA-PC0	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.25	-687480.2320914477	-0.03216586168855429	0.335546250489958	2	5
+A_single	Borzoi RNA-PC0	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	Psychiatric	brain	0.25	-586666.5686286577	0.029253540327772498	0.2574554533421659	1	6
+A_single	Borzoi RNA-PC0	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	Psychiatric	brain	0.25	-586668.2652955381	-0.03595871722791344	0.25732933443133654	1	19
+A_single	Borzoi RNA-PC0	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	Psychiatric	brain	0.25	-586670.377004586	-0.035237923613749444	0.13891864470988124	1	22
+A_single	Borzoi RNA-PC0	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.25	-558834.6872046494	0.02587551635224372	0.5393531560567377	1	2
+A_single	Borzoi RNA-PC0	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.25	-558866.9896717686	-0.02364182355813682	0.7812419021542807	1	2
+A_single	Borzoi RNA-PC0	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.25	-558853.8503105167	-0.09606630483176559	0.4918186586133855	1	3
+A_single	Borzoi RNA-PC0	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	Oncology	bone_stromal	0.5	-196865.85110936788	-0.06298920171684586	0.9999999995556357	4	1
+A_single	Borzoi RNA-PC0	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.5	-197341.98857569345	0.026031152374343947	0.9995785190405251	2	1
+A_single	Borzoi RNA-PC0	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	Oncology	bone_stromal	0.5	-197469.23261541556	0.001361862727208063	0.1517524680417871	2	12
+A_single	Borzoi RNA-PC0	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65171.13956653436	-0.0014536995076923631	0.08848631045858535	1	22
+A_single	Borzoi RNA-PC0	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65185.362157156866	0.24552709048293764	0.2235044449415462	2	9
+A_single	Borzoi RNA-PC0	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65193.99967721946	0.0021081499726278707	0.1133418178147596	1	25
+A_single	Borzoi RNA-PC0	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.5	-684837.174231675	-0.2991115084150806	0.48462039230828957	3	3
+A_single	Borzoi RNA-PC0	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	Neurologic	brain	0.5	-684935.7475209982	-0.8695331321796402	0.8989751045366141	3	4
+A_single	Borzoi RNA-PC0	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.5	-684916.6854304894	0.1964858608553186	0.9999987615390109	1	1
+A_single	Borzoi RNA-PC0	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740121.2308787412	-0.00347573752515018	0.09987680442341518	1	49
+A_single	Borzoi RNA-PC0	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740105.8968554989	-0.00030851259361952543	0.14701175441336423	2	14
+A_single	Borzoi RNA-PC0	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740109.4688392682	1.4955482633085921	0.9470029750497541	1	2
+A_single	Borzoi GTEx-RNA-PC0	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.75	-420052.23822367087	-1.7721602968522348	0.9999999999999993	5	1
+A_single	Borzoi GTEx-RNA-PC0	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.75	-420691.0605267736	-0.909102875739336	0.9022906416522845	2	4
+A_single	Borzoi GTEx-RNA-PC0	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.75	-420726.65832435567	-0.043988252349663526	0.8664904564829516	1	2
+A_single	Borzoi GTEx-RNA-PC0	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	Oncology	kidney	0.75	-198251.72545593808	0.09373716328991577	0.9999999999999996	5	1
+A_single	Borzoi GTEx-RNA-PC0	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.75	-198898.18593751572	0.7319074630504474	1.0	3	1
+A_single	Borzoi GTEx-RNA-PC0	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.75	-198978.6230576947	-0.013688840466784313	0.046741435913988716	1	52
+A_single	Borzoi GTEx-RNA-PC0	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	Neurologic	brain	0.75	-691646.4989688556	-0.6234944810857996	0.8138333804911592	2	2
+A_single	Borzoi GTEx-RNA-PC0	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.75	-691549.2340127842	-0.5073236778844148	0.9999999997415849	1	1
+A_single	Borzoi GTEx-RNA-PC0	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	Neurologic	brain	0.75	-691684.7308628813	0.8506592792691663	0.9999999701939937	3	1
+A_single	Borzoi GTEx-RNA-PC0	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	Autoimmune	lymphoid	0.75	-32918.23888431899	0.10417516469897237	0.8946686778112771	1	7
+A_single	Borzoi GTEx-RNA-PC0	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.75	-32781.19108228191	-0.18587129558000015	0.91254687074269	2	2
+A_single	Borzoi GTEx-RNA-PC0	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	Autoimmune	lymphoid	0.75	-32829.60599052317	0.8428511286183493	0.7718217551626835	2	3
+A_single	Borzoi GTEx-RNA-PC0	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	Autoimmune	myeloid	0.75	-56583.48218641212	-0.27438096782861976	0.9999999998671414	5	1
+A_single	Borzoi GTEx-RNA-PC0	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.75	-57002.324907686656	-0.4551587389069027	0.20505484523096518	1	24
+A_single	Borzoi GTEx-RNA-PC0	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	Autoimmune	myeloid	0.75	-57069.31674640585	-0.009717190878291149	0.9929112742498357	2	1
+A_single	Borzoi GTEx-RNA-PC0	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.75	-114594.0085677453	-0.755803880179883	0.9999785621766591	3	1
+A_single	Borzoi GTEx-RNA-PC0	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.75	-114623.17476586445	0.6403657440678217	0.5033693792497907	1	5
+A_single	Borzoi GTEx-RNA-PC0	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.75	-114632.81450778186	0.9683170410135062	0.4158679181659708	1	5
+A_single	Borzoi GTEx-RNA-PC0	Major_Depression_L1_chr18_53226k	Major_Depression	Psychiatric	brain	0.75	-513594.0547256159	-0.003187401802279055	0.15524366033460235	2	52
+A_single	Borzoi GTEx-RNA-PC0	Major_Depression_L2_chr18_37666k	Major_Depression	Psychiatric	brain	0.75	-513566.2673452522	-0.0005385081167332828	0.1763292497952934	0	58
+A_single	Borzoi GTEx-RNA-PC0	Major_Depression_L3_chr4_139925k	Major_Depression	Psychiatric	brain	0.75	-512347.75837064965	0.0026175101520493627	0.5351948382511353	1	7
+A_single	Borzoi GTEx-RNA-PC0	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	Autoimmune	lymphoid	0.75	-511986.0835618398	-0.3202176477643661	0.2444575699851138	1	10
+A_single	Borzoi GTEx-RNA-PC0	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	Autoimmune	lymphoid	0.75	-511972.5578924687	0.1947566653834656	0.9307507486040081	1	2
+A_single	Borzoi GTEx-RNA-PC0	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.75	-511882.3264831383	-1.6637647057068534	0.999999986051855	2	1
+A_single	Borzoi GTEx-RNA-PC0	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738540.6649541253	1.3002677675103769	0.8925970227441685	1	3
+A_single	Borzoi GTEx-RNA-PC0	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738516.8967398447	0.40768867637962103	0.999969937410155	3	1
+A_single	Borzoi GTEx-RNA-PC0	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738586.1541110775	-0.03617035748902708	0.3031661543426486	2	15
+A_single	Borzoi GTEx-RNA-PC0	Migraine_L1_chr12_57133k	Migraine	Neurologic	brain	0.5	-687555.9605863886	0.5505725817056373	0.9457706846782489	1	2
+A_single	Borzoi GTEx-RNA-PC0	Migraine_L2_chr6_96611k	Migraine	Neurologic	brain	0.5	-687575.7379645269	-0.16287085856311023	0.21535492140136814	1	14
+A_single	Borzoi GTEx-RNA-PC0	Migraine_L3_chr12_4416k	Migraine	Neurologic	brain	0.5	-687597.6755961276	0.13232332689221948	0.5219050947016179	1	5
+A_single	Borzoi GTEx-RNA-PC0	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1461579.3915735916	0.0012294710613787174	0.9877916706511003	3	1
+A_single	Borzoi GTEx-RNA-PC0	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1462439.5772762531	0.00997144472785294	1.0	5	1
+A_single	Borzoi GTEx-RNA-PC0	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1462435.7435554455	-1.0337664426770061	0.9966306936284225	4	1
+A_single	Borzoi GTEx-RNA-PC0	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.5	-154311.83853987147	1.312131076672813	1.0	5	1
+A_single	Borzoi GTEx-RNA-PC0	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.5	-156207.99862895333	-0.2546580401540268	0.988350615243959	5	1
+A_single	Borzoi GTEx-RNA-PC0	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.5	-156484.36662906368	-1.11204378461116	0.955441288900641	1	1
+A_single	Borzoi GTEx-RNA-PC0	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-810282.373667024	-0.0726309969322756	1.0	5	1
+A_single	Borzoi GTEx-RNA-PC0	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-845840.8382572421	-0.01527549629099667	0.9806508072809187	3	1
+A_single	Borzoi GTEx-RNA-PC0	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-817400.0819884555	2.2417214264860377	0.9801669947316811	2	1
+A_single	Borzoi GTEx-RNA-PC0	Hypertension_L1_chr10_114045k	Hypertension	Cardiovascular	vascular_heart	0.5	-687487.4923088701	0.18221922661177814	0.7360920066785008	4	4
+A_single	Borzoi GTEx-RNA-PC0	Hypertension_L2_chr4_155718k	Hypertension	Cardiovascular	vascular_heart	0.5	-687543.3116736852	-0.040822386741638184	0.3256163660665502	3	8
+A_single	Borzoi GTEx-RNA-PC0	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.5	-687480.2113252967	-0.011399710667319596	0.36213619146117926	2	5
+A_single	Borzoi GTEx-RNA-PC0	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	Psychiatric	brain	0.5	-586666.5561983337	0.04168386431410909	0.2569290192633611	1	6
+A_single	Borzoi GTEx-RNA-PC0	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	Psychiatric	brain	0.5	-586668.4061266063	-0.17678978538606316	0.32440854348178083	1	19
+A_single	Borzoi GTEx-RNA-PC0	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	Psychiatric	brain	0.5	-586670.3945818335	-0.05281517107505351	0.13862147541105663	1	22
+A_single	Borzoi GTEx-RNA-PC0	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558834.6907017751	0.02237839065492153	0.5397400105386194	1	2
+A_single	Borzoi GTEx-RNA-PC0	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558866.9965260501	-0.030496105086058378	0.7796655472563051	1	2
+A_single	Borzoi GTEx-RNA-PC0	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558853.9902093179	-0.23596510605420917	0.4896792510050314	1	3
+A_single	Borzoi GTEx-RNA-PC0	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	Oncology	bone_stromal	0.75	-196865.87634940186	-0.08822923569823615	0.9999999995577973	4	1
+A_single	Borzoi GTEx-RNA-PC0	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.75	-197342.014307738	0.0002991078363265842	0.999576343681891	2	1
+A_single	Borzoi GTEx-RNA-PC0	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	Oncology	bone_stromal	0.75	-197470.72905799674	-1.495080718450481	0.9261130393390932	2	2
+A_single	Borzoi GTEx-RNA-PC0	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	Autoimmune	myeloid	0.75	-65171.13960468929	-0.001491854440246243	0.08625317962747236	1	22
+A_single	Borzoi GTEx-RNA-PC0	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.75	-65185.21800347692	0.38968077042954974	0.3119121120637045	2	8
+A_single	Borzoi GTEx-RNA-PC0	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	Autoimmune	myeloid	0.75	-65193.93735782043	0.06442754899762804	0.25590284171881295	1	25
+A_single	Borzoi GTEx-RNA-PC0	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.75	-684837.2136891382	-0.3385689716087654	0.4140216919855826	3	3
+A_single	Borzoi GTEx-RNA-PC0	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	Neurologic	brain	0.75	-684936.4837464096	-1.6057585435919464	0.9011291104342938	3	4
+A_single	Borzoi GTEx-RNA-PC0	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.75	-684917.5487687784	-0.6668524282285944	0.9999979669486321	1	1
+A_single	Borzoi GTEx-RNA-PC0	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.75	-740121.2452726047	-0.017869601026177406	0.0992819006974186	1	49
+A_single	Borzoi GTEx-RNA-PC0	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.75	-740105.8962531609	0.0002938254037871957	0.14731461799031875	2	14
+A_single	Borzoi GTEx-RNA-PC0	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.75	-740109.0947281031	1.8696594283683226	0.9669372238630836	1	1
+A_single	Borzoi ATAC-PC0	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420051.52456699987	-1.0585036258562468	0.9999999999999993	5	1
+A_single	Borzoi ATAC-PC0	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420690.2528635987	-0.10143970081117004	0.9123197131960852	2	4
+A_single	Borzoi ATAC-PC0	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420726.83201074466	-0.21767464134609327	0.8810710994342648	1	2
+A_single	Borzoi ATAC-PC0	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	Oncology	kidney	0.5	-198251.06120817567	0.7579849257017486	0.9999999999999998	5	1
+A_single	Borzoi ATAC-PC0	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.5	-198897.70089854044	1.2169464383332524	1.0	4	1
+A_single	Borzoi ATAC-PC0	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.5	-198978.61014131605	-0.0007724618189968169	0.058286611335506056	1	53
+A_single	Borzoi ATAC-PC0	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	Neurologic	brain	0.5	-691645.6083346696	0.26713970489799976	0.8127104625097613	2	2
+A_single	Borzoi ATAC-PC0	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.5	-691548.6507314823	0.07595762400887907	0.9999999999636077	1	1
+A_single	Borzoi ATAC-PC0	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	Neurologic	brain	0.5	-691686.0513117998	-0.4697896392317489	0.9999999095478455	3	1
+A_single	Borzoi ATAC-PC0	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32918.42068442533	-0.07762494163762312	0.8765185449638316	1	8
+A_single	Borzoi ATAC-PC0	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32774.7641353975	6.2410755888340645	0.9978803802345905	3	1
+A_single	Borzoi ATAC-PC0	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32830.28011848012	0.16872317166416906	0.5603055408560451	2	4
+A_single	Borzoi ATAC-PC0	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	Autoimmune	myeloid	0.5	-56585.12522619236	-1.9174207480682526	0.999999996383596	5	1
+A_single	Borzoi ATAC-PC0	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57002.176099187745	-0.3063502399963909	0.18313707322773642	1	26
+A_single	Borzoi ATAC-PC0	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	Autoimmune	myeloid	0.5	-57069.40479598421	-0.09776676923502237	0.993553094116274	2	1
+A_single	Borzoi ATAC-PC0	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114592.4106395967	0.8421242684271419	0.9999916705628024	5	1
+A_single	Borzoi ATAC-PC0	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114623.09754551377	0.7175860947463661	0.42453036335766936	1	7
+A_single	Borzoi ATAC-PC0	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114633.50554471703	0.2772801058454206	0.3454480585567432	1	9
+A_single	Borzoi ATAC-PC0	Major_Depression_L1_chr18_53226k	Major_Depression	Psychiatric	brain	0.5	-513594.10257523245	-0.05103701836196706	0.15071949251335293	2	52
+A_single	Borzoi ATAC-PC0	Major_Depression_L2_chr18_37666k	Major_Depression	Psychiatric	brain	0.5	-513566.23153595463	0.035270789463538677	0.1545268574263673	0	58
+A_single	Borzoi ATAC-PC0	Major_Depression_L3_chr4_139925k	Major_Depression	Psychiatric	brain	0.5	-512347.7741222437	-0.01313408388523385	0.4530351268949311	1	7
+A_single	Borzoi ATAC-PC0	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511985.85769545316	-0.09435126109747216	0.5137519395946644	1	8
+A_single	Borzoi ATAC-PC0	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511971.9414071823	0.8112419517710805	0.9704339066175885	2	1
+A_single	Borzoi ATAC-PC0	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511880.85802932084	-0.1953108882298693	0.9999999926106778	3	1
+A_single	Borzoi ATAC-PC0	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	Autoimmune	lymphoid	0.25	-738542.02414095	-0.058919057133607566	0.4653166184951627	1	5
+A_single	Borzoi ATAC-PC0	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	Autoimmune	lymphoid	0.25	-738516.8509450053	0.4534835157683119	0.9999710935908481	3	1
+A_single	Borzoi ATAC-PC0	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	Autoimmune	lymphoid	0.25	-738586.1604356663	-0.04249494627583772	0.34283738385115314	2	14
+A_single	Borzoi ATAC-PC0	Migraine_L1_chr12_57133k	Migraine	Neurologic	brain	0.25	-687556.3979645814	0.11319438891950995	0.8622893887130775	1	2
+A_single	Borzoi ATAC-PC0	Migraine_L2_chr6_96611k	Migraine	Neurologic	brain	0.25	-687575.4901927523	0.08490091597195715	0.31595784244774894	1	15
+A_single	Borzoi ATAC-PC0	Migraine_L3_chr12_4416k	Migraine	Neurologic	brain	0.25	-687597.6880618462	0.1198576083406806	0.4758353824438062	1	5
+A_single	Borzoi ATAC-PC0	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.25	-1461579.3340418858	0.05876117688603699	0.9878570978600583	3	1
+A_single	Borzoi ATAC-PC0	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.25	-1462440.05110605	-0.4638583520427346	1.0	5	1
+A_single	Borzoi ATAC-PC0	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.25	-1462435.2803619357	-0.5705729329492897	0.9975274221604	4	1
+A_single	Borzoi ATAC-PC0	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.25	-154313.24223191457	-0.09156096642254852	1.0	5	1
+A_single	Borzoi ATAC-PC0	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.25	-156207.8143591932	-0.0703882800298743	0.9899990060130966	5	1
+A_single	Borzoi ATAC-PC0	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.25	-156483.23866807777	0.015917201293632388	0.9441530611512867	1	2
+A_single	Borzoi ATAC-PC0	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	Metabolic	pancreas_metab	0.25	-810282.6706962527	-0.36966022569686174	1.0	5	1
+A_single	Borzoi ATAC-PC0	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	Metabolic	pancreas_metab	0.25	-845840.8044156373	0.018566108541563153	0.9803224993401577	3	1
+A_single	Borzoi ATAC-PC0	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	Metabolic	pancreas_metab	0.25	-817402.0548498534	0.268860028591007	0.5532135655387502	2	2
+A_single	Borzoi ATAC-PC0	Hypertension_L1_chr10_114045k	Hypertension	Cardiovascular	vascular_heart	0.25	-687487.5936891987	0.0808388979639858	0.6778792569895215	4	5
+A_single	Borzoi ATAC-PC0	Hypertension_L2_chr4_155718k	Hypertension	Cardiovascular	vascular_heart	0.25	-687543.3340780189	-0.06322672043461353	0.21516363489653	3	8
+A_single	Borzoi ATAC-PC0	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.25	-687480.3519403711	-0.15201478509698063	0.3405959085642779	2	6
+A_single	Borzoi ATAC-PC0	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	Psychiatric	brain	0.25	-586666.6052148178	-0.007332619745284319	0.25600844433177483	1	6
+A_single	Borzoi ATAC-PC0	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	Psychiatric	brain	0.25	-586668.0942104643	0.13512635661754757	0.3270711066973726	1	19
+A_single	Borzoi ATAC-PC0	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	Psychiatric	brain	0.25	-586670.3340493342	0.007717328262515366	0.1472160482155801	1	21
+A_single	Borzoi ATAC-PC0	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.25	-558834.522857471	0.19022269477136433	0.6091644151965244	1	2
+A_single	Borzoi ATAC-PC0	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.25	-558867.0632858023	-0.09725585719570518	0.7852937797997191	1	2
+A_single	Borzoi ATAC-PC0	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.25	-558853.7751010695	-0.020856857649050653	0.4948301751612132	1	3
+A_single	Borzoi ATAC-PC0	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	Oncology	bone_stromal	0.25	-196865.9871815564	-0.19906139024533331	0.9999999995474007	4	1
+A_single	Borzoi ATAC-PC0	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.25	-197341.64870231217	0.36590453365352005	0.9995748385739223	2	1
+A_single	Borzoi ATAC-PC0	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	Oncology	bone_stromal	0.25	-197469.22502864525	0.00894863303983584	0.14870907096854402	2	12
+A_single	Borzoi ATAC-PC0	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	Autoimmune	myeloid	0.25	-65171.11763746794	0.020475366909522563	0.11479996236422574	1	22
+A_single	Borzoi ATAC-PC0	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.25	-65185.653461646456	-0.04577739910746459	0.2367485778433699	2	10
+A_single	Borzoi ATAC-PC0	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	Autoimmune	myeloid	0.25	-65194.0130281394	-0.011242769971431699	0.11628607345094533	1	25
+A_single	Borzoi ATAC-PC0	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.25	-684837.0631090695	-0.18798890290781856	0.4046818027922814	3	3
+A_single	Borzoi ATAC-PC0	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	Neurologic	brain	0.25	-684935.1007502195	-0.22276235348545015	0.9114679925013908	3	4
+A_single	Borzoi ATAC-PC0	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.25	-684916.7287896744	0.1531266758684069	0.9999979747308214	1	1
+A_single	Borzoi ATAC-PC0	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.25	-740121.2318246876	-0.0044216838432475924	0.09976967508807755	1	49
+A_single	Borzoi ATAC-PC0	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.25	-740105.9045696885	-0.008022702182643116	0.142589193656795	2	14
+A_single	Borzoi ATAC-PC0	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.25	-740110.9803198708	-0.015932339243590832	0.5801235265895828	1	5
+A_single	Borzoi DNase-PC0	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420051.5306750878	-1.0646117138094269	0.9999999999999993	5	1
+A_single	Borzoi DNase-PC0	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420689.98546559503	0.165958302852232	0.904172494739849	2	4
+A_single	Borzoi DNase-PC0	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420727.0220142845	-0.40767818118911237	0.8649623617917909	1	2
+A_single	Borzoi DNase-PC0	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	Oncology	kidney	0.5	-198251.0241553031	0.7950377982633654	0.9999999999999998	5	1
+A_single	Borzoi DNase-PC0	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.5	-198897.97844065077	0.9394043280044571	1.0	4	1
+A_single	Borzoi DNase-PC0	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.5	-198978.61243161376	-0.0030627595260739326	0.06219430776326007	1	53
+A_single	Borzoi DNase-PC0	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	Neurologic	brain	0.5	-691645.3988611591	0.47661321540363133	0.812566211624473	2	2
+A_single	Borzoi DNase-PC0	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.5	-691548.5899532235	0.13673588284291327	0.999999999951211	2	1
+A_single	Borzoi DNase-PC0	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	Neurologic	brain	0.5	-691686.1175798397	-0.5360576790990308	0.9999998933080346	3	1
+A_single	Borzoi DNase-PC0	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32918.422510180724	-0.07945069703418994	0.8750570104784822	1	8
+A_single	Borzoi DNase-PC0	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32781.15524117282	-0.15003018648712896	0.8926189797788623	2	2
+A_single	Borzoi DNase-PC0	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32830.33180404712	0.11703760466480162	0.4689681810872005	2	4
+A_single	Borzoi DNase-PC0	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	Autoimmune	myeloid	0.5	-56585.07687046064	-1.8690650163480313	0.9999999964606737	5	1
+A_single	Borzoi DNase-PC0	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57002.16877740207	-0.2990284543193411	0.17909704094473766	1	26
+A_single	Borzoi DNase-PC0	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	Autoimmune	myeloid	0.5	-57069.115906118976	0.19112309599586297	0.9935451092441062	2	1
+A_single	Borzoi DNase-PC0	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114592.41946006454	0.8333038005803246	0.9999929095015031	5	1
+A_single	Borzoi DNase-PC0	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114623.25414970056	0.5609819079545559	0.4158260035078226	1	8
+A_single	Borzoi DNase-PC0	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114633.86712035407	-0.08429553119640332	0.2083752563303931	1	10
+A_single	Borzoi DNase-PC0	Major_Depression_L1_chr18_53226k	Major_Depression	Psychiatric	brain	0.5	-513594.07203456084	-0.020496346754953265	0.15125814402550208	2	52
+A_single	Borzoi DNase-PC0	Major_Depression_L2_chr18_37666k	Major_Depression	Psychiatric	brain	0.5	-513566.22619712225	0.04060962185030803	0.155946239180495	0	58
+A_single	Borzoi DNase-PC0	Major_Depression_L3_chr4_139925k	Major_Depression	Psychiatric	brain	0.5	-512347.83626682655	-0.075278666743543	0.45405961406923645	1	7
+A_single	Borzoi DNase-PC0	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511985.83526340855	-0.07191921648336574	0.5632520910834553	1	9
+A_single	Borzoi DNase-PC0	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511972.41952303686	0.33312609721906483	0.9526023788378358	2	1
+A_single	Borzoi DNase-PC0	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511880.9612342242	-0.29851579159731045	0.9999999923977748	3	1
+A_single	Borzoi DNase-PC0	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	Autoimmune	lymphoid	0.25	-738542.0316456567	-0.06642376387026161	0.4396728569167332	1	5
+A_single	Borzoi DNase-PC0	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	Autoimmune	lymphoid	0.25	-738517.0866243656	0.21780415542889386	0.9999655407506209	3	1
+A_single	Borzoi DNase-PC0	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	Autoimmune	lymphoid	0.25	-738586.1609683031	-0.04302758304402232	0.3579435573022106	2	14
+A_single	Borzoi DNase-PC0	Migraine_L1_chr12_57133k	Migraine	Neurologic	brain	0.25	-687556.3926203984	0.11853857187088579	0.843348578119402	1	2
+A_single	Borzoi DNase-PC0	Migraine_L2_chr6_96611k	Migraine	Neurologic	brain	0.25	-687575.5013012901	0.07379237818531692	0.29800514982151927	1	15
+A_single	Borzoi DNase-PC0	Migraine_L3_chr12_4416k	Migraine	Neurologic	brain	0.25	-687597.6648397781	0.14307967643253505	0.4741920224895566	1	5
+A_single	Borzoi DNase-PC0	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.25	-1461579.2987727951	0.09403026755899191	0.9879138530359219	3	1
+A_single	Borzoi DNase-PC0	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.25	-1462440.1775782353	-0.5903305374085903	1.0	5	1
+A_single	Borzoi DNase-PC0	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.25	-1462435.353962797	-0.6441737941931933	0.9973538254577583	4	1
+A_single	Borzoi DNase-PC0	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.25	-154313.52888928755	-0.3782183394068852	1.0	5	1
+A_single	Borzoi DNase-PC0	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.25	-156207.8137408591	-0.06976994592696428	0.990558175993568	5	1
+A_single	Borzoi DNase-PC0	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.25	-156483.23871409945	0.01587117961025797	0.9435647782028239	1	2
+A_single	Borzoi DNase-PC0	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	Metabolic	pancreas_metab	0.0	-810282.301036027	0.0	1.0	5	1
+A_single	Borzoi DNase-PC0	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	Metabolic	pancreas_metab	0.0	-845840.8229817458	0.0	0.9806093731205449	3	1
+A_single	Borzoi DNase-PC0	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	Metabolic	pancreas_metab	0.0	-817402.323709882	0.0	0.6022643840635715	2	2
+A_single	Borzoi DNase-PC0	Hypertension_L1_chr10_114045k	Hypertension	Cardiovascular	vascular_heart	0.0	-687487.6745280967	0.0	0.6522601273755432	4	5
+A_single	Borzoi DNase-PC0	Hypertension_L2_chr4_155718k	Hypertension	Cardiovascular	vascular_heart	0.0	-687543.2708512985	0.0	0.22448558680042396	3	8
+A_single	Borzoi DNase-PC0	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.0	-687480.199925586	0.0	0.29456658802096825	2	5
+A_single	Borzoi DNase-PC0	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	Psychiatric	brain	0.0	-586666.597882198	0.0	0.259740525423529	1	6
+A_single	Borzoi DNase-PC0	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	Psychiatric	brain	0.0	-586668.2293368209	0.0	0.16155230906845885	1	19
+A_single	Borzoi DNase-PC0	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	Psychiatric	brain	0.0	-586670.3417666624	0.0	0.13849562121360648	1	21
+A_single	Borzoi DNase-PC0	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.0	-558834.7130801658	0.0	0.5230637257164096	1	3
+A_single	Borzoi DNase-PC0	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.0	-558866.9660299451	0.0	0.7850030014490935	1	2
+A_single	Borzoi DNase-PC0	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.0	-558853.7542442118	0.0	0.48744722322588174	1	3
+A_single	Borzoi DNase-PC0	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	Oncology	bone_stromal	0.25	-196865.93767314267	-0.14955297650885768	0.9999999995799732	4	1
+A_single	Borzoi DNase-PC0	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.25	-197341.65874514595	0.3558616998780053	0.9995654754432343	2	1
+A_single	Borzoi DNase-PC0	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	Oncology	bone_stromal	0.25	-197470.74246162124	-1.5084843429503962	0.918098006936873	2	2
+A_single	Borzoi DNase-PC0	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	Autoimmune	myeloid	0.25	-65171.132629750464	0.005483084387378767	0.08867750630892746	1	22
+A_single	Borzoi DNase-PC0	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.25	-65185.58431454095	0.023369706395897083	0.2379570390059632	2	9
+A_single	Borzoi DNase-PC0	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	Autoimmune	myeloid	0.25	-65194.014829662345	-0.01304429291485576	0.11170389783997448	1	25
+A_single	Borzoi DNase-PC0	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.25	-684837.0890956727	-0.21397550613619387	0.40752675707550723	3	3
+A_single	Borzoi DNase-PC0	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	Neurologic	brain	0.25	-684935.0556479723	-0.177660106215626	0.9162493652187308	3	4
+A_single	Borzoi DNase-PC0	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.25	-684916.8194540115	0.06246233871206641	0.9999976957147548	2	1
+A_single	Borzoi DNase-PC0	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.25	-740121.2415773586	-0.014174354844726622	0.10119091573051309	1	49
+A_single	Borzoi DNase-PC0	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.25	-740105.9020684952	-0.005521508865058422	0.13957491676911105	2	14
+A_single	Borzoi DNase-PC0	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.25	-740111.0114239908	-0.04703645932022482	0.545870788843529	1	5
+A_single	Borzoi ChIP-PC0	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420052.0232067427	-1.5571433687000535	0.9999999999999998	5	1
+A_single	Borzoi ChIP-PC0	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420690.0922501751	0.05917372280964628	0.9280969971728563	2	3
+A_single	Borzoi ChIP-PC0	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420726.33909425023	0.27524185308720917	0.9474971856493406	1	2
+A_single	Borzoi ChIP-PC0	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	Oncology	kidney	0.5	-198251.01169338747	0.80749971390469	0.9999999999999998	5	1
+A_single	Borzoi ChIP-PC0	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.5	-198898.54401694462	0.37382803414948285	1.0	4	1
+A_single	Borzoi ChIP-PC0	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.5	-198978.6246992317	-0.015330377471400425	0.04894984868795871	1	52
+A_single	Borzoi ChIP-PC0	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	Neurologic	brain	0.5	-691645.4758268149	0.39964755962137133	0.8226806291467561	2	2
+A_single	Borzoi ChIP-PC0	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.5	-691548.7536592153	-0.026970108970999718	0.9999999998969373	2	1
+A_single	Borzoi ChIP-PC0	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	Neurologic	brain	0.5	-691685.7359020591	-0.15437989856582135	0.9999999540381521	3	1
+A_single	Borzoi ChIP-PC0	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32918.60331955825	-0.26026007455948275	0.8651077992405345	1	8
+A_single	Borzoi ChIP-PC0	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32773.93710957737	7.068101408964139	0.9983108264646222	3	1
+A_single	Borzoi ChIP-PC0	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32830.797869731025	-0.3490280792393605	0.5571124041863577	2	4
+A_single	Borzoi ChIP-PC0	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	Autoimmune	myeloid	0.5	-56584.538365514054	-1.330560069764033	0.999999996617683	5	1
+A_single	Borzoi ChIP-PC0	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57002.21009412774	-0.3403451799895265	0.18701822637939103	1	26
+A_single	Borzoi ChIP-PC0	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	Autoimmune	myeloid	0.5	-57069.38131099634	-0.07428178136615315	0.9941437773912428	2	1
+A_single	Borzoi ChIP-PC0	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114592.26574059318	0.9870232719404157	0.9999933228731583	4	1
+A_single	Borzoi ChIP-PC0	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114623.36788202562	0.44724958289589267	0.42798763512207005	1	8
+A_single	Borzoi ChIP-PC0	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114633.34948599219	0.43333883068407886	0.6061449968745878	1	8
+A_single	Borzoi ChIP-PC0	Major_Depression_L1_chr18_53226k	Major_Depression	Psychiatric	brain	0.5	-513594.26189161657	-0.21035340247908607	0.1562118275086234	2	50
+A_single	Borzoi ChIP-PC0	Major_Depression_L2_chr18_37666k	Major_Depression	Psychiatric	brain	0.5	-513566.20866373845	0.058143005648162216	0.22500162802718138	0	58
+A_single	Borzoi ChIP-PC0	Major_Depression_L3_chr4_139925k	Major_Depression	Psychiatric	brain	0.5	-512347.8010865683	-0.04009840846993029	0.4917540683715542	1	7
+A_single	Borzoi ChIP-PC0	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511985.5367834338	0.2265607582521625	0.4831017959497773	1	10
+A_single	Borzoi ChIP-PC0	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511971.30973564816	1.442913485923782	0.9851097107436949	2	1
+A_single	Borzoi ChIP-PC0	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511881.20538509806	-0.5426666654529981	0.9999999914289676	3	1
+A_single	Borzoi ChIP-PC0	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	Autoimmune	lymphoid	0.25	-738542.0564362645	-0.09121437172871083	0.3851969458806075	1	5
+A_single	Borzoi ChIP-PC0	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	Autoimmune	lymphoid	0.25	-738517.158654341	0.14577418006956577	0.9999628543377647	3	1
+A_single	Borzoi ChIP-PC0	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	Autoimmune	lymphoid	0.25	-738586.190996315	-0.0730555949267	0.29432378453548624	2	14
+A_single	Borzoi ChIP-PC0	Migraine_L1_chr12_57133k	Migraine	Neurologic	brain	0.25	-687556.5360492867	-0.024890316417440772	0.8407839242401848	1	2
+A_single	Borzoi ChIP-PC0	Migraine_L2_chr6_96611k	Migraine	Neurologic	brain	0.25	-687575.6387796014	-0.0636859331279993	0.24852197025548994	1	16
+A_single	Borzoi ChIP-PC0	Migraine_L3_chr12_4416k	Migraine	Neurologic	brain	0.25	-687597.6426955269	0.16522392758633941	0.568770463042773	1	5
+A_single	Borzoi ChIP-PC0	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.25	-1461579.471386223	-0.07858316041529179	0.9878348611114569	3	1
+A_single	Borzoi ChIP-PC0	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.25	-1462438.992131742	0.5951159559190273	1.0	5	1
+A_single	Borzoi ChIP-PC0	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.25	-1462435.4856084455	-0.7758194427005947	0.9973179241702921	4	1
+A_single	Borzoi ChIP-PC0	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.25	-154313.29099119437	-0.14032024622429162	1.0	5	1
+A_single	Borzoi ChIP-PC0	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.25	-156207.60134256017	0.14262835300178267	0.9888143916480588	5	1
+A_single	Borzoi ChIP-PC0	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.25	-156483.35539428395	-0.10080900488537736	0.9423936943902282	1	2
+A_single	Borzoi ChIP-PC0	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-810282.7491064047	-0.44807037769351155	1.0	5	1
+A_single	Borzoi ChIP-PC0	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-845840.792068955	0.03091279079671949	0.977867220477599	3	1
+A_single	Borzoi ChIP-PC0	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-817400.0555347418	2.268175140139647	0.9870145424717369	2	1
+A_single	Borzoi ChIP-PC0	Hypertension_L1_chr10_114045k	Hypertension	Cardiovascular	vascular_heart	0.5	-687487.7405141082	-0.06598601152654737	0.6546400447510956	4	5
+A_single	Borzoi ChIP-PC0	Hypertension_L2_chr4_155718k	Hypertension	Cardiovascular	vascular_heart	0.5	-687543.5987712438	-0.3279199453536421	0.190815610249647	3	9
+A_single	Borzoi ChIP-PC0	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.5	-687480.2527458004	-0.0528202144196257	0.3666604509343967	2	5
+A_single	Borzoi ChIP-PC0	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	Psychiatric	brain	0.5	-586666.7726307277	-0.17474852968007326	0.2508587049980243	1	6
+A_single	Borzoi ChIP-PC0	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	Psychiatric	brain	0.5	-586668.0733559605	0.15598086034879088	0.22157171248406338	1	16
+A_single	Borzoi ChIP-PC0	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	Psychiatric	brain	0.5	-586670.3861080576	-0.044341395143419504	0.15070393493209122	1	21
+A_single	Borzoi ChIP-PC0	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558834.8022042696	-0.08912410377524793	0.6219385826228149	1	2
+A_single	Borzoi ChIP-PC0	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558867.4236143925	-0.45758444746024907	0.7631675969637338	1	2
+A_single	Borzoi ChIP-PC0	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558853.8259887008	-0.071744489017874	0.472998152206789	1	3
+A_single	Borzoi ChIP-PC0	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	Oncology	bone_stromal	0.5	-196866.35679764755	-0.5686774813802913	0.9999999993660056	4	1
+A_single	Borzoi ChIP-PC0	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.5	-197341.26784007726	0.7467667685705237	0.999567165237594	2	1
+A_single	Borzoi ChIP-PC0	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	Oncology	bone_stromal	0.5	-197470.58071967203	-1.3467423937399872	0.9264065625125661	2	2
+A_single	Borzoi ChIP-PC0	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65171.03413510903	0.10397772581927711	0.20624579029731316	1	21
+A_single	Borzoi ChIP-PC0	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65185.81117444758	-0.2034902002342278	0.22977190796993596	2	9
+A_single	Borzoi ChIP-PC0	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65194.08265165506	-0.08086628562887199	0.10692918071861546	1	25
+A_single	Borzoi ChIP-PC0	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.5	-684836.9808631007	-0.10574293415993452	0.40717807057583244	3	3
+A_single	Borzoi ChIP-PC0	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	Neurologic	brain	0.5	-684935.5169060378	-0.6389181717531756	0.8912974176104136	3	4
+A_single	Borzoi ChIP-PC0	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.5	-684917.1850988311	-0.30318248085677624	0.9999974523451438	1	1
+A_single	Borzoi ChIP-PC0	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740121.1074485987	0.1199544050032273	0.16317769358279055	1	45
+A_single	Borzoi ChIP-PC0	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740106.1030560053	-0.2065090190153569	0.13185557867043363	2	14
+A_single	Borzoi ChIP-PC0	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740111.548187243	-0.583799711544998	0.5172944527875813	1	5
+A_single	Borzoi CAGE-PC0	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.25	-420051.12528091925	-0.6592175452387892	0.9999999999999993	5	1
+A_single	Borzoi CAGE-PC0	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.25	-420690.1935885722	-0.04216467431979254	0.9216245857081478	2	3
+A_single	Borzoi CAGE-PC0	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.25	-420726.6189847863	-0.004648683010600507	0.8696782837961419	1	2
+A_single	Borzoi CAGE-PC0	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	Oncology	kidney	0.25	-198251.8159306872	0.003262414160417393	0.9999999999999996	5	1
+A_single	Borzoi CAGE-PC0	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.25	-198898.3826409242	0.5352040545840282	1.0	4	1
+A_single	Borzoi CAGE-PC0	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.25	-198978.61007366062	-0.0007048063853289932	0.062416113728978484	1	53
+A_single	Borzoi CAGE-PC0	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	Neurologic	brain	0.25	-691645.6833575203	0.19211685424670577	0.8075685345539662	2	2
+A_single	Borzoi CAGE-PC0	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.25	-691548.9330550545	-0.20636594819370657	0.9999999997897767	1	1
+A_single	Borzoi CAGE-PC0	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	Neurologic	brain	0.25	-691684.827031374	0.7544907865813002	0.9999999504550144	3	1
+A_single	Borzoi CAGE-PC0	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	Autoimmune	lymphoid	0.25	-32918.31976585717	0.02329362651653355	0.8812162216972256	1	8
+A_single	Borzoi CAGE-PC0	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.25	-32781.105380230816	-0.10016924448427744	0.9134001266218533	2	2
+A_single	Borzoi CAGE-PC0	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	Autoimmune	lymphoid	0.25	-32830.28780816454	0.16103348724573152	0.5146714116389095	2	4
+A_single	Borzoi CAGE-PC0	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	Autoimmune	myeloid	0.25	-56583.18191511287	0.02589033141703112	0.9999999951125472	5	1
+A_single	Borzoi CAGE-PC0	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.25	-57001.94351306084	-0.07376411309087416	0.18740308420761487	1	26
+A_single	Borzoi CAGE-PC0	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	Autoimmune	myeloid	0.25	-57069.32100756829	-0.013978353315906134	0.9926928377082787	2	1
+A_single	Borzoi CAGE-PC0	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.25	-114592.99628146068	0.2564824044384295	0.9999893258102395	4	1
+A_single	Borzoi CAGE-PC0	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.25	-114623.61917973465	0.1959518738585757	0.3258043148877311	1	9
+A_single	Borzoi CAGE-PC0	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.25	-114633.67697960578	0.10584521709824912	0.3345625139886008	1	11
+A_single	Borzoi CAGE-PC0	Major_Depression_L1_chr18_53226k	Major_Depression	Psychiatric	brain	0.25	-513594.0562389226	-0.004700708494056016	0.1541558597015782	2	52
+A_single	Borzoi CAGE-PC0	Major_Depression_L2_chr18_37666k	Major_Depression	Psychiatric	brain	0.25	-513566.2607972257	0.006009518401697278	0.17637423004755615	0	58
+A_single	Borzoi CAGE-PC0	Major_Depression_L3_chr4_139925k	Major_Depression	Psychiatric	brain	0.25	-512347.77004939003	-0.009061230230145156	0.5403169922726256	1	7
+A_single	Borzoi CAGE-PC0	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	Autoimmune	lymphoid	0.25	-511985.89828141755	-0.1349372254917398	0.19420150572516537	1	11
+A_single	Borzoi CAGE-PC0	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	Autoimmune	lymphoid	0.25	-511972.8425256982	-0.08987656410317868	0.9109756047358496	2	2
+A_single	Borzoi CAGE-PC0	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.25	-511880.72928690753	-0.06656847492558882	0.9999999949816236	3	1
+A_single	Borzoi CAGE-PC0	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	Autoimmune	lymphoid	0.25	-738541.8633791279	0.10184276488143951	0.5687761848032061	1	5
+A_single	Borzoi CAGE-PC0	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	Autoimmune	lymphoid	0.25	-738517.2097911484	0.09463737264741212	0.9999691494384729	3	1
+A_single	Borzoi CAGE-PC0	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	Autoimmune	lymphoid	0.25	-738586.1433940375	-0.025453317444771528	0.3045865604483262	2	14
+A_single	Borzoi CAGE-PC0	Migraine_L1_chr12_57133k	Migraine	Neurologic	brain	0.25	-687556.4336406359	0.07751833437941968	0.7893276925313326	1	2
+A_single	Borzoi CAGE-PC0	Migraine_L2_chr6_96611k	Migraine	Neurologic	brain	0.25	-687575.5926717944	-0.017578126047737896	0.2554123596079799	1	16
+A_single	Borzoi CAGE-PC0	Migraine_L3_chr12_4416k	Migraine	Neurologic	brain	0.25	-687597.7206174148	0.0873020397266373	0.5366748058152512	1	5
+A_single	Borzoi CAGE-PC0	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.25	-1461579.4068519017	-0.01404883898794651	0.9877869363194053	3	1
+A_single	Borzoi CAGE-PC0	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.25	-1462439.639415215	-0.05216751713305712	1.0	5	1
+A_single	Borzoi CAGE-PC0	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.25	-1462435.468822474	-0.7590334711130708	0.9966731561633343	4	1
+A_single	Borzoi CAGE-PC0	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.25	-154313.1257092025	0.02496174565749243	1.0	5	1
+A_single	Borzoi CAGE-PC0	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.25	-156207.66997092415	0.07399998902110383	0.989375134865906	5	1
+A_single	Borzoi CAGE-PC0	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.25	-156483.42211651278	-0.1675312337174546	0.9446683994763567	1	2
+A_single	Borzoi CAGE-PC0	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-810282.1518594073	0.149176619714126	1.0	5	1
+A_single	Borzoi CAGE-PC0	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-845840.9170052265	-0.09402348066214472	0.9823312398409298	3	1
+A_single	Borzoi CAGE-PC0	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-817402.2000381834	0.1236716986168176	0.5330078793073414	2	2
+A_single	Borzoi CAGE-PC0	Hypertension_L1_chr10_114045k	Hypertension	Cardiovascular	vascular_heart	0.5	-687486.0237235178	1.6508045789087191	0.9538752236970308	4	1
+A_single	Borzoi CAGE-PC0	Hypertension_L2_chr4_155718k	Hypertension	Cardiovascular	vascular_heart	0.5	-687543.2846206282	-0.013769329758360982	0.21989885877237159	3	8
+A_single	Borzoi CAGE-PC0	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.5	-687480.3899691469	-0.19004356092773378	0.33030392895570404	2	5
+A_single	Borzoi CAGE-PC0	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	Psychiatric	brain	0.5	-586666.5786701998	0.01921199820935726	0.2544552151061471	1	6
+A_single	Borzoi CAGE-PC0	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	Psychiatric	brain	0.5	-586668.4670279411	-0.23769112024456263	0.18231730513112598	1	19
+A_single	Borzoi CAGE-PC0	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	Psychiatric	brain	0.5	-586670.3542503816	-0.012483719154261053	0.14100371650002907	1	21
+A_single	Borzoi CAGE-PC0	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558834.6673270015	0.04575316433329135	0.5511474684433448	1	2
+A_single	Borzoi CAGE-PC0	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558866.9851797367	-0.01914979168213904	0.7818231222537302	1	2
+A_single	Borzoi CAGE-PC0	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558854.0771028586	-0.3228586467448622	0.48086881929171743	1	3
+A_single	Borzoi CAGE-PC0	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	Oncology	bone_stromal	0.25	-196865.85566764607	-0.06754747990635224	0.9999999996492269	4	1
+A_single	Borzoi CAGE-PC0	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.25	-197341.97410555056	0.040501295268768445	0.999573898772862	2	1
+A_single	Borzoi CAGE-PC0	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	Oncology	bone_stromal	0.25	-197469.2123784513	0.021598826977424324	0.14684243778830874	2	12
+A_single	Borzoi CAGE-PC0	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	Autoimmune	myeloid	0.25	-65171.183493737444	-0.045380902593024075	0.08565598629744786	1	22
+A_single	Borzoi CAGE-PC0	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.25	-65185.58037386451	0.02731038283673115	0.23623561288948014	2	10
+A_single	Borzoi CAGE-PC0	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	Autoimmune	myeloid	0.25	-65194.00760567752	-0.005820308091642801	0.11605808220511038	1	25
+A_single	Borzoi CAGE-PC0	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.25	-684836.9280626938	-0.052942527225241065	0.39786190689903767	3	3
+A_single	Borzoi CAGE-PC0	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	Neurologic	brain	0.25	-684935.0112562526	-0.13326838659122586	0.9176325246412098	3	4
+A_single	Borzoi CAGE-PC0	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.25	-684916.5797468583	0.30216949188616127	0.9999983574008671	2	1
+A_single	Borzoi CAGE-PC0	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.25	-740121.2236319964	0.0037710072938352823	0.10241747676026369	1	48
+A_single	Borzoi CAGE-PC0	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.25	-740105.9010466016	-0.00449961528647691	0.1476246010432457	2	14
+A_single	Borzoi CAGE-PC0	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.25	-740110.7124655133	0.25192201824393123	0.6736477068272129	1	4
+A_single	20B 61M M4 Ratio	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420052.00165601156	-1.5355926375486888	0.9999999999999998	5	1
+A_single	20B 61M M4 Ratio	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420690.592654009	-0.44123011111514643	0.8985430518297792	2	4
+A_single	20B 61M M4 Ratio	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420727.191602092	-0.577265988686122	0.8428718784052414	1	3
+A_single	20B 61M M4 Ratio	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	Oncology	kidney	0.5	-198249.48629155656	2.3329015448107384	0.9999999999999991	5	1
+A_single	20B 61M M4 Ratio	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.5	-198894.44332787403	4.474517104739789	1.0	3	1
+A_single	20B 61M M4 Ratio	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.5	-198978.63770169977	-0.028332845540717244	0.046017306531890734	1	51
+A_single	20B 61M M4 Ratio	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	Neurologic	brain	0.5	-691646.171477278	-0.29600290348753333	0.9000309979525505	2	2
+A_single	20B 61M M4 Ratio	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.5	-691548.075620032	0.6510690742870793	0.9999999996132631	1	1
+A_single	20B 61M M4 Ratio	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	Neurologic	brain	0.5	-691684.9069979299	0.6745242306496948	0.999999840037366	3	1
+A_single	20B 61M M4 Ratio	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32916.61262340469	1.7304360790003557	0.9851119562945713	1	1
+A_single	20B 61M M4 Ratio	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32781.1493572132	-0.14414622687036172	0.9002309978041422	2	3
+A_single	20B 61M M4 Ratio	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32830.564364078535	-0.1155224267495214	0.44788853467482703	2	5
+A_single	20B 61M M4 Ratio	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	Autoimmune	myeloid	0.5	-56584.69745544507	-1.489650000781694	0.9999999974519336	5	1
+A_single	20B 61M M4 Ratio	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57001.83875619392	0.030992753825557884	0.23176716107950346	1	23
+A_single	20B 61M M4 Ratio	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	Autoimmune	myeloid	0.5	-57068.37429918815	0.9327300268196268	0.9967068848108523	2	1
+A_single	20B 61M M4 Ratio	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114592.88702283046	0.36574103466409724	0.9999925469647398	3	1
+A_single	20B 61M M4 Ratio	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114623.55160612204	0.26352548647264484	0.46324623252106545	1	7
+A_single	20B 61M M4 Ratio	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114633.8994527936	-0.11662797072494868	0.2652773315028203	1	11
+A_single	20B 61M M4 Ratio	Major_Depression_L1_chr18_53226k	Major_Depression	Psychiatric	brain	0.5	-513594.1287416542	-0.07720344013068825	0.11187203219514186	2	50
+A_single	20B 61M M4 Ratio	Major_Depression_L2_chr18_37666k	Major_Depression	Psychiatric	brain	0.5	-513566.0987409517	0.16806579241529107	0.27459537920724275	0	58
+A_single	20B 61M M4 Ratio	Major_Depression_L3_chr4_139925k	Major_Depression	Psychiatric	brain	0.5	-512347.9682925249	-0.20730436511803418	0.4855261006417575	1	9
+A_single	20B 61M M4 Ratio	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511986.2338338751	-0.4704896830371581	0.272068194525138	1	10
+A_single	20B 61M M4 Ratio	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511972.8168799836	-0.06423084950074553	0.9051483953184246	1	3
+A_single	20B 61M M4 Ratio	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511881.17728676065	-0.5145683280425146	0.9999999836873118	3	1
+A_single	20B 61M M4 Ratio	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738540.4559046504	1.5093172424240038	0.9315420123841529	1	2
+A_single	20B 61M M4 Ratio	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738516.4319730599	0.8724554611835629	0.9999696323293008	3	1
+A_single	20B 61M M4 Ratio	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738586.2480047286	-0.1300640085246414	0.260520135048634	2	14
+A_single	20B 61M M4 Ratio	Migraine_L1_chr12_57133k	Migraine	Neurologic	brain	0.5	-687556.3656143865	0.14554458379279822	0.7287454171201568	1	2
+A_single	20B 61M M4 Ratio	Migraine_L2_chr6_96611k	Migraine	Neurologic	brain	0.5	-687575.6053744608	-0.030280792503617704	0.2812751367528561	1	11
+A_single	20B 61M M4 Ratio	Migraine_L3_chr12_4416k	Migraine	Neurologic	brain	0.5	-687597.9393189222	-0.13139946770388633	0.43155672759402885	1	5
+A_single	20B 61M M4 Ratio	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1461579.0993521349	0.29345092782750726	0.9959652395786882	3	1
+A_single	20B 61M M4 Ratio	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1462437.2927487532	2.2944989446550608	1.0	4	1
+A_single	20B 61M M4 Ratio	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1462434.5709121828	0.13887681998312473	0.9986726716619472	4	1
+A_single	20B 61M M4 Ratio	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.5	-154153.13953269686	160.01113825128414	1.0	5	1
+A_single	20B 61M M4 Ratio	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.5	-156208.56397867014	-0.8200077569636051	0.9840177162635065	5	1
+A_single	20B 61M M4 Ratio	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.5	-156482.36927418708	0.8853110919881146	0.9941029219703948	1	1
+A_single	20B 61M M4 Ratio	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-810281.893212375	0.4078236520290375	1.0	5	1
+A_single	20B 61M M4 Ratio	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-845840.5583694085	0.2646123373415321	0.9833535283741328	3	1
+A_single	20B 61M M4 Ratio	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-817398.3438247467	3.9798851353116333	0.9847130493179882	2	1
+A_single	20B 61M M4 Ratio	Hypertension_L1_chr10_114045k	Hypertension	Cardiovascular	vascular_heart	0.5	-687486.1816361294	1.4928919672966003	0.9368363341819038	4	2
+A_single	20B 61M M4 Ratio	Hypertension_L2_chr4_155718k	Hypertension	Cardiovascular	vascular_heart	0.5	-687543.7012484822	-0.4303971837507561	0.23673350055155173	3	9
+A_single	20B 61M M4 Ratio	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.5	-687480.8674330907	-0.6675075046950951	0.38491150427360166	2	5
+A_single	20B 61M M4 Ratio	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	Psychiatric	brain	0.5	-586666.3159685807	0.2819136173930019	0.557844119627936	1	6
+A_single	20B 61M M4 Ratio	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	Psychiatric	brain	0.5	-586668.3510358271	-0.12169900618027896	0.28446065808436183	1	19
+A_single	20B 61M M4 Ratio	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	Psychiatric	brain	0.5	-586670.3810558226	-0.039289160165935755	0.2203291658162576	1	20
+A_single	20B 61M M4 Ratio	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558834.3803325262	0.3327476396225393	0.5926486164710432	1	2
+A_single	20B 61M M4 Ratio	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558866.7892885415	0.17674140352755785	0.7231438743259095	1	2
+A_single	20B 61M M4 Ratio	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558853.477545184	0.2766990278614685	0.5546863992869746	1	3
+A_single	20B 61M M4 Ratio	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	Oncology	bone_stromal	0.5	-196866.76733098098	-0.979210814810358	0.9999999992860739	4	1
+A_single	20B 61M M4 Ratio	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.5	-197342.4788158853	-0.4642090394627303	0.9993643275441564	2	1
+A_single	20B 61M M4 Ratio	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	Oncology	bone_stromal	0.5	-197469.13085268487	0.10312459341366775	0.20017024498882652	2	12
+A_single	20B 61M M4 Ratio	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65170.849078928295	0.28903390655614203	0.2855888008215649	1	23
+A_single	20B 61M M4 Ratio	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65185.763130475774	-0.15544622842571698	0.30745401992098076	2	8
+A_single	20B 61M M4 Ratio	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65193.823333220724	0.17845214870612836	0.1226390445174832	1	25
+A_single	20B 61M M4 Ratio	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.5	-684837.3817259372	-0.5066057706717402	0.353040252743023	3	3
+A_single	20B 61M M4 Ratio	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	Neurologic	brain	0.5	-684934.7714426337	0.10654523235280067	0.9301172451330472	3	4
+A_single	20B 61M M4 Ratio	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.5	-684915.2724768129	1.6094395372783765	0.9999998221833085	2	1
+A_single	20B 61M M4 Ratio	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740121.2462392048	-0.018836201052181423	0.07080337424216299	1	46
+A_single	20B 61M M4 Ratio	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740105.8834922421	0.013054744224064052	0.20075349882065252	2	14
+A_single	20B 61M M4 Ratio	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740109.2826655718	1.6817219597287476	0.9566336987223925	1	1
+A_single	20B 61M PhyloP>0.3 Share	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420052.13667736406	-1.670613990048878	0.9999999999999996	5	1
+A_single	20B 61M PhyloP>0.3 Share	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420690.46116431395	-0.3097404160653241	0.9177581461648693	2	3
+A_single	20B 61M PhyloP>0.3 Share	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420727.0960434056	-0.48170730227138847	0.8361777552990706	1	3
+A_single	20B 61M PhyloP>0.3 Share	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	Oncology	kidney	0.5	-198251.13144660642	0.687746494950261	0.9999999999999998	5	1
+A_single	20B 61M PhyloP>0.3 Share	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.5	-198893.88888346264	5.028961516130948	1.0	3	1
+A_single	20B 61M PhyloP>0.3 Share	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.5	-198978.6236494839	-0.01428062966442667	0.04842608591134867	1	52
+A_single	20B 61M PhyloP>0.3 Share	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	Neurologic	brain	0.5	-691646.4489693219	-0.5734949473990127	0.7981657525009611	2	2
+A_single	20B 61M PhyloP>0.3 Share	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.5	-691548.5193925318	0.2072965744882822	0.9999999994096956	1	1
+A_single	20B 61M PhyloP>0.3 Share	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	Neurologic	brain	0.5	-691684.5550048484	1.0265173121588305	0.9999998452541807	3	1
+A_single	20B 61M PhyloP>0.3 Share	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32916.24851367976	2.0945458039277582	0.9896050896858419	1	1
+A_single	20B 61M PhyloP>0.3 Share	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32781.151668447244	-0.146457460912643	0.8814554169773605	2	3
+A_single	20B 61M PhyloP>0.3 Share	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32830.55290619089	-0.1040645391040016	0.45507446966221976	2	4
+A_single	20B 61M PhyloP>0.3 Share	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	Autoimmune	myeloid	0.5	-56584.87319870732	-1.6653932630288182	0.9999999959553565	5	1
+A_single	20B 61M PhyloP>0.3 Share	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57001.91938734677	-0.04963839901756728	0.18582162787074974	1	24
+A_single	20B 61M PhyloP>0.3 Share	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	Autoimmune	myeloid	0.5	-57068.67946062158	0.6275685933942441	0.9954256507514113	2	1
+A_single	20B 61M PhyloP>0.3 Share	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114593.6966361454	-0.4438722802733537	0.9999922796159054	3	1
+A_single	20B 61M PhyloP>0.3 Share	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114623.56612855621	0.2490030523040332	0.54900674413521	1	7
+A_single	20B 61M PhyloP>0.3 Share	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114633.93619184868	-0.1533670258068014	0.26860289707916185	1	12
+A_single	20B 61M PhyloP>0.3 Share	Major_Depression_L1_chr18_53226k	Major_Depression	Psychiatric	brain	0.5	-513594.1163267754	-0.0647885613143444	0.1322166973963259	2	52
+A_single	20B 61M PhyloP>0.3 Share	Major_Depression_L2_chr18_37666k	Major_Depression	Psychiatric	brain	0.5	-513566.0986844238	0.1681223203195259	0.32694567741217007	0	58
+A_single	20B 61M PhyloP>0.3 Share	Major_Depression_L3_chr4_139925k	Major_Depression	Psychiatric	brain	0.5	-512347.7916479987	-0.030659838870633394	0.5015079135417488	1	8
+A_single	20B 61M PhyloP>0.3 Share	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511986.23990987136	-0.4765656793024391	0.2238695418983756	1	11
+A_single	20B 61M PhyloP>0.3 Share	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511972.87807653035	-0.12542739626951516	0.8751412253554325	1	3
+A_single	20B 61M PhyloP>0.3 Share	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511880.4513364644	0.2113819682272151	0.9999999923290391	3	1
+A_single	20B 61M PhyloP>0.3 Share	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738540.4721096996	1.4931121931876987	0.926686597075976	1	2
+A_single	20B 61M PhyloP>0.3 Share	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738516.8661778783	0.43825064273551106	0.999970273562251	3	1
+A_single	20B 61M PhyloP>0.3 Share	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738586.2268120246	-0.10887130454648286	0.2839823226310809	2	14
+A_single	20B 61M PhyloP>0.3 Share	Migraine_L1_chr12_57133k	Migraine	Neurologic	brain	0.5	-687556.8073143516	-0.2961553812492639	0.7292000614849072	1	2
+A_single	20B 61M PhyloP>0.3 Share	Migraine_L2_chr6_96611k	Migraine	Neurologic	brain	0.5	-687575.6319502507	-0.056856582406908274	0.32891046149328007	1	11
+A_single	20B 61M PhyloP>0.3 Share	Migraine_L3_chr12_4416k	Migraine	Neurologic	brain	0.5	-687597.8455017052	-0.037582250661216676	0.5036530627315419	1	5
+A_single	20B 61M PhyloP>0.3 Share	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1461579.3687379893	0.024065073346719146	0.9922531320242575	3	1
+A_single	20B 61M PhyloP>0.3 Share	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1462437.1157605692	2.4714871286414564	1.0	4	1
+A_single	20B 61M PhyloP>0.3 Share	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1462434.4844124033	0.2253765994682908	0.9990157152015756	4	1
+A_single	20B 61M PhyloP>0.3 Share	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.5	-154153.66001863897	159.49065230917768	1.0	5	1
+A_single	20B 61M PhyloP>0.3 Share	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.5	-156208.0418475989	-0.2978766857413575	0.9927251582088426	5	1
+A_single	20B 61M PhyloP>0.3 Share	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.5	-156481.78471763403	1.469867645035265	0.995341540968342	1	1
+A_single	20B 61M PhyloP>0.3 Share	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-810282.572236978	-0.2712009509559721	1.0	5	1
+A_single	20B 61M PhyloP>0.3 Share	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-845840.2121202521	0.6108614937402308	0.9806651666615038	3	1
+A_single	20B 61M PhyloP>0.3 Share	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-817398.697610512	3.626099369954318	0.9948726535883726	2	1
+A_single	20B 61M PhyloP>0.3 Share	Hypertension_L1_chr10_114045k	Hypertension	Cardiovascular	vascular_heart	0.5	-687486.3829273289	1.291600767755881	0.9539800912526171	4	1
+A_single	20B 61M PhyloP>0.3 Share	Hypertension_L2_chr4_155718k	Hypertension	Cardiovascular	vascular_heart	0.5	-687543.55976036	-0.28890906157903373	0.30864871467887456	3	9
+A_single	20B 61M PhyloP>0.3 Share	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.5	-687480.6207391957	-0.420813609729521	0.3249333443276693	2	5
+A_single	20B 61M PhyloP>0.3 Share	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	Psychiatric	brain	0.5	-586666.1745799369	0.42330226115882397	0.6162157433781228	1	6
+A_single	20B 61M PhyloP>0.3 Share	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	Psychiatric	brain	0.5	-586668.2474956596	-0.018158838734962046	0.25520736760120244	1	20
+A_single	20B 61M PhyloP>0.3 Share	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	Psychiatric	brain	0.5	-586670.4940567245	-0.15229006204754114	0.17370719437090243	1	21
+A_single	20B 61M PhyloP>0.3 Share	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558834.5794498149	0.13363035093061626	0.5502713057234457	1	2
+A_single	20B 61M PhyloP>0.3 Share	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558867.092155122	-0.1261251769028604	0.7922766709324394	1	2
+A_single	20B 61M PhyloP>0.3 Share	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558853.6019517783	0.15229243354406208	0.5649739109204842	1	3
+A_single	20B 61M PhyloP>0.3 Share	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	Oncology	bone_stromal	0.5	-196866.1402530456	-0.35213287943042815	0.9999999995032798	4	1
+A_single	20B 61M PhyloP>0.3 Share	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.5	-197342.1317290266	-0.11712218075990677	0.99950174019211	2	1
+A_single	20B 61M PhyloP>0.3 Share	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	Oncology	bone_stromal	0.5	-197469.15367657287	0.08030070542008616	0.1508509765854381	2	12
+A_single	20B 61M PhyloP>0.3 Share	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65170.787855217335	0.3502576175160357	0.20506780485465304	1	23
+A_single	20B 61M PhyloP>0.3 Share	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65185.683949593185	-0.07626534583687317	0.4030739830038329	2	8
+A_single	20B 61M PhyloP>0.3 Share	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65193.926480707305	0.07530466212483589	0.0995293892965311	1	25
+A_single	20B 61M PhyloP>0.3 Share	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.5	-684837.2288744325	-0.35375426593236625	0.38838665085378155	3	3
+A_single	20B 61M PhyloP>0.3 Share	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	Neurologic	brain	0.5	-684934.7297211105	0.14826675551012158	0.9363291591062907	3	5
+A_single	20B 61M PhyloP>0.3 Share	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.5	-684915.0564379212	1.8254784289747477	0.9999998390030036	1	1
+A_single	20B 61M PhyloP>0.3 Share	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740121.2332239667	-0.00582096294965595	0.06543794210885079	1	46
+A_single	20B 61M PhyloP>0.3 Share	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740105.941148424	-0.0446014377521351	0.17053518489336406	2	14
+A_single	20B 61M PhyloP>0.3 Share	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740109.1861504386	1.7782370928907767	0.9532806477988875	1	2
+A_single	20B 61M M4 Cons-Sharp Loss	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420052.2294336305	-1.7633702564635314	0.9999999999999996	5	1
+A_single	20B 61M M4 Cons-Sharp Loss	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420690.07044916926	0.0809747286257334	0.9217294186847913	2	2
+A_single	20B 61M M4 Cons-Sharp Loss	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420726.9216430912	-0.3073069878737442	0.8339284242906232	1	3
+A_single	20B 61M M4 Cons-Sharp Loss	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	Oncology	kidney	0.5	-198251.1543770552	0.6648160461627413	0.9999999999999982	5	1
+A_single	20B 61M M4 Cons-Sharp Loss	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.5	-198895.11588282304	3.801962155732326	1.0	3	1
+A_single	20B 61M M4 Cons-Sharp Loss	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.5	-198978.61864871604	-0.009279861813411117	0.04768755354431431	1	50
+A_single	20B 61M M4 Cons-Sharp Loss	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	Neurologic	brain	0.5	-691646.3041352129	-0.4286608383990824	0.7454440550765264	2	2
+A_single	20B 61M M4 Cons-Sharp Loss	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.5	-691547.9232294529	0.8034596533980221	0.9999999988050027	1	1
+A_single	20B 61M M4 Cons-Sharp Loss	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	Neurologic	brain	0.5	-691685.5107563146	0.07076584594324231	0.9999997701696566	3	1
+A_single	20B 61M M4 Cons-Sharp Loss	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32916.85392156242	1.4891379212713218	0.976797019941937	1	1
+A_single	20B 61M M4 Cons-Sharp Loss	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32780.90282663509	0.10238435124483658	0.5579552341948385	2	4
+A_single	20B 61M M4 Cons-Sharp Loss	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32830.594875546005	-0.1460338942197268	0.6176808899867476	2	4
+A_single	20B 61M M4 Cons-Sharp Loss	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	Autoimmune	myeloid	0.5	-56583.25576154947	-0.04795610518340254	0.9999999951002669	5	1
+A_single	20B 61M M4 Cons-Sharp Loss	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57001.9857709161	-0.11602196835156064	0.18729584303895463	1	23
+A_single	20B 61M M4 Cons-Sharp Loss	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	Autoimmune	myeloid	0.5	-57069.148026843635	0.15900237133610062	0.9905963453113076	2	1
+A_single	20B 61M M4 Cons-Sharp Loss	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114593.30872827346	-0.05596440834051464	0.9999924957317355	3	1
+A_single	20B 61M M4 Cons-Sharp Loss	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114623.93600088418	-0.12086927566269878	0.333244481780842	1	9
+A_single	20B 61M M4 Cons-Sharp Loss	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114633.77492599323	0.007898829644545913	0.2831894132508407	1	12
+A_single	20B 61M M4 Cons-Sharp Loss	Major_Depression_L1_chr18_53226k	Major_Depression	Psychiatric	brain	0.5	-513594.1203674679	-0.06882925383979455	0.15242113424367287	2	50
+A_single	20B 61M M4 Cons-Sharp Loss	Major_Depression_L2_chr18_37666k	Major_Depression	Psychiatric	brain	0.5	-513566.3183676622	-0.05156091810204089	0.17200373681175296	0	58
+A_single	20B 61M M4 Cons-Sharp Loss	Major_Depression_L3_chr4_139925k	Major_Depression	Psychiatric	brain	0.5	-512347.628694009	0.13229415082605556	0.4601356432254091	1	7
+A_single	20B 61M M4 Cons-Sharp Loss	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511986.13650453737	-0.373160345305223	0.2499924700083278	1	11
+A_single	20B 61M M4 Cons-Sharp Loss	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511973.28109622543	-0.5284470913466066	0.4401746067335881	2	4
+A_single	20B 61M M4 Cons-Sharp Loss	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511880.9519688106	-0.28925037797307596	0.9999999912672111	3	1
+A_single	20B 61M M4 Cons-Sharp Loss	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738540.4741793823	1.4910425104899332	0.9232376512434188	1	2
+A_single	20B 61M M4 Cons-Sharp Loss	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738517.5353023063	-0.23087378521449864	0.9999441425777006	3	1
+A_single	20B 61M M4 Cons-Sharp Loss	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738586.3956456636	-0.2777049435535446	0.3240959738947161	2	15
+A_single	20B 61M M4 Cons-Sharp Loss	Migraine_L1_chr12_57133k	Migraine	Neurologic	brain	0.5	-687557.0162509414	-0.5050919711356983	0.7008988744354643	1	2
+A_single	20B 61M M4 Cons-Sharp Loss	Migraine_L2_chr6_96611k	Migraine	Neurologic	brain	0.5	-687575.5996017426	-0.02450807427521795	0.25989902242134144	1	13
+A_single	20B 61M M4 Cons-Sharp Loss	Migraine_L3_chr12_4416k	Migraine	Neurologic	brain	0.5	-687597.8974405683	-0.08952111378312111	0.5072364287962864	1	5
+A_single	20B 61M M4 Cons-Sharp Loss	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1461578.8570055636	0.5357974991202354	0.99215767177762	3	1
+A_single	20B 61M M4 Cons-Sharp Loss	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1462437.8787314484	1.7085162494331598	1.0	4	1
+A_single	20B 61M M4 Cons-Sharp Loss	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1462434.0910910582	0.6186979445628822	0.9991116619918836	5	1
+A_single	20B 61M M4 Cons-Sharp Loss	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.5	-154154.05272403292	159.09794691522256	1.0	5	1
+A_single	20B 61M M4 Cons-Sharp Loss	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.5	-156207.95207856604	-0.2081076528702397	0.9948254710333151	5	1
+A_single	20B 61M M4 Cons-Sharp Loss	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.5	-156482.17057762577	1.0840076532913372	0.9901309826023025	1	1
+A_single	20B 61M M4 Cons-Sharp Loss	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-810282.8365928805	-0.5355568535160273	1.0	5	1
+A_single	20B 61M M4 Cons-Sharp Loss	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-845840.2619377385	0.5610440073069185	0.9807094608286147	3	1
+A_single	20B 61M M4 Cons-Sharp Loss	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-817399.7171464862	2.606563395820558	0.9948892826570602	2	1
+A_single	20B 61M M4 Cons-Sharp Loss	Hypertension_L1_chr10_114045k	Hypertension	Cardiovascular	vascular_heart	0.5	-687486.8619471253	0.8125809713965282	0.9216600086641316	4	2
+A_single	20B 61M M4 Cons-Sharp Loss	Hypertension_L2_chr4_155718k	Hypertension	Cardiovascular	vascular_heart	0.5	-687543.4447359764	-0.17388467793352902	0.42794191545859916	3	8
+A_single	20B 61M M4 Cons-Sharp Loss	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.5	-687480.4922407602	-0.2923151742434129	0.3760213983290156	2	5
+A_single	20B 61M M4 Cons-Sharp Loss	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	Psychiatric	brain	0.5	-586666.2717588759	0.3261233221273869	0.576008734578882	1	6
+A_single	20B 61M M4 Cons-Sharp Loss	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	Psychiatric	brain	0.5	-586668.082573079	0.14676374185364693	0.19968580115181267	1	19
+A_single	20B 61M M4 Cons-Sharp Loss	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	Psychiatric	brain	0.5	-586670.5347911306	-0.19302446814253926	0.16682886719577583	1	20
+A_single	20B 61M M4 Cons-Sharp Loss	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558834.7424186709	-0.029338505119085312	0.5059174585095481	1	3
+A_single	20B 61M M4 Cons-Sharp Loss	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558866.9822166499	-0.016186704859137535	0.8686525523260045	1	2
+A_single	20B 61M M4 Cons-Sharp Loss	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558853.5546170737	0.19962713809218258	0.645516738083666	1	3
+A_single	20B 61M M4 Cons-Sharp Loss	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	Oncology	bone_stromal	0.5	-196864.4956191243	1.2925010418694	0.9999999999127196	5	1
+A_single	20B 61M M4 Cons-Sharp Loss	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.5	-197341.94983841636	0.06476842946722172	0.9995419335692297	2	1
+A_single	20B 61M M4 Cons-Sharp Loss	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	Oncology	bone_stromal	0.5	-197469.15649819738	0.0774790809082333	0.16240539303610046	2	12
+A_single	20B 61M M4 Cons-Sharp Loss	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65170.73099906593	0.4071137689243187	0.24442253838083883	1	22
+A_single	20B 61M M4 Cons-Sharp Loss	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65185.62824185043	-0.020557603078486864	0.2317670507611903	2	9
+A_single	20B 61M M4 Cons-Sharp Loss	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65193.87826751791	0.12351785151986405	0.09082739081515367	1	24
+A_single	20B 61M M4 Cons-Sharp Loss	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.5	-684837.0795394329	-0.2044192663161084	0.4309363023271804	3	3
+A_single	20B 61M M4 Cons-Sharp Loss	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	Neurologic	brain	0.5	-684934.6215785792	0.25640928687062114	0.9397173096484219	3	4
+A_single	20B 61M M4 Cons-Sharp Loss	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.5	-684915.3660338967	1.5158824535319582	0.9999995817740636	2	1
+A_single	20B 61M M4 Cons-Sharp Loss	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740121.2969718553	-0.06956885161343962	0.061441017534968445	1	45
+A_single	20B 61M M4 Cons-Sharp Loss	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740105.9573167006	-0.06076971429865807	0.13824132745312756	2	14
+A_single	20B 61M M4 Cons-Sharp Loss	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740109.2710166246	1.6933709068689495	0.9414733687880907	1	2
+A_single	CADD v1.7 PHRED	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420051.97724723816	-1.5111838641460054	0.9999999999999998	5	1
+A_single	CADD v1.7 PHRED	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420689.4914971962	0.659926701686345	0.9378326633278826	2	2
+A_single	CADD v1.7 PHRED	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420726.47946912044	0.13486698287306353	0.8081558533904982	1	2
+A_single	CADD v1.7 PHRED	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	Oncology	kidney	0.5	-198251.05627635616	0.7629167452105321	0.9999999999999998	5	1
+A_single	CADD v1.7 PHRED	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.5	-198897.90064473375	1.0172002450271975	1.0	4	1
+A_single	CADD v1.7 PHRED	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.5	-198978.62072789355	-0.01135903931572102	0.05061299727290125	1	50
+A_single	CADD v1.7 PHRED	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	Neurologic	brain	0.5	-691645.9581834105	-0.0827090359525755	0.8170868163390163	3	2
+A_single	CADD v1.7 PHRED	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.5	-691548.3296027347	0.3970863716676831	0.9999999999388373	1	1
+A_single	CADD v1.7 PHRED	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	Neurologic	brain	0.5	-691685.9724975898	-0.39097542921081185	0.9999998490012609	3	1
+A_single	CADD v1.7 PHRED	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32917.299050841495	1.0440086421949673	0.9583997727778315	1	1
+A_single	CADD v1.7 PHRED	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32780.9126086131	0.09260237323178444	0.9499830157980346	2	2
+A_single	CADD v1.7 PHRED	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32834.21924726388	-3.7704056120928726	0.15699215525850296	1	39
+A_single	CADD v1.7 PHRED	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	Autoimmune	myeloid	0.5	-56583.055653723866	0.15215172042371705	0.999999995057961	5	1
+A_single	CADD v1.7 PHRED	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57001.55499836388	0.31475058387150057	0.24563305585355677	1	21
+A_single	CADD v1.7 PHRED	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	Autoimmune	myeloid	0.5	-57069.69684067444	-0.38981145947036566	0.9956763216679665	2	1
+A_single	CADD v1.7 PHRED	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114594.34344155526	-1.0906776901392732	0.9999635201590659	3	1
+A_single	CADD v1.7 PHRED	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114623.6767275124	0.1384040961129358	0.45516670237089907	1	9
+A_single	CADD v1.7 PHRED	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114633.67817813098	0.10464669189241249	0.33416302802666964	1	10
+A_single	CADD v1.7 PHRED	Major_Depression_L1_chr18_53226k	Major_Depression	Psychiatric	brain	0.5	-513594.18990953127	-0.13837131718173623	0.13634745007509597	2	50
+A_single	CADD v1.7 PHRED	Major_Depression_L2_chr18_37666k	Major_Depression	Psychiatric	brain	0.5	-513566.25442827726	0.012378466839436442	0.26479707354874804	0	58
+A_single	CADD v1.7 PHRED	Major_Depression_L3_chr4_139925k	Major_Depression	Psychiatric	brain	0.5	-512348.04408180877	-0.2830936489626765	0.592615249741311	1	8
+A_single	CADD v1.7 PHRED	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511986.22467367206	-0.46132947999285534	0.2597004210802881	1	11
+A_single	CADD v1.7 PHRED	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511972.91473721695	-0.1620880828704685	0.8429764179958679	2	3
+A_single	CADD v1.7 PHRED	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511880.54064039426	0.12207803834462538	0.9999999958194533	3	1
+A_single	CADD v1.7 PHRED	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	Autoimmune	lymphoid	0.0	-738541.9652218928	0.0	0.4462271885939507	1	5
+A_single	CADD v1.7 PHRED	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	Autoimmune	lymphoid	0.0	-738517.3044285211	0.0	0.9999666108286962	4	1
+A_single	CADD v1.7 PHRED	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	Autoimmune	lymphoid	0.0	-738586.11794072	0.0	0.30742103063288173	2	14
+A_single	CADD v1.7 PHRED	Migraine_L1_chr12_57133k	Migraine	Neurologic	brain	0.0	-687556.5111589703	0.0	0.7910413679273087	1	2
+A_single	CADD v1.7 PHRED	Migraine_L2_chr6_96611k	Migraine	Neurologic	brain	0.0	-687575.5750936683	0.0	0.2623185841268556	1	16
+A_single	CADD v1.7 PHRED	Migraine_L3_chr12_4416k	Migraine	Neurologic	brain	0.0	-687597.8079194545	0.0	0.5223852138871644	1	5
+A_single	CADD v1.7 PHRED	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.0	-1461579.3928030627	0.0	0.9877738812524166	3	1
+A_single	CADD v1.7 PHRED	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.0	-1462439.5872476979	0.0	1.0	5	1
+A_single	CADD v1.7 PHRED	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.0	-1462434.7097890028	0.0	0.9982473087769632	5	1
+A_single	CADD v1.7 PHRED	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.0	-154313.15067094815	0.0	1.0	5	1
+A_single	CADD v1.7 PHRED	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.0	-156207.74397091317	0.0	0.9896106151329855	5	1
+A_single	CADD v1.7 PHRED	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.0	-156483.25458527906	0.0	0.9436581094873923	1	2
+A_single	CADD v1.7 PHRED	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-810282.7968836837	-0.4958476566243917	1.0	5	1
+A_single	CADD v1.7 PHRED	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-845841.4635069913	-0.6405252454569563	0.9862674519720831	3	1
+A_single	CADD v1.7 PHRED	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-817401.6269866	0.6967232819879428	0.613959693972465	2	2
+A_single	CADD v1.7 PHRED	Hypertension_L1_chr10_114045k	Hypertension	Cardiovascular	vascular_heart	0.5	-687487.1047719171	0.5697561795823276	0.7982788255483604	4	4
+A_single	CADD v1.7 PHRED	Hypertension_L2_chr4_155718k	Hypertension	Cardiovascular	vascular_heart	0.5	-687543.2325837683	0.03826753015164286	0.36316411161250295	3	7
+A_single	CADD v1.7 PHRED	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.5	-687480.4177965588	-0.2178709728177637	0.4812001809279841	2	6
+A_single	CADD v1.7 PHRED	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	Psychiatric	brain	0.5	-586666.4651040823	0.13277811580337584	0.38075705025494955	1	6
+A_single	CADD v1.7 PHRED	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	Psychiatric	brain	0.5	-586668.195270981	0.03406583983451128	0.3524870048296471	1	19
+A_single	CADD v1.7 PHRED	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	Psychiatric	brain	0.5	-586670.3543803813	-0.01261371886357665	0.23480352243610736	1	20
+A_single	CADD v1.7 PHRED	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558833.8893934342	0.8236867316300049	0.5250111298755767	1	2
+A_single	CADD v1.7 PHRED	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558866.5166396606	0.44939028448425233	0.9438804563511128	1	2
+A_single	CADD v1.7 PHRED	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558853.7893106823	-0.03506647050380707	0.7480213669674842	1	3
+A_single	CADD v1.7 PHRED	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	Oncology	bone_stromal	0.5	-196867.00728286905	-1.219162702880567	0.9999999997502571	4	1
+A_single	CADD v1.7 PHRED	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.5	-197342.95053381252	-0.9359269666892942	0.999488193507115	2	1
+A_single	CADD v1.7 PHRED	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	Oncology	bone_stromal	0.5	-197470.58779110372	-1.3538138254371006	0.9439574298013848	2	2
+A_single	CADD v1.7 PHRED	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65171.12474973437	0.013363100479182322	0.09388968127552644	1	22
+A_single	CADD v1.7 PHRED	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65185.05380300369	0.5538812436570879	0.2534462636450432	2	8
+A_single	CADD v1.7 PHRED	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65193.89077866643	0.11100670300220372	0.07923693304649726	1	23
+A_single	CADD v1.7 PHRED	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.5	-684837.5590085562	-0.683888389612548	0.35230285833010655	3	4
+A_single	CADD v1.7 PHRED	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	Neurologic	brain	0.5	-684935.2292868005	-0.3512989344308153	0.9285430352825954	3	5
+A_single	CADD v1.7 PHRED	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.5	-684916.3088180285	0.5730983216781169	0.9999993983790249	1	1
+A_single	CADD v1.7 PHRED	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740121.1940467625	0.03335624118335545	0.09530781569173485	1	43
+A_single	CADD v1.7 PHRED	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740105.9084126282	-0.011865641921758652	0.2500291169666362	2	14
+A_single	CADD v1.7 PHRED	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740110.3638467966	0.6005407349439338	0.7966936257619475	1	4
+A_single	PhyloP-447way (log1p max0)	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.25	-420050.97270284186	-0.5066394678433426	0.9999999999999993	5	1
+A_single	PhyloP-447way (log1p max0)	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.25	-420690.0174967514	0.1339271464967169	0.9123152451166262	2	3
+A_single	PhyloP-447way (log1p max0)	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.25	-420726.50028133485	0.11405476846266538	0.8381225284102174	1	2
+A_single	PhyloP-447way (log1p max0)	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	Oncology	kidney	0.25	-198250.7987882068	1.0204048945743125	0.9999999999999998	5	1
+A_single	PhyloP-447way (log1p max0)	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.25	-198898.42643929255	0.4914056862180587	1.0	4	1
+A_single	PhyloP-447way (log1p max0)	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.25	-198978.61640915496	-0.007040300726657733	0.05859673639360852	1	53
+A_single	PhyloP-447way (log1p max0)	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	Neurologic	brain	0.25	-691645.9289091895	-0.05343481502495706	0.7830683649249337	3	2
+A_single	PhyloP-447way (log1p max0)	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.25	-691548.8974402745	-0.17075116815976799	0.9999999993558413	1	1
+A_single	PhyloP-447way (log1p max0)	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	Neurologic	brain	0.25	-691685.9008326037	-0.3193104431265965	0.9999998806827862	3	1
+A_single	PhyloP-447way (log1p max0)	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	Autoimmune	lymphoid	0.25	-32918.2694807029	0.07357878079346847	0.8858815989045082	1	7
+A_single	PhyloP-447way (log1p max0)	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.25	-32780.81391279436	0.19129819197405595	0.9264701120618071	2	2
+A_single	PhyloP-447way (log1p max0)	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	Autoimmune	lymphoid	0.25	-32830.568716422946	-0.11987477116053924	0.4590089129723329	2	4
+A_single	PhyloP-447way (log1p max0)	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	Autoimmune	myeloid	0.5	-56583.92847187855	-0.7206664342593285	0.9999999942590427	5	1
+A_single	PhyloP-447way (log1p max0)	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57001.95283935674	-0.08309040898893727	0.1703399913320368	1	24
+A_single	PhyloP-447way (log1p max0)	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	Autoimmune	myeloid	0.5	-57069.913368624344	-0.6063394093725947	0.9923254801978473	2	1
+A_single	PhyloP-447way (log1p max0)	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114593.37049429017	-0.11773042504501063	0.9999471484226236	5	1
+A_single	PhyloP-447way (log1p max0)	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114623.91902154221	-0.10388993369997479	0.4676848810794917	1	9
+A_single	PhyloP-447way (log1p max0)	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114633.99767572121	-0.21485089833731763	0.5135022201805479	1	10
+A_single	PhyloP-447way (log1p max0)	Major_Depression_L1_chr18_53226k	Major_Depression	Psychiatric	brain	0.5	-513594.13068785577	-0.07914964167866856	0.29991496896763614	2	50
+A_single	PhyloP-447way (log1p max0)	Major_Depression_L2_chr18_37666k	Major_Depression	Psychiatric	brain	0.5	-513566.47590621654	-0.2090994724421762	0.257065946958253	0	58
+A_single	PhyloP-447way (log1p max0)	Major_Depression_L3_chr4_139925k	Major_Depression	Psychiatric	brain	0.5	-512346.85032960906	0.910658550739754	0.8692661963742625	1	3
+A_single	PhyloP-447way (log1p max0)	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511986.3481686009	-0.5848244088119827	0.38282831082105995	1	10
+A_single	PhyloP-447way (log1p max0)	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511972.9812759889	-0.2286268548341468	0.9075820582	1	2
+A_single	PhyloP-447way (log1p max0)	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511881.11747176707	-0.45475333445938304	0.999999996150893	3	1
+A_single	PhyloP-447way (log1p max0)	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738540.86592272	1.0992991727543995	0.8903060774567864	1	3
+A_single	PhyloP-447way (log1p max0)	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738516.334896765	0.9695317561272532	0.9999753624862396	4	1
+A_single	PhyloP-447way (log1p max0)	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738585.8620310478	0.2559096722397953	0.42713455060128247	2	13
+A_single	PhyloP-447way (log1p max0)	Migraine_L1_chr12_57133k	Migraine	Neurologic	brain	0.5	-687556.7159789887	-0.2048200183780864	0.8133786084195522	1	2
+A_single	PhyloP-447way (log1p max0)	Migraine_L2_chr6_96611k	Migraine	Neurologic	brain	0.5	-687575.642847677	-0.0677540086908266	0.2823619678213618	1	13
+A_single	PhyloP-447way (log1p max0)	Migraine_L3_chr12_4416k	Migraine	Neurologic	brain	0.5	-687597.9751751275	-0.1672556729754433	0.5167656433063931	1	6
+A_single	PhyloP-447way (log1p max0)	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1461580.6559814576	-1.2631783948745579	0.9885451363519134	3	1
+A_single	PhyloP-447way (log1p max0)	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1462439.98680389	-0.39955619210377336	1.0	4	1
+A_single	PhyloP-447way (log1p max0)	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1462434.3468096498	0.36297935293987393	0.9997626089259913	4	1
+A_single	PhyloP-447way (log1p max0)	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.5	-154311.1059536717	2.044717276439769	1.0	5	1
+A_single	PhyloP-447way (log1p max0)	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.5	-156209.45329624196	-1.7093253287894186	0.9888388385786251	5	1
+A_single	PhyloP-447way (log1p max0)	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.5	-156483.4952736739	-0.24068839484243654	0.9433182067748447	1	2
+A_single	PhyloP-447way (log1p max0)	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	Metabolic	pancreas_metab	0.25	-810282.4060077748	-0.10497174772899598	1.0	5	1
+A_single	PhyloP-447way (log1p max0)	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	Metabolic	pancreas_metab	0.25	-845841.2016696862	-0.3786879404215142	0.9818262188555628	3	1
+A_single	PhyloP-447way (log1p max0)	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	Metabolic	pancreas_metab	0.25	-817401.705811358	0.617898523923941	0.737118752784835	2	2
+A_single	PhyloP-447way (log1p max0)	Hypertension_L1_chr10_114045k	Hypertension	Cardiovascular	vascular_heart	0.25	-687487.1897003783	0.48482771834824234	0.8446977804540109	4	4
+A_single	PhyloP-447way (log1p max0)	Hypertension_L2_chr4_155718k	Hypertension	Cardiovascular	vascular_heart	0.25	-687543.2056868495	0.0651644489262253	0.3478031875776565	3	7
+A_single	PhyloP-447way (log1p max0)	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.25	-687480.2690830823	-0.06915749632753432	0.4466042670140833	2	5
+A_single	PhyloP-447way (log1p max0)	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	Psychiatric	brain	0.25	-586666.3137291322	0.28415306587703526	0.31251938521202194	1	6
+A_single	PhyloP-447way (log1p max0)	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	Psychiatric	brain	0.25	-586668.2539455885	-0.024608767591416836	0.19916704022327925	1	19
+A_single	PhyloP-447way (log1p max0)	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	Psychiatric	brain	0.25	-586670.3873931406	-0.045626478153280914	0.1655804011328219	1	21
+A_single	PhyloP-447way (log1p max0)	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.25	-558833.9567799271	0.7563002386596054	0.6332767468641645	1	2
+A_single	PhyloP-447way (log1p max0)	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.25	-558866.5253432065	0.4406867385841906	0.9058432457453759	1	2
+A_single	PhyloP-447way (log1p max0)	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.25	-558853.5231342238	0.23110998806077987	0.6480965341477769	1	3
+A_single	PhyloP-447way (log1p max0)	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	Oncology	bone_stromal	0.25	-196866.19385988233	-0.4057397161668632	0.9999999996125467	4	1
+A_single	PhyloP-447way (log1p max0)	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.25	-197342.2024844599	-0.18787761408020742	0.9995714177522499	2	1
+A_single	PhyloP-447way (log1p max0)	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	Oncology	bone_stromal	0.25	-197469.19588013837	0.03809713991358876	0.1779026062323784	2	12
+A_single	PhyloP-447way (log1p max0)	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	Autoimmune	myeloid	0.25	-65170.77641118907	0.3617016457792488	0.2606775959989278	1	23
+A_single	PhyloP-447way (log1p max0)	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.25	-65185.562068054125	0.045616193223395385	0.24059847989102412	2	10
+A_single	PhyloP-447way (log1p max0)	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	Autoimmune	myeloid	0.25	-65193.96543791139	0.03634745803719852	0.10019403612679034	1	25
+A_single	PhyloP-447way (log1p max0)	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.25	-684836.7326229602	0.1424972063396126	0.4027669373391275	3	3
+A_single	PhyloP-447way (log1p max0)	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	Neurologic	brain	0.25	-684934.9631915417	-0.08520367566961795	0.9147103448333554	3	4
+A_single	PhyloP-447way (log1p max0)	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.25	-684916.3848872535	0.49702909670304507	0.9999984652964349	1	1
+A_single	PhyloP-447way (log1p max0)	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.25	-740121.2447121268	-0.017309123068116605	0.09071718265930562	1	48
+A_single	PhyloP-447way (log1p max0)	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.25	-740105.9274727469	-0.03092576062772423	0.19161860798079589	2	14
+A_single	PhyloP-447way (log1p max0)	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.25	-740110.3658306694	0.5985568620963022	0.784409164489929	1	3
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420052.3924934309	-1.926430056861136	0.9999999999999998	5	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420690.540877303	-0.38945340510690585	0.901501205011118	2	4
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420727.0654221487	-0.45108604535926133	0.8739633485976251	1	3
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	Oncology	kidney	0.5	-198250.96164644527	0.8575466561014764	0.9999999999999998	5	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.5	-198895.4366087816	3.4812361971708015	1.0	3	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.5	-198978.63127436157	-0.021905507339397445	0.0433317641340093	1	52
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	Neurologic	brain	0.5	-691645.9554103736	-0.07993599912151694	0.8830328352223018	2	2
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.5	-691548.4135749498	0.3131141564808786	0.9999999999747545	1	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	Neurologic	brain	0.5	-691684.7315184423	0.8500037182820961	0.9999999232241493	3	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32917.20950553087	1.1335539528226946	0.968327056000289	1	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32781.00154078921	0.0036701971184811555	0.9182083470267728	2	2
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32830.31831768864	0.1305239631474251	0.5433797937959047	2	4
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	Autoimmune	myeloid	0.5	-56583.904855754656	-0.6970503103657393	0.9999999996463296	5	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57002.11540235722	-0.24565340947447112	0.200284403882238	1	25
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	Autoimmune	myeloid	0.5	-57068.668487367584	0.638541847387387	0.9960435386968834	2	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114592.37127541997	0.8814884451567195	0.9999927566608552	4	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114623.0806737142	0.7344578943157103	0.5846167770509767	1	6
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114633.33024864765	0.452576175230206	0.4858032770125884	1	9
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Major_Depression_L1_chr18_53226k	Major_Depression	Psychiatric	brain	0.5	-513594.1193345407	-0.06779632659163326	0.12074229071367237	2	52
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Major_Depression_L2_chr18_37666k	Major_Depression	Psychiatric	brain	0.5	-513566.15383862687	0.11296811723150313	0.1891688020859824	0	58
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Major_Depression_L3_chr4_139925k	Major_Depression	Psychiatric	brain	0.5	-512347.89003303426	-0.12904487445484847	0.47397250169865957	1	8
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511986.1081368317	-0.344792639662046	0.2766122463869133	1	10
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511972.5120272367	0.24062189739197493	0.949930503997433	2	2
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511881.415682719	-0.7529642863664776	0.9999999838457321	3	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738540.7531195474	1.212102345423773	0.9200163778514053	1	2
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738516.3585224088	0.9459061123197898	0.9999679346724518	3	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738586.9165420274	-0.7986013073241338	0.39056646986378596	1	11
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Migraine_L1_chr12_57133k	Migraine	Neurologic	brain	0.5	-687556.4153580316	0.09580093866679817	0.8461829869691828	1	2
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Migraine_L2_chr6_96611k	Migraine	Neurologic	brain	0.5	-687575.5898131846	-0.014719516271725297	0.2285092629785812	1	12
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Migraine_L3_chr12_4416k	Migraine	Neurologic	brain	0.5	-687597.6895969671	0.1183224874548614	0.4533187132129678	1	5
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1461579.171577631	0.2212254316546023	0.9940646259689816	3	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1462437.527634054	2.0596136439125985	1.0	4	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1462434.9830487713	-0.2732597684953362	0.9984589382835576	4	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.5	-154152.9972943481	160.1533766000357	1.0	5	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.5	-156208.10782685629	-0.36385594311286695	0.9866497878177776	5	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.5	-156482.9103376125	0.3442476665659342	0.9873806349429115	1	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-810282.190985743	0.11005028407089412	1.0	5	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-845840.6357042766	0.18727746920194477	0.9819595094287944	3	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-817398.682593678	3.64111620397307	0.9870439157121444	2	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Hypertension_L1_chr10_114045k	Hypertension	Cardiovascular	vascular_heart	0.5	-687486.456192409	1.218335687648505	0.9160485927381925	4	3
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Hypertension_L2_chr4_155718k	Hypertension	Cardiovascular	vascular_heart	0.5	-687543.537428962	-0.2665776634821668	0.2933177017067595	3	9
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.5	-687480.7835635552	-0.5836379692191258	0.3337721552455287	2	6
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	Psychiatric	brain	0.5	-586666.4395097814	0.15837241662666202	0.38729728272180475	1	6
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	Psychiatric	brain	0.5	-586668.2512888672	-0.021952046314254403	0.4531038424271977	1	18
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	Psychiatric	brain	0.5	-586670.3676165817	-0.02584991930052638	0.19882952977668467	1	21
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558834.2978525178	0.41522764798719436	0.660425071594576	1	2
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558866.9544998959	0.01153004914522171	0.7424370084189855	1	2
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558853.7749374171	-0.020693205296993256	0.5309394940129005	1	3
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	Oncology	bone_stromal	0.5	-196866.48876208306	-0.700641916890163	0.9999999993801978	4	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.5	-197341.95674768317	0.05785916265449487	0.9994537821651418	2	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	Oncology	bone_stromal	0.5	-197469.15729801974	0.07667925854912028	0.17322177042658782	2	12
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65171.17839623289	-0.040283398040628526	0.09924623050372927	1	22
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65185.57145593785	0.03622830950189382	0.27741033006667626	2	9
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65193.904726906236	0.09705846319411648	0.1116435280126189	1	25
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.5	-684837.3491745878	-0.47405442118179053	0.41313170325319604	3	3
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	Neurologic	brain	0.5	-684935.318726973	-0.44073910696897656	0.9155136319829342	3	4
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.5	-684915.5766465027	1.3052698475075886	0.9999996215964132	2	1
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740121.2384064118	-0.01100340811535716	0.08522539750754388	1	47
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740105.9215906301	-0.025043643778190017	0.17433504091401764	2	14
+B_ens	Borzoi Mean-6 + 20B M4 Ratio	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740109.4700961949	1.4942913366248831	0.9546218217009872	1	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420052.70189729653	-2.235833922517486	0.9999999999999996	5	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420690.1503052113	0.0011186865740455687	0.9197184509254637	2	3
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420726.8704660886	-0.2561299852677621	0.8694357414835181	1	2
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	Oncology	kidney	0.5	-198251.8475086532	-0.02831555184093304	0.9999999999999998	5	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.5	-198895.60208022676	3.3157647520129103	1.0	3	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.5	-198978.62027018212	-0.01090132788522169	0.046344580669803404	1	51
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	Neurologic	brain	0.5	-691646.3383667157	-0.4628923411946744	0.7947375200004309	2	2
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.5	-691548.5033144692	0.2233746370766312	0.9999999999539353	1	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	Neurologic	brain	0.5	-691685.0073886598	0.574133500806056	0.9999999080637056	3	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32917.29674658088	1.046312902806676	0.9617814327667422	1	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32780.86479540885	0.140415577479871	0.8501506807457809	2	3
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32830.266710668075	0.18213098371052183	0.6445873582317028	2	4
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	Autoimmune	myeloid	0.5	-56582.95447928373	0.25332616055675317	0.9999999994926887	5	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57002.22455628191	-0.35480733415897703	0.1600960357498069	1	25
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	Autoimmune	myeloid	0.5	-57069.18495322384	0.12207599113025935	0.992036939996782	2	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114592.65009322981	0.6026706353150075	0.999992633546515	4	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114623.21293545305	0.602196155465208	0.5849432306352734	1	7
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114633.28146145008	0.5013633727940032	0.5355356762159498	1	9
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Major_Depression_L1_chr18_53226k	Major_Depression	Psychiatric	brain	0.5	-513594.12435608613	-0.07281787204556167	0.150897006954959	2	51
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Major_Depression_L2_chr18_37666k	Major_Depression	Psychiatric	brain	0.5	-513566.2867071567	-0.01990041258977726	0.1481384894980603	0	58
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Major_Depression_L3_chr4_139925k	Major_Depression	Psychiatric	brain	0.5	-512347.67433068965	0.08665747015038505	0.4567196164455042	1	7
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511986.05103579705	-0.2876916049863212	0.3524652956581661	1	10
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511972.7320500615	0.020599072566255927	0.9121774547771208	1	2
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511881.1922941528	-0.5295757201965898	0.9999999885694132	3	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738540.7160660883	1.249155804514885	0.9228273308023315	1	2
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738516.9860708715	0.3183576496085152	0.9999526418150965	3	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738586.980099364	-0.8621586438966915	0.45771574912406765	1	12
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Migraine_L1_chr12_57133k	Migraine	Neurologic	brain	0.5	-687556.8656414541	-0.35448248381726444	0.8419317047935355	1	2
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Migraine_L2_chr6_96611k	Migraine	Neurologic	brain	0.5	-687575.570181926	0.0049117422895506024	0.26878038729747344	1	12
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Migraine_L3_chr12_4416k	Migraine	Neurologic	brain	0.5	-687597.6692896596	0.13862979493569583	0.5101660621650026	1	5
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1461579.0030684182	0.3897346444427967	0.9910698840064129	3	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1462438.0734738298	1.513773868093267	1.0	4	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1462435.1139701756	-0.4041811728384346	0.9983002228905217	4	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.5	-154153.68411712308	159.46655382507015	1.0	5	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.5	-156207.68829621765	0.05567469552624971	0.9936455868578323	5	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.5	-156482.67158049572	0.5830047833442222	0.9841838437619905	1	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-810282.7676039579	-0.4665679308818653	1.0	5	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-845840.4349255383	0.3880562075646594	0.9796981348777621	3	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-817399.3895034413	2.9342064406955615	0.9957423980790157	2	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Hypertension_L1_chr10_114045k	Hypertension	Cardiovascular	vascular_heart	0.5	-687486.6889775294	0.9855505672749132	0.9157658554119478	4	3
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Hypertension_L2_chr4_155718k	Hypertension	Cardiovascular	vascular_heart	0.5	-687543.4163411248	-0.14548982633277774	0.3535167747432111	3	8
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.5	-687480.5586556318	-0.3587300458457321	0.3189664358924088	2	6
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	Psychiatric	brain	0.5	-586666.4073346114	0.19054758665151894	0.4222585843044153	1	6
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	Psychiatric	brain	0.5	-586668.1833302322	0.046006588730961084	0.3901622281778486	1	18
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	Psychiatric	brain	0.5	-586670.4734966662	-0.13173000374808908	0.16756967474062845	1	21
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558834.529776042	0.18330412381328642	0.6183198357740889	1	3
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558867.0704651081	-0.10443516308441758	0.8431355933389125	1	2
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558853.7694940262	-0.015249814372509718	0.598448051506793	1	3
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	Oncology	bone_stromal	0.5	-196866.1812711164	-0.39315095022902824	0.9999999993377251	4	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.5	-197341.606112318	0.4084945278300438	0.9995522915781693	2	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	Oncology	bone_stromal	0.5	-197469.15962233982	0.07435493846423924	0.13946558032266543	2	12
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65170.809195664035	0.3289171708165668	0.2073741057183116	1	22
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65185.503303213234	0.10438103411433985	0.23326344758382445	2	9
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65193.92626089346	0.07552447597117862	0.09158105148023543	1	25
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.5	-684837.2052982991	-0.330178132513538	0.42193359390420193	3	3
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	Neurologic	brain	0.5	-684935.2160528228	-0.3380649567116052	0.9251219626087219	3	4
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.5	-684915.6352075194	1.246708830818534	0.9999994174673428	2	1
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740121.2765906734	-0.049187669646926224	0.059486484845607146	1	47
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740105.968596829	-0.07204984268173575	0.1342896981700089	2	14
+B_ens	Borzoi Mean-6 + 20B M4 Loss	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740109.3983401178	1.566047413740307	0.951711526893312	1	2
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420052.6806603248	-2.2145969507982954	0.9999999999999998	5	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420690.49529448216	-0.3438705842709169	0.8990173347025752	2	4
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420726.95797916874	-0.34364306542556733	0.8943586586383769	1	2
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	Oncology	kidney	0.5	-198250.94089368256	0.8782994188077282	0.9999999999999998	5	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.5	-198895.86380888466	3.0540360941085964	1.0	3	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.5	-198978.63163738308	-0.022268528846325353	0.04337592743531682	1	52
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	Neurologic	brain	0.5	-691646.1792985891	-0.30382421461399645	0.8767135621641698	2	2
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.5	-691548.3340128424	0.39267626393120736	0.9999999999698977	1	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	Neurologic	brain	0.5	-691684.9047913897	0.6767307708505541	0.9999998951125078	3	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32917.17131444556	1.17174503813294	0.9701290374697097	1	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32775.48380581793	5.521405168401543	0.998105567068068	3	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32830.48681742623	-0.03797577444493072	0.5248343001289136	2	4
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	Autoimmune	myeloid	0.5	-56583.49869999937	-0.29089455508074025	0.9999999996432452	5	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57002.11968104601	-0.24993209826061502	0.1930767809496866	1	25
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	Autoimmune	myeloid	0.5	-57068.69599883402	0.6110303809546167	0.9959114918971789	2	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114592.70094250182	0.5518213633040432	0.9999920269889467	4	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114623.24173818014	0.57339342837804	0.5614098322203067	1	7
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114633.25551243714	0.5273123857332394	0.5333129583868979	1	9
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Major_Depression_L1_chr18_53226k	Major_Depression	Psychiatric	brain	0.5	-513594.128379507	-0.07684129290282726	0.12138544153174091	2	52
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Major_Depression_L2_chr18_37666k	Major_Depression	Psychiatric	brain	0.5	-513566.1598889615	0.10691778257023543	0.18159176984675074	0	58
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Major_Depression_L3_chr4_139925k	Major_Depression	Psychiatric	brain	0.5	-512347.9024853766	-0.14149721676949412	0.47415498051427774	1	8
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511986.0054396591	-0.24209546705242246	0.2653448340682931	1	10
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511972.4562924627	0.29635667137335986	0.9511794845375792	1	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511881.4150977301	-0.7523792975116521	0.9999999848520075	3	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738540.7186378255	1.2465840673539788	0.9202967457067983	1	2
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738516.5627047672	0.7417237538611516	0.9999639282843726	3	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738586.904134779	-0.7861940589500591	0.39859809890385445	1	11
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Migraine_L1_chr12_57133k	Migraine	Neurologic	brain	0.5	-687556.5463338903	-0.03517491999082267	0.8152216133101045	1	2
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Migraine_L2_chr6_96611k	Migraine	Neurologic	brain	0.5	-687575.6260439346	-0.050950266304425895	0.2311042772680436	1	12
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Migraine_L3_chr12_4416k	Migraine	Neurologic	brain	0.5	-687597.7757650472	0.03215440735220909	0.47918104195773814	1	5
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1461579.1888452214	0.20395784126594663	0.9941051743676766	3	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1462437.1648487872	2.4223989106249064	1.0	4	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1462434.8585126484	-0.1487236456014216	0.9984119792816137	4	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.5	-154153.12931337213	160.02135757601354	1.0	5	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.5	-156208.15827677672	-0.4143058635527268	0.9861305809007522	5	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.5	-156482.98841303182	0.26617224724031985	0.9879319191756766	1	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-810282.072854717	0.22818130999803543	1.0	5	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-845840.6632286913	0.1597530544968322	0.9819829594418017	3	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-817398.9675004005	3.3562094814842567	0.982272656574016	2	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Hypertension_L1_chr10_114045k	Hypertension	Cardiovascular	vascular_heart	0.5	-687486.216400101	1.4581279957201332	0.9433878548023622	5	2
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Hypertension_L2_chr4_155718k	Hypertension	Cardiovascular	vascular_heart	0.5	-687543.5360135726	-0.2651622741250321	0.2545386121355857	3	9
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.5	-687480.7166223812	-0.5166967952391133	0.32812552475310686	2	6
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	Psychiatric	brain	0.5	-586666.4684940109	0.12938818719703704	0.3744910398533965	1	6
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	Psychiatric	brain	0.5	-586668.2952665037	-0.06592968280892819	0.404110907605013	1	18
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	Psychiatric	brain	0.5	-586670.3848689103	-0.043102247873321176	0.19358786228806502	1	21
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558834.2229118838	0.4901682819472626	0.6930495524903842	1	2
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558867.045630647	-0.07960070192348212	0.7409090736950299	1	2
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558853.7904441119	-0.03619990008883178	0.5266626793273584	1	3
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	Oncology	bone_stromal	0.5	-196866.4142434636	-0.6261232974356972	0.9999999994217839	4	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.5	-197342.08262801543	-0.06802116960170679	0.9994517307192089	2	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	Oncology	bone_stromal	0.5	-197469.15620881796	0.07776846032356843	0.1711012949683851	2	12
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65171.26370323836	-0.12559040350606665	0.1006321773098875	1	22
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65185.57543834955	0.032245897797110956	0.2896974169783967	2	9
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65193.88688039153	0.11490497789782239	0.11347003185405857	1	25
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.5	-684837.3544873705	-0.4793672038940713	0.3699591183248727	3	3
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	Neurologic	brain	0.5	-684935.1144965738	-0.236508707748726	0.9173437255756681	3	4
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.5	-684915.6834694811	1.1984468691516668	0.9999996414597782	2	1
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740121.2189839034	0.00841910031158477	0.09190233767161016	1	47
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740105.9427661485	-0.04621916217729449	0.17858497965106568	2	14
+B_ens	Borzoi Max-6 + 20B M4 Ratio	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740109.4104403093	1.5539472221862525	0.9555226895275372	1	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420052.59104255826	-2.1249791842419654	0.9999999999999998	5	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420689.77161223034	0.37981166754616424	0.9304709740785524	2	2
+B_ens	Borzoi Mean-6 + CADD v1.7	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	Cardiovascular	vascular_heart	0.5	-420726.7245134761	-0.11017737275687978	0.8563520865589374	1	2
+B_ens	Borzoi Mean-6 + CADD v1.7	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	Oncology	kidney	0.5	-198250.91071066062	0.9084824407473207	0.9999999999999998	5	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.5	-198897.57957178692	1.3382731918536592	1.0	4	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.5	-198978.6182925815	-0.008923727262299508	0.05044535679257889	1	51
+B_ens	Borzoi Mean-6 + CADD v1.7	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	Neurologic	brain	0.5	-691645.8638900497	0.011584324762225151	0.8310414371933076	2	2
+B_ens	Borzoi Mean-6 + CADD v1.7	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.5	-691548.2562953556	0.4703937507001683	0.9999999999776792	2	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	Neurologic	brain	0.5	-691685.6056757837	-0.02415362314786762	0.9999999207853052	3	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32917.63730844732	0.7057510363665642	0.9427731887484362	1	2
+B_ens	Borzoi Mean-6 + CADD v1.7	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32775.2346794439	5.770531542431854	0.9984396414572564	3	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32830.58398286188	-0.13514121009211522	0.5354678775841734	2	4
+B_ens	Borzoi Mean-6 + CADD v1.7	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	Autoimmune	myeloid	0.5	-56582.80831643202	0.39948901227035094	0.9999999996067329	5	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57001.931681679656	-0.06193273190729087	0.19363803709853755	1	24
+B_ens	Borzoi Mean-6 + CADD v1.7	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	Autoimmune	myeloid	0.5	-57069.475845722285	-0.16881650731374975	0.9951886031570427	2	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114593.48108542645	-0.2283215613279026	0.9999772178498628	5	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114623.12069646452	0.6944351439888123	0.4785881414058524	1	7
+B_ens	Borzoi Mean-6 + CADD v1.7	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	Autoimmune	lymphoid	0.5	-114633.32061417299	0.46221064988640137	0.38644322642779383	1	9
+B_ens	Borzoi Mean-6 + CADD v1.7	Major_Depression_L1_chr18_53226k	Major_Depression	Psychiatric	brain	0.5	-513594.1639614844	-0.11242327030049637	0.13630795778236227	2	51
+B_ens	Borzoi Mean-6 + CADD v1.7	Major_Depression_L2_chr18_37666k	Major_Depression	Psychiatric	brain	0.5	-513566.24421814736	0.02258859673747793	0.20355327245600685	0	58
+B_ens	Borzoi Mean-6 + CADD v1.7	Major_Depression_L3_chr4_139925k	Major_Depression	Psychiatric	brain	0.5	-512347.95727681514	-0.1962886553374119	0.5455295968183957	1	8
+B_ens	Borzoi Mean-6 + CADD v1.7	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511986.1071110509	-0.34376685885945335	0.3888309003967271	1	10
+B_ens	Borzoi Mean-6 + CADD v1.7	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511972.4584651389	0.2941839951672591	0.938187756001159	2	2
+B_ens	Borzoi Mean-6 + CADD v1.7	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511880.9456464338	-0.28292800119379535	0.9999999932081949	3	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738541.3291202062	0.6361016866285354	0.8660294851846259	1	3
+B_ens	Borzoi Mean-6 + CADD v1.7	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738516.6076747652	0.6967537559103221	0.9999229932437386	3	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	Autoimmune	lymphoid	0.5	-738586.2639172279	-0.1459765078034252	0.21606358011218585	2	13
+B_ens	Borzoi Mean-6 + CADD v1.7	Migraine_L1_chr12_57133k	Migraine	Neurologic	brain	0.5	-687556.4650367346	0.04612223571166396	0.9117991799976987	1	2
+B_ens	Borzoi Mean-6 + CADD v1.7	Migraine_L2_chr6_96611k	Migraine	Neurologic	brain	0.5	-687575.5787764952	-0.003682826878502965	0.24339690904671252	1	12
+B_ens	Borzoi Mean-6 + CADD v1.7	Migraine_L3_chr12_4416k	Migraine	Neurologic	brain	0.5	-687597.7238926289	0.08402682561427355	0.5359898440062992	1	5
+B_ens	Borzoi Mean-6 + CADD v1.7	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1461579.0239087192	0.3688943434972316	0.9955615859949494	3	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1462437.0805664626	2.5066812352743	1.0	4	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1462435.3218780218	-0.6120890190359205	0.999119838026226	4	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.5	-154154.36702235337	158.78364859477733	1.0	5	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.5	-156209.12727219134	-1.3833012781688012	0.9867208523226597	5	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.5	-156482.71058937913	0.5439958999340888	0.9747147851886022	1	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-810282.7666005939	-0.46556456689722836	1.0	5	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-845841.1948871708	-0.371905424981378	0.9843136286258065	3	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	Metabolic	pancreas_metab	0.5	-817399.7695792926	2.554130589356646	0.9818330820838715	2	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Hypertension_L1_chr10_114045k	Hypertension	Cardiovascular	vascular_heart	0.5	-687487.0521575632	0.6223705335287377	0.8317811633680983	4	4
+B_ens	Borzoi Mean-6 + CADD v1.7	Hypertension_L2_chr4_155718k	Hypertension	Cardiovascular	vascular_heart	0.5	-687543.2916377166	-0.020786418113857508	0.3089164073282197	3	7
+B_ens	Borzoi Mean-6 + CADD v1.7	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.5	-687480.5896512492	-0.3897256632335484	0.36494942375427697	2	6
+B_ens	Borzoi Mean-6 + CADD v1.7	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	Psychiatric	brain	0.5	-586666.5274392255	0.07044297258835286	0.28975953045822134	1	6
+B_ens	Borzoi Mean-6 + CADD v1.7	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	Psychiatric	brain	0.5	-586668.1499129619	0.0794238590169698	0.5112245852658022	1	17
+B_ens	Borzoi Mean-6 + CADD v1.7	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	Psychiatric	brain	0.5	-586670.3751016576	-0.03333499515429139	0.18605877728814668	1	21
+B_ens	Borzoi Mean-6 + CADD v1.7	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558833.9822356197	0.7308445461094379	0.5807329673128022	1	2
+B_ens	Borzoi Mean-6 + CADD v1.7	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558866.7747768685	0.1912530765403062	0.9019128648735306	1	2
+B_ens	Borzoi Mean-6 + CADD v1.7	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	Musculoskeletal	bone_stromal	0.5	-558853.9662144132	-0.21197020134422928	0.6651822702790365	1	3
+B_ens	Borzoi Mean-6 + CADD v1.7	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	Oncology	bone_stromal	0.5	-196866.6622276835	-0.8741075173311401	0.9999999996812957	4	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.5	-197342.28237448356	-0.2677676377352327	0.9995211056563158	2	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	Oncology	bone_stromal	0.5	-197470.61514714235	-1.3811698640638497	0.9377436231721692	2	2
+B_ens	Borzoi Mean-6 + CADD v1.7	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65171.11558559676	0.022527238092152402	0.11401223081795497	1	22
+B_ens	Borzoi Mean-6 + CADD v1.7	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65185.171166942244	0.43651730510464404	0.2345370267992214	2	9
+B_ens	Borzoi Mean-6 + CADD v1.7	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65193.95210895166	0.049676417773298454	0.09779063122204468	1	24
+B_ens	Borzoi Mean-6 + CADD v1.7	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.5	-684837.4650504895	-0.5899303229525685	0.4210526550268223	3	3
+B_ens	Borzoi Mean-6 + CADD v1.7	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	Neurologic	brain	0.5	-684935.7924264834	-0.9144386172993109	0.9137927884186545	3	5
+B_ens	Borzoi Mean-6 + CADD v1.7	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.5	-684916.24963226	0.6322840902721509	0.9999992538629517	2	1
+B_ens	Borzoi Mean-6 + CADD v1.7	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740121.1964316579	0.03097134584095329	0.11057944670048758	1	45
+B_ens	Borzoi Mean-6 + CADD v1.7	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740105.9357163558	-0.03916936949826777	0.20657627563059944	2	14
+B_ens	Borzoi Mean-6 + CADD v1.7	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740110.0584643513	0.9059231801657006	0.8929295336663218	1	3

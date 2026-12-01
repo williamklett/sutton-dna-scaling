@@ -1,0 +1,285 @@
+variant_id	vep_consequence	am_max
+chr2:11562535:A:C	missense_variant	0.0781
+chr2:20685561:C:A	missense_variant	
+chr2:24918669:A:G	missense_variant	0.093
+chr2:28411923:G:A	splice_region_variant	
+chr2:43398045:T:A	missense_variant	0.0852
+chr2:43505684:T:C	missense_variant	0.1422
+chr2:43566586:G:A	missense_variant	
+chr2:43574573:A:G	synonymous_variant	
+chr2:43577090:T:C	synonymous_variant	
+chr2:43837951:G:A	missense_variant	0.1025
+chr2:43839108:G:C	missense_variant	0.1104
+chr2:43851714:G:A	synonymous_variant	
+chr2:43872294:C:A	missense_variant	0.1321
+chr2:65071705:A:G	synonymous_variant	
+chr2:71406145:T:C	synonymous_variant	
+chr2:71406259:C:T	synonymous_variant	
+chr2:85542588:C:G	synonymous_variant	
+chr2:85581614:A:G	synonymous_variant	
+chr2:111150114:T:C	synonymous_variant	
+chr2:143040620:A:G	missense_variant	0.0848
+chr2:147899548:G:A	synonymous_variant	
+chr2:147958859:T:C	missense_variant	0.0638
+chr2:162267541:C:T	missense_variant	0.0739
+chr2:162268127:T:C	missense_variant	0.12
+chr2:164694691:T:C	missense_variant	0.0782
+chr2:178531627:G:A	synonymous_variant	
+chr2:178532834:C:T	missense_variant	0.5263
+chr2:178534096:G:A	synonymous_variant	
+chr2:178541464:C:T	missense_variant	0.3343
+chr2:178548383:G:A	synonymous_variant	
+chr2:178566270:G:A	missense_variant	0.0729
+chr2:178571293:G:A	missense_variant	0.1443
+chr2:178580212:C:T	missense_variant	0.0773
+chr2:178592420:G:A	missense_variant	0.1249
+chr2:178593864:C:T	missense_variant	0.2259
+chr2:178678490:C:T	synonymous_variant	
+chr2:178714366:T:C	missense_variant	0.0652
+chr2:178717600:C:T	missense_variant	0.0828
+chr2:178718769:T:G	missense_variant	0.1516
+chr2:178722403:C:G	missense_variant	0.3222
+chr2:198085516:G:A	missense_variant	0.2629
+chr2:201258272:A:G	missense_variant	
+chr2:203867991:A:G	missense_variant	0.0572
+chr2:215435759:T:A	missense_variant	0.0289
+chr2:217804502:T:C	missense_variant	0.0603
+chr2:217809974:C:T	missense_variant	0.0562
+chr2:217817751:A:G	synonymous_variant	
+chr2:217818048:A:G	synonymous_variant	
+chr2:217818431:A:G	missense_variant	0.0477
+chr2:217818534:A:G	synonymous_variant	
+chr2:217830379:G:A	missense_variant	0.069
+chr2:230212961:G:A	missense_variant	0.1191
+chr2:230245867:C:T	synonymous_variant	
+chr2:237534583:A:G	missense_variant	0.0523
+chr2:241751260:G:A	missense_variant	0.0803
+chr4:1717567:T:C	synonymous_variant	
+chr4:6282906:A:G	missense_variant	
+chr4:6300792:G:A	missense_variant	0.0465
+chr4:6301295:C:T	missense_variant	
+chr4:6301627:G:A	missense_variant	0.0882
+chr4:6302228:G:A	synonymous_variant	
+chr4:15688009:G:A	synonymous_variant	
+chr4:26584259:C:T	synonymous_variant	
+chr4:38773164:A:G	synonymous_variant	
+chr4:38773419:A:G	synonymous_variant	
+chr4:38774559:C:A	synonymous_variant	
+chr4:38797027:C:A	missense_variant	0.0563
+chr4:38797314:C:T	synonymous_variant	
+chr4:38798089:T:C	missense_variant	0.0737
+chr4:73576632:G:C	missense_variant	0.1595
+chr4:82661058:C:G	missense_variant	
+chr4:83453327:C:T	missense_variant	0.0555
+chr4:94575731:C:T	missense_variant	0.12
+chr4:101830119:C:T	synonymous_variant	
+chr4:102267552:C:T	missense_variant	0.2361
+chr4:102634835:A:G	synonymous_variant	
+chr4:105275672:T:G	missense_variant	0.0939
+chr4:113508251:C:T	synonymous_variant	
+chr4:122271228:T:C	synonymous_variant	
+chr4:122307977:C:T	synonymous_variant	
+chr4:137528529:A:G	synonymous_variant	
+chr4:154586438:T:C	missense_variant	0.0703
+chr6:11193627:G:A	synonymous_variant	
+chr6:18257854:A:G	synonymous_variant	
+chr6:22569960:T:C	synonymous_variant	
+chr6:22570016:G:A	synonymous_variant	
+chr6:41565841:C:A	synonymous_variant	
+chr6:43302413:C:T	splice_region_variant	
+chr6:43305866:A:G	missense_variant	
+chr6:57052722:T:C	missense_variant	0.2045
+chr6:87255810:T:C	synonymous_variant	
+chr6:111172750:C:T	synonymous_variant	
+chr6:111266063:T:C	synonymous_variant	
+chr6:111374888:T:C	missense_variant	0.0598
+chr6:116809541:G:A	missense_variant	0.0631
+chr6:130052957:C:A	missense_variant	0.0687
+chr6:130060101:T:C	synonymous_variant	
+chr6:137874929:T:G	missense_variant	0.1147
+chr6:151615542:G:A	missense_variant	0.0829
+chr6:152339316:G:A	synonymous_variant	
+chr8:17957406:A:G	missense_variant	0.0648
+chr8:21990344:G:C	splice_region_variant	
+chr8:36930961:A:G	missense_variant	0.2333
+chr8:41668396:C:T	synonymous_variant	
+chr8:75540078:G:A	missense_variant	
+chr8:75556047:G:A	missense_variant	0.0852
+chr8:78698475:A:G	missense_variant	
+chr8:116771736:C:T	missense_variant	0.0709
+chr8:143921796:G:A	synonymous_variant	
+chr8:143984818:A:G	missense_variant	0.0564
+chr8:144053248:G:A	missense_variant	
+chr8:144099319:G:A	missense_variant	0.1092
+chr8:144099354:C:G	missense_variant	0.1204
+chr8:144103704:G:A	missense_variant	0.1647
+chr10:873092:G:C	missense_variant	
+chr10:6430929:G:T	synonymous_variant	
+chr10:11463176:A:G	synonymous_variant	
+chr10:12149934:C:T	synonymous_variant	
+chr10:21538867:G:A	synonymous_variant	
+chr10:30027143:C:G	missense_variant	0.09
+chr10:30027279:T:C	missense_variant	0.0706
+chr10:30028144:G:A	synonymous_variant	
+chr10:30028897:A:G	synonymous_variant	
+chr10:30028909:A:G	synonymous_variant	
+chr10:30029020:C:T	synonymous_variant	
+chr10:30439172:T:C	synonymous_variant	
+chr10:30439321:A:G	missense_variant	
+chr10:32920338:G:T	synonymous_variant	
+chr10:32922299:T:G	synonymous_variant	
+chr10:32928182:G:A	synonymous_variant	
+chr10:59654253:G:T	missense_variant	0.0989
+chr10:59906128:C:A	synonymous_variant	
+chr10:70600631:G:A	missense_variant	0.2917
+chr10:70667380:A:G	missense_variant	
+chr10:73647154:G:T	missense_variant	0.1214
+chr10:73647532:G:A	missense_variant	0.0849
+chr10:73647891:A:C	synonymous_variant	
+chr10:73655919:C:T	missense_variant	0.1734
+chr10:73746916:T:C	synonymous_variant	
+chr10:73799319:G:A	synonymous_variant	
+chr10:73873002:C:T	synonymous_variant	
+chr10:73913343:T:C	missense_variant	0.1009
+chr10:89247603:T:G	missense_variant	0.0851
+chr10:89306192:A:C	missense_variant	0.0794
+chr10:89306689:G:C	missense_variant	0.1146
+chr10:89339873:T:C	synonymous_variant	
+chr10:94279840:G:C	missense_variant	0.0676
+chr10:103076162:C:T	synonymous_variant	
+chr10:110507013:C:T	synonymous_variant	
+chr10:119670121:T:C	missense_variant	0.1594
+chr10:119676556:T:G	synonymous_variant	
+chr10:122336520:T:C	synonymous_variant	
+chr10:124829420:G:A	synonymous_variant	
+chr10:125026145:G:C	missense_variant	
+chr10:125026397:A:G	missense_variant	
+chr12:879728:G:A	synonymous_variant	
+chr12:926876:C:T	missense_variant	
+chr12:6333180:A:G	missense_variant	
+chr12:6333477:C:T	missense_variant	0.0671
+chr12:6341779:T:C	synonymous_variant	
+chr12:6386109:C:A	synonymous_variant	
+chr12:9681032:C:T	splice_region_variant	
+chr12:12661884:C:T	missense_variant	0.0604
+chr12:49954295:T:C	synonymous_variant	
+chr12:50109486:C:T	missense_variant	
+chr12:50144032:A:G	missense_variant	0.0462
+chr12:50695951:T:A	synonymous_variant	
+chr12:50809588:C:T	splice_region_variant	
+chr12:52904991:A:T	synonymous_variant	
+chr12:54000713:C:T	synonymous_variant	
+chr12:54028720:C:T	missense_variant	0.3904
+chr12:57610287:G:A	missense_variant	
+chr12:57780523:T:C	synonymous_variant	
+chr12:57782831:T:C	synonymous_variant	
+chr12:69593008:A:G	synonymous_variant	
+chr12:71129354:A:C	missense_variant	0.0704
+chr12:71139754:C:G	missense_variant	0.8816
+chr12:95108527:G:A	synonymous_variant	
+chr12:111938186:A:C	missense_variant	0.0331
+chr12:112229871:T:G	synonymous_variant	
+chr12:120978819:C:G	synonymous_variant	
+chr12:120978847:A:C	missense_variant	0.1018
+chr12:120994314:G:C	missense_variant	
+chr12:120997539:C:T	synonymous_variant	
+chr12:120997624:G:A	missense_variant	0.1083
+chr12:120997784:G:T	synonymous_variant	
+chr12:120999311:G:A	synonymous_variant	
+chr12:121033534:G:A	missense_variant	
+chr12:121440856:C:T	synonymous_variant	
+chr12:122138453:T:C	synonymous_variant	
+chr12:122618374:T:G	missense_variant	0.3824
+chr12:122620596:C:T	synonymous_variant	
+chr14:23379102:C:T	missense_variant	
+chr14:23384946:G:A	stop_gained	
+chr14:23386111:G:A	synonymous_variant	
+chr14:23389023:C:T	splice_region_variant	
+chr14:23392602:A:G	missense_variant	0.0612
+chr14:23405314:C:T	missense_variant	
+chr14:23429818:C:T	synonymous_variant	
+chr14:35404564:G:A	synonymous_variant	
+chr14:36666547:C:T	synonymous_variant	
+chr14:60509819:C:A	missense_variant	0.1543
+chr14:64190137:T:C	synonymous_variant	
+chr14:64190966:C:A	synonymous_variant	
+chr14:87986601:G:A	splice_region_variant	
+chr14:87993451:C:T	missense_variant	
+chr14:88011538:A:C	missense_variant	0.2686
+chr14:91416785:G:A	synonymous_variant	
+chr14:92651884:C:T	missense_variant	0.4158
+chr14:99645228:G:A	synonymous_variant	
+chr14:99675352:T:C	missense_variant	0.0803
+chr16:4799704:C:T	missense_variant	
+chr16:4883938:G:C	missense_variant	0.1004
+chr16:4884548:G:A	synonymous_variant	
+chr16:4884563:C:G	synonymous_variant	
+chr16:4892098:C:T	missense_variant	0.1031
+chr16:20348311:C:T	synonymous_variant	
+chr16:20348509:C:T	synonymous_variant	
+chr16:20348779:G:A	synonymous_variant	
+chr16:20399166:G:A	synonymous_variant	
+chr16:20399225:C:T	missense_variant	0.0672
+chr16:27257458:G:C	missense_variant	0.0458
+chr16:28495107:C:T	synonymous_variant	
+chr16:28495551:A:G	synonymous_variant	
+chr16:28496323:C:G	missense_variant	0.0467
+chr16:28496727:A:G	synonymous_variant	
+chr16:28496748:C:T	synonymous_variant	
+chr16:28497126:A:G	synonymous_variant	
+chr16:28538187:G:A	synonymous_variant	
+chr16:28595875:G:A	missense_variant	0.4655
+chr16:30010081:C:T	missense_variant	0.0912
+chr16:30025807:A:C	synonymous_variant	
+chr16:30655046:C:T	missense_variant	0.1254
+chr16:57655473:C:G	missense_variant	0.0547
+chr16:57655893:A:C	missense_variant	0.1709
+chr16:57655971:T:C	synonymous_variant	
+chr16:75224719:C:T	synonymous_variant	
+chr16:81883307:A:G	missense_variant	0.1929
+chr16:81908423:C:G	missense_variant	0.0958
+chr16:81937798:T:C	synonymous_variant	
+chr16:89949552:G:C	splice_polypyrimidine_tract_variant	
+chr18:69864406:T:C	missense_variant	0.0753
+chr18:78994871:G:T	synonymous_variant	
+chr20:1630293:G:A	synonymous_variant	
+chr20:1635491:G:A	missense_variant	0.0384
+chr20:1635560:A:G	missense_variant	0.0552
+chr20:34863345:G:A	synonymous_variant	
+chr20:35176751:A:G	missense_variant	0.0995
+chr20:50892647:G:A	synonymous_variant	
+chr20:51524088:G:C	synonymous_variant	
+chr20:62352356:G:A	synonymous_variant	
+chr20:62362541:A:G	synonymous_variant	
+chr20:62393540:A:G	synonymous_variant	
+chr20:62410963:A:C	missense_variant	0.0789
+chr20:63678201:C:T	splice_polypyrimidine_tract_variant	
+chr20:63689615:T:C	synonymous_variant	
+chr20:63690302:G:A	synonymous_variant	
+chr20:63690935:T:C	synonymous_variant	
+chr20:63694757:A:C	missense_variant	0.0663
+chr20:63696914:C:T	synonymous_variant	
+chr20:63697100:T:C	synonymous_variant	
+chr20:63697389:C:T	missense_variant	
+chr20:63697476:C:G	missense_variant	
+chr22:19763250:T:C	synonymous_variant	
+chr22:19765926:A:G	synonymous_variant	
+chr22:19766568:A:C	missense_variant	
+chr22:19821246:C:T	missense_variant	0.0609
+chr22:19880248:C:T	synonymous_variant	
+chr22:21628603:C:T	missense_variant	0.0912
+chr22:35264882:G:T	missense_variant	0.0653
+chr22:37135396:G:A	synonymous_variant	
+chr22:37185382:G:C	missense_variant	0.1419
+chr22:37185445:C:A	missense_variant	0.1271
+chr22:37723206:G:A	missense_variant	0.1269
+chr22:37734452:G:T	missense_variant	0.1277
+chr22:37768099:C:T	synonymous_variant	
+chr22:39318485:C:T	synonymous_variant	
+chr22:40021776:C:T	synonymous_variant	
+chr22:40021816:A:G	missense_variant	0.0885
+chr22:41437112:C:T	synonymous_variant	
+chr22:43976752:C:T	splice_region_variant	
+chr22:43999571:T:C	missense_variant	
+chr22:49997051:A:G	missense_variant	0.0404
+chr22:50000765:C:T	missense_variant	0.0843

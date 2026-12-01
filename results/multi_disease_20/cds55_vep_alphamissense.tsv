@@ -1,0 +1,60 @@
+variant_id	vep_consequence	am_max	polyphen_max	sift_min
+chr2:27328100:A:G	synonymous_variant			
+chr2:27508073:T:C	missense_variant	0.0346	0.001	1.0
+chr2:27578626:T:C	missense_variant	0.208	0.0	0.28
+chr2:60948177:T:C	synonymous_variant			
+chr2:233274722:A:G	missense_variant	0.0558	0.007	0.05
+chr2:241195850:G:A	missense_variant		0.0	0.2
+chr2:241200185:G:A	missense_variant	0.2071	0.264	0.04
+chr2:241217826:G:A	missense_variant	0.1499	0.379	0.02
+chr4:888855:G:A	synonymous_variant			
+chr4:958159:T:C	missense_variant	0.1722	0.0	0.08
+chr4:967585:G:A	synonymous_variant			
+chr4:9920543:C:T	missense_variant	0.1688	0.203	0.11
+chr4:9980706:A:G	missense_variant			0.01
+chr4:9996816:C:T	synonymous_variant			
+chr4:9996869:A:G	synonymous_variant			
+chr4:88131171:G:T	missense_variant	0.1201	0.226	0.19
+chr4:122359705:T:C	synonymous_variant			
+chr4:122456327:C:A	synonymous_variant			
+chr4:122615808:G:A	synonymous_variant			
+chr4:161386160:C:A	missense_variant	0.4549	0.977	0.01
+chr6:41161469:C:T	missense_variant	0.1124	0.048	0.36
+chr6:41194780:T:C	missense_variant	0.0882	0.007	0.08
+chr6:44265183:A:G	missense_variant	0.0597	0.0	0.75
+chr6:44265240:G:A	missense_variant	0.0889	0.007	0.05
+chr6:44275726:G:A	synonymous_variant			
+chr6:44287650:C:T	missense_variant	0.0809	0.007	0.06
+chr6:44301456:C:T	synonymous_variant			
+chr6:44303133:C:T	missense_variant	0.303	0.998	0.0
+chr6:96551849:C:T	synonymous_variant			
+chr6:96610677:A:G	missense_variant	0.2669	0.124	0.0
+chr6:96615646:C:G	missense_variant	0.0746	0.0	0.13
+chr6:96615679:A:G	missense_variant			1.0
+chr6:160437156:G:A	synonymous_variant			
+chr6:160540105:T:C	missense_variant		0.986	0.06
+chr8:27516348:G:A	missense_variant	0.2051	0.999	0.0
+chr8:27604964:A:G	missense_variant			0.0
+chr8:117172544:C:T	missense_variant	0.0747	0.0	0.12
+chr10:48817351:G:A	missense_variant	0.073	0.082	0.31
+chr10:48830755:A:G	synonymous_variant			
+chr10:99533278:C:A	synonymous_variant			
+chr10:114045297:G:C	missense_variant	0.0808	0.0	1.0
+chr12:47796261:C:T	synonymous_variant			
+chr12:48996894:T:C	missense_variant	0.0475	0.0	1.0
+chr12:49032195:T:C	synonymous_variant			
+chr12:49033869:C:T	synonymous_variant			
+chr12:49040291:C:A	synonymous_variant			
+chr12:49050762:G:A	synonymous_variant			
+chr12:56101214:A:T	missense_variant	0.078	0.972	0.0
+chr12:56137370:T:C	synonymous_variant			
+chr12:111446804:T:C	missense_variant	0.0484	0.0	1.0
+chr12:111599125:G:A	synonymous_variant			
+chr12:111599196:G:C	missense_variant	0.0613	0.0	0.22
+chr16:31265490:G:A	missense_variant	0.0589	0.001	0.57
+chr16:50675812:G:A	synonymous_variant			
+chr16:50710713:C:T	missense_variant	0.0668	0.005	0.29
+chr16:50711288:C:T	synonymous_variant			
+chr16:50712015:C:T	missense_variant	0.1061	0.716	0.05
+chr16:50722629:G:C	missense_variant	0.85	0.986	0.0
+chr20:46051773:C:T	synonymous_variant			

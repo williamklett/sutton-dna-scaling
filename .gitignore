@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+*.pt
+*.pth
+*.npz
+*.npy
+*.tar.gz
+*.gz
+*.parquet
+*.zip
+*.log
+*_partial.tsv
+drive_inputs/

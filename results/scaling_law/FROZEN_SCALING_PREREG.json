@@ -1,0 +1,36 @@
+{
+  "study": "Scaling Laws for Zero-Shot GWAS Fine-Mapping with Sparse Autoencoders across DNA Foundation Models",
+  "frozen_utc": "2026-11-30T16:22:00Z",
+  "hypothesis": "While raw DNA LM log-likelihood (absLLR) and dense hidden-state L2 shifts remain flat near chance across orders of magnitude of pretraining compute, fixed-recipe sparse autoencoder (SAE) decomposition disentangling coding (CDS Ph03) and non-coding regulatory (DHS*Ph+, cds<1.5) subspaces exhibits a smooth monotonic scaling law with backbone pretraining compute across two independent DNA LM families.",
+  "backbone_families": {
+    "evo2_stripedhyena2": [
+      {"tag": "evo2_1b_base", "hf_repo": "arcinstitute/evo2_1b_base", "ckpt": "evo2_1b_base.pt", "params_B": 1.0, "ctx": 8192},
+      {"tag": "evo2_7b_base", "hf_repo": "arcinstitute/evo2_7b_base", "ckpt": "evo2_7b_base.pt", "params_B": 7.0, "ctx": 8192},
+      {"tag": "evo2_7b",      "hf_repo": "arcinstitute/evo2_7b",      "ckpt": "evo2_7b.pt",      "params_B": 7.0, "ctx": 1048576},
+      {"tag": "evo2_20b_40b", "hf_repo": "arcinstitute/evo2_20b",     "ckpt": "evo2_20b.pt",     "params_B": 40.0, "active_params_B": 20.0, "ctx": 1048576, "status": "completed_prior"}
+    ],
+    "nt_v2_masked_transformer": [
+      {"tag": "ntv2_50m",  "hf_repo": "InstaDeepAI/nucleotide-transformer-v2-50m-multi-species",  "params_B": 0.05},
+      {"tag": "ntv2_100m", "hf_repo": "InstaDeepAI/nucleotide-transformer-v2-100m-multi-species", "params_B": 0.10},
+      {"tag": "ntv2_250m", "hf_repo": "InstaDeepAI/nucleotide-transformer-v2-250m-multi-species", "params_B": 0.25},
+      {"tag": "ntv2_500m", "hf_repo": "InstaDeepAI/nucleotide-transformer-v2-500m-multi-species", "params_B": 0.50}
+    ]
+  },
+  "layer_selection_rule": "Strictly odd-chromosome conservation-geometry pilot on odd_ref_512 (chr1,3,5,7,9,11,13,15,17,19,21 ONLY) across candidate layers in [50%..90%] network depth; select layer maximizing ridge-probe phyloP>1 vs phyloP<=0 AUROC on odd-chr held-out windows. Zero even-chromosome data inspected.",
+  "sae_recipe": {
+    "evo2_family": {"architecture": "FrontierBatchTopKSAE_JumpReLU", "d_hidden": 65536, "k": 64, "k_aux": 512, "tied": false, "unique_tokens": 61000000, "epochs_per_buffer": 2, "win_len_bp": 2048, "corpus": "OddRepeatBalancedCorpus_hg38_odd_only"},
+    "ntv2_family": {"architecture": "FrontierBatchTopKSAE_JumpReLU", "d_hidden": 16384, "k": 64, "k_aux": 512, "tied": false, "unique_6mer_tokens": 10200000, "equiv_bp": 61200000, "epochs_per_buffer": 3, "win_len_bp": 2046, "corpus": "OddRepeatBalancedCorpus_hg38_odd_only"}
+  },
+  "frozen_readouts": {
+    "track1_cds": "A64 @ (w_ph03 * I(dom_strat == CDS)) / (u64 + odd_med_u)",
+    "track2_nc_dhs": "log1p(max(A64 @ (w_dhs_enr * max(ph_eb, 0) * I(cds_enr < 1.5)) / (u64 + odd_med_u), 0))",
+    "primary_unified_bayes_or": "logaddexp(log(0.05) + clip(z_cd, -3, 8), log(0.95) + clip(z_nc, -3, 5))",
+    "ablation_linear_and": "0.5 * z_cd + 0.5 * z_nc",
+    "ablation_orig_m4": "log((A64 @ w_idf_ph_pos + 0.05 * odd_med_u) / (A64 @ w_ph_neg + 0.05 * odd_med_u))",
+    "flat_controls": ["dense_l2_w64_same_hook_layer", "raw_lm_absLLR"]
+  },
+  "frozen_evaluations": [
+    "Prospective 494 even-chr tight-LD clinical GWAS loci (21,715 unique SNVs, 29 diseases): Sequence-only AUROC/AUPRC (All, NC, CD, Mis, Ph<=0) + strict 5-fold disease-disjoint LODO EB-SuSiE Delta-ELBO (All, win5, NC, CD)",
+    "Sealed TraitGym Complex (4,200 untouched even-chr UKBB non-coding SNVs, 420 matched 1:9 groups): AUROC, AUPRC, Top-1 (/420)"
+  ]
+}

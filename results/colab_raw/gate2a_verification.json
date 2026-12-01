@@ -1,0 +1,26 @@
+{
+  "scale_results": {
+    "1.0": {
+      "batch_topk_fve": 0.7111734586557052,
+      "batch_topk_cos": 0.8632916212081909,
+      "per_token_topk_fve": 0.7000101842783297,
+      "per_token_topk_cos": 0.8617426156997681
+    },
+    "2.742088556289673": {
+      "batch_topk_fve": 0.5390608826308358,
+      "batch_topk_cos": 0.8260439038276672,
+      "per_token_topk_fve": 0.5298377507697547,
+      "per_token_topk_cos": 0.8221690654754639
+    }
+  },
+  "selected_scale": 1.0,
+  "selected_fve_pos128": 0.7111734586557052,
+  "selected_cos_pos128": 0.8632916212081909,
+  "batch_size": 1,
+  "replay_h_diff": 0.0,
+  "replay_logits_diff": 0.0,
+  "sec_per_seq": 0.22048744559288025,
+  "pilot_jumprelu_theta": 0.7109375,
+  "pilot_jumprelu_fve": 0.7115439814654292,
+  "pilot_jumprelu_cos": 0.8634978532791138
+}

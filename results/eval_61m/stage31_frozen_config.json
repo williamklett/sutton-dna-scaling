@@ -1,0 +1,70 @@
+{
+  "frozen_timestamp_est": "2026-11-29T17:48:30-05:00",
+  "sae_checkpoint": "sae_evo2_20b_b19_61M_infer.pt",
+  "sae_unique_tokens": 60996096,
+  "sae_seen_tokens": 121929728,
+  "scoring_window_bp": 2049,
+  "bidirectional": true,
+  "calibration_chromosomes": "odd_only (chr1,3,5,7,9,11,13,15,17,19,21)",
+  "sealed_holdout_file": "stage6_20b_sealed_tg_4200_sparse.npz",
+  "sealed_status_at_freeze": "NOT_YET_DOWNLOADED_UNTOUCHED",
+  "preregistered_scorers": [
+    {
+      "name": "sae20b_ph03_share_w64",
+      "role": "primary_traitgym_prior",
+      "formula": "(A64 @ I[phylop_eb > 0.3]) / (unfilt_64 + odd_med_unfilt)",
+      "zero_cadd": true,
+      "zero_test_assays": true
+    },
+    {
+      "name": "sae20b_m4_ratio_w64",
+      "role": "primary_complex_auroc_prior",
+      "formula": "log((A64 @ (idf_64 * max(phylop_eb, 0)) + 0.05*odd_med_unfilt) / (A64 @ max(-phylop_eb, 0) + 0.05*odd_med_unfilt))",
+      "zero_cadd": true,
+      "zero_test_assays": true
+    },
+    {
+      "name": "sae20b_m4_cons_sharp_loss_w64",
+      "role": "primary_hd_lolo_eb_susie_prior",
+      "formula": "L64 @ (max(phylop_eb, 0) * sharpness)",
+      "zero_cadd": true,
+      "zero_test_assays": true
+    },
+    {
+      "name": "sae20b_m2_idf_bgnonrep_share_w64",
+      "role": "zero_conservation_ablation",
+      "formula": "(A64 @ (idf_64 * clip(sharp_bg + min(w_dhs_enr/1.5, 1.0), 0, 1))) / (unfilt_64 + odd_med_unfilt)",
+      "zero_cadd": true,
+      "zero_conservation": true,
+      "zero_test_assays": true
+    },
+    {
+      "name": "sae20b_org_sustained_enh_share_w64",
+      "role": "zero_conservation_organ_conditioned_sharpness_ablation",
+      "formula": "max_{k in trait_organs} (A64 @ (org_spec[:, k] * (1 - sharp_org[:, k]))) / (unfilt_64 + odd_med_unfilt)",
+      "zero_cadd": true,
+      "zero_conservation": true,
+      "zero_test_assays": true
+    },
+    {
+      "name": "sae20b_dense_l2_w64",
+      "role": "same_backbone_no_sae_control",
+      "formula": "dense_l2_w64"
+    },
+    {
+      "name": "sae20b_unfilt_l1_w64",
+      "role": "unfiltered_sae_no_deconv_control",
+      "formula": "unfilt_64"
+    }
+  ],
+  "preregistered_strata": [
+    "ALL_SEALED_COMPLEX",
+    "UTRs_5_3",
+    "Promoter_Prox_le_2kb",
+    "MAF_gt_0.1_Common",
+    "MAF_le_0.05_LowFreq",
+    "PhyloP_le_0_Unconserved",
+    "PhyloP_le_-0.5_FastEvolving",
+    "Distal_gt_10kb_PhyloP_le_0"
+  ]
+}

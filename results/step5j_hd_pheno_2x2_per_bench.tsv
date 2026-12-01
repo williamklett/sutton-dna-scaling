@@ -1,0 +1,12 @@
+bench_rsid	gene	n	rk_External_CADD_v17	rk_Scalar_M2_Sharp	rk_Scalar_M4_Ratio	rk_Control_Arm0_Pheno_DNA_NoSAE	rk_BlindV1_ArmA_NoPheno_SAE	rk_BlindV1_ArmB_NoPheno_ScalarSAE	rk_PhenoV2_Arm1_Pheno_DNA_SAE	rk_PhenoV2_Blend_M2_plus_Arm1	rk_PhenoV2_Blend_M4_plus_Arm1	rk_PhenoV2_Arm2_Pheno_DNA_ScalarSAE
+rs150393409	FAN1	7	1.0	1.0	1.0	3.0	1.0	1.0	1.0	1.0	1.0	1.0
+rs151322829	FAN1	3	1.0	1.0	1.0	1.0	1.0	1.0	1.0	1.0	1.0	1.0
+rs3512	FAN1	39	27.0	3.0	4.0	7.0	7.0	4.0	5.0	4.0	4.0	4.0
+rs10831519	CCDC82	23	1.0	1.0	1.0	14.0	1.0	1.0	1.0	1.0	1.0	1.0
+rs1799977	MLH1	9	1.0	1.0	1.0	1.0	1.0	1.0	1.0	1.0	1.0	1.0
+rs1805321	PMS2	30	18.0	1.0	1.0	2.0	2.0	1.0	2.0	1.0	2.0	1.0
+rs62456182	PMS2	46	43.0	4.0	4.0	10.0	4.0	4.0	4.0	4.0	4.0	4.0
+rs1037699	RRM2B	20	1.0	1.0	5.0	2.0	1.0	1.0	3.0	1.0	5.0	2.0
+rs1650697	MSH3	7	1.0	1.0	1.0	1.0	1.0	1.0	1.0	1.0	1.0	1.0
+rs118089305	FAN1	2	1.0	2.0	2.0	1.0	1.0	1.0	1.0	1.0	1.0	1.0
+rs1805326	PMS2	9	1.0	1.0	1.0	1.0	1.0	1.0	1.0	1.0	1.0	1.0

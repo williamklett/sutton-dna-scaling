@@ -1,0 +1,473 @@
+grp	prior	locus_id	disease	beta_cds	tau	delta_elbo
+ctrl	Free I(cds_exon) ONLY	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	2.0	0.0	-0.9955329465446994
+ctrl	Free I(cds_exon) ONLY	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	2.0	0.0	4.593971084075747
+ctrl	Free I(cds_exon) ONLY	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	2.0	0.0	-0.22675921930931509
+ctrl	Free I(cds_exon) ONLY	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	2.0	0.0	1.2186497127404436
+ctrl	Free I(cds_exon) ONLY	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	2.0	0.0	1.6898841670845286
+ctrl	Free I(cds_exon) ONLY	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	2.0	0.0	0.012135801167460158
+ctrl	Free I(cds_exon) ONLY	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	2.0	0.0	-1.9088107866264181
+ctrl	Free I(cds_exon) ONLY	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	2.0	0.0	-0.008920529835449997
+ctrl	Free I(cds_exon) ONLY	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	2.0	0.0	-0.6227668442734284
+ctrl	Free I(cds_exon) ONLY	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	2.0	0.0	-0.12978671153541654
+ctrl	Free I(cds_exon) ONLY	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	2.0	0.0	-0.12092466815374792
+ctrl	Free I(cds_exon) ONLY	Major_Depression_L1_chr18_53226k	Major_Depression	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Major_Depression_L2_chr18_37666k	Major_Depression	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Major_Depression_L3_chr4_139925k	Major_Depression	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	2.0	0.0	-0.286645342130214
+ctrl	Free I(cds_exon) ONLY	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	2.0	0.0	0.9791190813994035
+ctrl	Free I(cds_exon) ONLY	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Migraine_L1_chr12_57133k	Migraine	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Migraine_L2_chr6_96611k	Migraine	2.0	0.0	-0.04613960918504745
+ctrl	Free I(cds_exon) ONLY	Migraine_L3_chr12_4416k	Migraine	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Gout_Urate_L2_chr4_88124k	Gout_Urate	2.0	0.0	-0.5077051190601196
+ctrl	Free I(cds_exon) ONLY	Gout_Urate_L3_chr2_27508k	Gout_Urate	2.0	0.0	1.3927437852544244
+ctrl	Free I(cds_exon) ONLY	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	2.0	0.0	2.9751021172851324
+ctrl	Free I(cds_exon) ONLY	Hypertension_L1_chr10_114045k	Hypertension	2.0	0.0	1.1228314774343744
+ctrl	Free I(cds_exon) ONLY	Hypertension_L2_chr4_155718k	Hypertension	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Hypertension_L3_chr2_26691k	Hypertension	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	2.0	0.0	0.34080635115969926
+ctrl	Free I(cds_exon) ONLY	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	2.0	0.0	-0.09074214496649802
+ctrl	Free I(cds_exon) ONLY	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	2.0	0.0	-0.10900994332041591
+ctrl	Free I(cds_exon) ONLY	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	2.0	0.0	0.23633585558854975
+ctrl	Free I(cds_exon) ONLY	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	2.0	0.0	-0.056296652284800075
+ctrl	Free I(cds_exon) ONLY	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	2.0	0.0	1.1980051376158372
+ctrl	Free I(cds_exon) ONLY	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	2.0	0.0	0.0
+ctrl	Free I(cds_exon) ONLY	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	2.0	0.0	1.3317764888051897
+sota	I(cds_exon) + PolyFun BLF	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	1.0	0.25	-0.7533074925886467
+sota	I(cds_exon) + PolyFun BLF	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	1.0	0.25	0.1886622606543824
+sota	I(cds_exon) + PolyFun BLF	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	1.0	0.25	-0.03526957012945786
+sota	I(cds_exon) + PolyFun BLF	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	1.0	0.25	0.844191609241534
+sota	I(cds_exon) + PolyFun BLF	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	1.0	0.25	3.3565450078458525
+sota	I(cds_exon) + PolyFun BLF	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	1.0	0.25	-0.0009967860823962837
+sota	I(cds_exon) + PolyFun BLF	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	1.0	0.25	-0.04235282388981432
+sota	I(cds_exon) + PolyFun BLF	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	1.0	0.25	0.6805659253150225
+sota	I(cds_exon) + PolyFun BLF	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	1.0	0.25	0.9631392527371645
+sota	I(cds_exon) + PolyFun BLF	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	1.0	0.25	1.2082624797985773
+sota	I(cds_exon) + PolyFun BLF	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	1.0	0.25	-0.29355990330077475
+sota	I(cds_exon) + PolyFun BLF	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	1.0	0.25	0.2327147376126959
+sota	I(cds_exon) + PolyFun BLF	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	2.0	0.25	-3.2308682462826255
+sota	I(cds_exon) + PolyFun BLF	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	2.0	0.25	0.07604076292045647
+sota	I(cds_exon) + PolyFun BLF	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	2.0	0.25	-0.09743511445412878
+sota	I(cds_exon) + PolyFun BLF	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	2.0	0.25	-1.0696811466041254
+sota	I(cds_exon) + PolyFun BLF	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	2.0	0.25	-0.048769646615255624
+sota	I(cds_exon) + PolyFun BLF	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	2.0	0.25	-0.2275636795675382
+sota	I(cds_exon) + PolyFun BLF	Major_Depression_L1_chr18_53226k	Major_Depression	2.0	0.25	-0.024589108244981617
+sota	I(cds_exon) + PolyFun BLF	Major_Depression_L2_chr18_37666k	Major_Depression	2.0	0.25	-0.051929308276157826
+sota	I(cds_exon) + PolyFun BLF	Major_Depression_L3_chr4_139925k	Major_Depression	2.0	0.25	-0.06853886804310605
+sota	I(cds_exon) + PolyFun BLF	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	2.0	0.25	-0.7119350890279748
+sota	I(cds_exon) + PolyFun BLF	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	2.0	0.25	0.3839934775023721
+sota	I(cds_exon) + PolyFun BLF	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	2.0	0.25	-0.00268536270596087
+sota	I(cds_exon) + PolyFun BLF	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	2.0	0.0	0.9791190813994035
+sota	I(cds_exon) + PolyFun BLF	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	2.0	0.0	0.0
+sota	I(cds_exon) + PolyFun BLF	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	2.0	0.0	0.0
+sota	I(cds_exon) + PolyFun BLF	Migraine_L1_chr12_57133k	Migraine	2.0	0.0	0.0
+sota	I(cds_exon) + PolyFun BLF	Migraine_L2_chr6_96611k	Migraine	2.0	0.0	-0.04613960918504745
+sota	I(cds_exon) + PolyFun BLF	Migraine_L3_chr12_4416k	Migraine	2.0	0.0	0.0
+sota	I(cds_exon) + PolyFun BLF	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	2.0	0.0	0.0
+sota	I(cds_exon) + PolyFun BLF	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	2.0	0.0	0.0
+sota	I(cds_exon) + PolyFun BLF	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	2.0	0.0	0.0
+sota	I(cds_exon) + PolyFun BLF	Gout_Urate_L2_chr4_88124k	Gout_Urate	2.0	0.0	-0.5077051190601196
+sota	I(cds_exon) + PolyFun BLF	Gout_Urate_L3_chr2_27508k	Gout_Urate	2.0	0.0	1.3927437852544244
+sota	I(cds_exon) + PolyFun BLF	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	1.0	0.25	0.1525262885261327
+sota	I(cds_exon) + PolyFun BLF	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	1.0	0.25	-0.18886938167270273
+sota	I(cds_exon) + PolyFun BLF	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	1.0	0.25	3.0133480622898787
+sota	I(cds_exon) + PolyFun BLF	Hypertension_L1_chr10_114045k	Hypertension	1.0	0.25	1.1494794297032058
+sota	I(cds_exon) + PolyFun BLF	Hypertension_L2_chr4_155718k	Hypertension	1.0	0.25	-0.006698537268675864
+sota	I(cds_exon) + PolyFun BLF	Hypertension_L3_chr2_26691k	Hypertension	1.0	0.25	-0.32342189247719944
+sota	I(cds_exon) + PolyFun BLF	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	1.0	0.25	0.25853015040047467
+sota	I(cds_exon) + PolyFun BLF	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	1.0	0.25	-0.026384587632492185
+sota	I(cds_exon) + PolyFun BLF	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	1.0	0.25	-0.07771395437885076
+sota	I(cds_exon) + PolyFun BLF	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	1.0	0.25	0.5245621218346059
+sota	I(cds_exon) + PolyFun BLF	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	1.0	0.25	0.3783832882763818
+sota	I(cds_exon) + PolyFun BLF	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	1.0	0.25	-0.04983387526590377
+sota	I(cds_exon) + PolyFun BLF	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	1.0	0.25	-0.11884235078468919
+sota	I(cds_exon) + PolyFun BLF	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	1.0	0.25	-0.2622528395440895
+sota	I(cds_exon) + PolyFun BLF	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	1.0	0.25	-1.6381854478968307
+sota	I(cds_exon) + PolyFun BLF	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	1.0	0.25	0.01691396756359609
+sota	I(cds_exon) + PolyFun BLF	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	1.0	0.25	0.27664051001193
+sota	I(cds_exon) + PolyFun BLF	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	1.0	0.25	0.09120821933174739
+sota	I(cds_exon) + PolyFun BLF	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	1.0	0.25	-0.044606955838389695
+sota	I(cds_exon) + PolyFun BLF	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	1.0	0.25	-0.09883458481635898
+sota	I(cds_exon) + PolyFun BLF	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	1.0	0.25	0.9248626293847337
+sota	I(cds_exon) + PolyFun BLF	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	1.0	0.25	-0.0240219640545547
+sota	I(cds_exon) + PolyFun BLF	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	1.0	0.25	0.014866122277453542
+sota	I(cds_exon) + PolyFun BLF	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	1.0	0.25	0.836668231873773
+sota	I(cds_exon) + Borzoi-SNIFF	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	1.0	0.25	-0.7768675825791433
+sota	I(cds_exon) + Borzoi-SNIFF	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	1.0	0.25	0.16411614732351154
+sota	I(cds_exon) + Borzoi-SNIFF	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	1.0	0.25	0.01601097558159381
+sota	I(cds_exon) + Borzoi-SNIFF	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	1.0	0.25	0.9267620225728024
+sota	I(cds_exon) + Borzoi-SNIFF	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	1.0	0.25	3.179858083924046
+sota	I(cds_exon) + Borzoi-SNIFF	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	1.0	0.25	-0.007073486922308803
+sota	I(cds_exon) + Borzoi-SNIFF	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	1.0	0.25	0.22957800282165408
+sota	I(cds_exon) + Borzoi-SNIFF	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	1.0	0.25	0.15366966067813337
+sota	I(cds_exon) + Borzoi-SNIFF	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	1.0	0.25	0.6749808916356415
+sota	I(cds_exon) + Borzoi-SNIFF	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	1.0	0.25	1.3766014674984035
+sota	I(cds_exon) + Borzoi-SNIFF	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	1.0	0.25	5.621985376266821
+sota	I(cds_exon) + Borzoi-SNIFF	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	1.0	0.25	0.08560563121864107
+sota	I(cds_exon) + Borzoi-SNIFF	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	2.0	0.25	-3.633828035366605
+sota	I(cds_exon) + Borzoi-SNIFF	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	2.0	0.25	0.01596505091583822
+sota	I(cds_exon) + Borzoi-SNIFF	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	2.0	0.25	0.14595220460614655
+sota	I(cds_exon) + Borzoi-SNIFF	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	2.0	0.25	-0.9272951242601266
+sota	I(cds_exon) + Borzoi-SNIFF	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	2.0	0.25	0.09390650500427
+sota	I(cds_exon) + Borzoi-SNIFF	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	2.0	0.25	-0.315504330501426
+sota	I(cds_exon) + Borzoi-SNIFF	Major_Depression_L1_chr18_53226k	Major_Depression	2.0	0.25	-0.032506380637641996
+sota	I(cds_exon) + Borzoi-SNIFF	Major_Depression_L2_chr18_37666k	Major_Depression	2.0	0.25	-0.04274567071115598
+sota	I(cds_exon) + Borzoi-SNIFF	Major_Depression_L3_chr4_139925k	Major_Depression	2.0	0.25	0.12687424710020423
+sota	I(cds_exon) + Borzoi-SNIFF	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	2.0	0.25	-0.8525732251000591
+sota	I(cds_exon) + Borzoi-SNIFF	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	2.0	0.25	0.27522371464874595
+sota	I(cds_exon) + Borzoi-SNIFF	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	2.0	0.25	-0.1556330756866373
+sota	I(cds_exon) + Borzoi-SNIFF	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	1.0	0.25	0.873958894982934
+sota	I(cds_exon) + Borzoi-SNIFF	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	1.0	0.25	0.5627040000399575
+sota	I(cds_exon) + Borzoi-SNIFF	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	1.0	0.25	0.0025694614741951227
+sota	I(cds_exon) + Borzoi-SNIFF	Migraine_L1_chr12_57133k	Migraine	1.0	0.25	0.6443898489233106
+sota	I(cds_exon) + Borzoi-SNIFF	Migraine_L2_chr6_96611k	Migraine	1.0	0.25	-0.03164987068157643
+sota	I(cds_exon) + Borzoi-SNIFF	Migraine_L3_chr12_4416k	Migraine	1.0	0.25	0.1276778131723404
+sota	I(cds_exon) + Borzoi-SNIFF	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	1.0	0.25	0.12418965273536742
+sota	I(cds_exon) + Borzoi-SNIFF	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	1.0	0.25	2.467477654805407
+sota	I(cds_exon) + Borzoi-SNIFF	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	1.0	0.25	0.7640954912640154
+sota	I(cds_exon) + Borzoi-SNIFF	Gout_Urate_L2_chr4_88124k	Gout_Urate	1.0	0.25	-1.0249272255750839
+sota	I(cds_exon) + Borzoi-SNIFF	Gout_Urate_L3_chr2_27508k	Gout_Urate	1.0	0.25	1.913082668062998
+sota	I(cds_exon) + Borzoi-SNIFF	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	1.0	0.25	-0.5247740125050768
+sota	I(cds_exon) + Borzoi-SNIFF	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	1.0	0.25	0.014950773329474032
+sota	I(cds_exon) + Borzoi-SNIFF	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	1.0	0.25	3.0631575933657587
+sota	I(cds_exon) + Borzoi-SNIFF	Hypertension_L1_chr10_114045k	Hypertension	1.0	0.25	1.1943845581263304
+sota	I(cds_exon) + Borzoi-SNIFF	Hypertension_L2_chr4_155718k	Hypertension	1.0	0.25	-0.04473650618456304
+sota	I(cds_exon) + Borzoi-SNIFF	Hypertension_L3_chr2_26691k	Hypertension	1.0	0.25	-0.3839418904390186
+sota	I(cds_exon) + Borzoi-SNIFF	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	1.0	0.25	0.2859005891950801
+sota	I(cds_exon) + Borzoi-SNIFF	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	1.0	0.25	0.03131840797141194
+sota	I(cds_exon) + Borzoi-SNIFF	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	1.0	0.25	-0.06984171725343913
+sota	I(cds_exon) + Borzoi-SNIFF	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	1.0	0.25	0.31441613123752177
+sota	I(cds_exon) + Borzoi-SNIFF	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	1.0	0.25	0.2681992407888174
+sota	I(cds_exon) + Borzoi-SNIFF	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	1.0	0.25	-0.09691070928238332
+sota	I(cds_exon) + Borzoi-SNIFF	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	1.0	0.25	-0.5051241364271846
+sota	I(cds_exon) + Borzoi-SNIFF	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	1.0	0.25	0.027154526120284572
+sota	I(cds_exon) + Borzoi-SNIFF	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	1.0	0.25	-0.0431276312447153
+sota	I(cds_exon) + Borzoi-SNIFF	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	1.0	0.25	-0.003011706612596754
+sota	I(cds_exon) + Borzoi-SNIFF	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	1.0	0.25	0.12067713301803451
+sota	I(cds_exon) + Borzoi-SNIFF	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	1.0	0.25	0.01777003420284018
+sota	I(cds_exon) + Borzoi-SNIFF	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	1.0	0.25	-0.1579521435778588
+sota	I(cds_exon) + Borzoi-SNIFF	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	1.0	0.25	-0.19931821117643267
+sota	I(cds_exon) + Borzoi-SNIFF	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	1.0	0.25	1.2726748124696314
+sota	I(cds_exon) + Borzoi-SNIFF	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	1.0	0.25	-0.025430402369238436
+sota	I(cds_exon) + Borzoi-SNIFF	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	1.0	0.25	0.020945246564224362
+sota	I(cds_exon) + Borzoi-SNIFF	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	1.0	0.25	1.2250446893740445
+sota	I(cds_exon) + AVI (linear)	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	1.0	0.25	-0.8004661944578402
+sota	I(cds_exon) + AVI (linear)	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	1.0	0.25	0.40544641873566434
+sota	I(cds_exon) + AVI (linear)	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	1.0	0.25	-0.011290895577985793
+sota	I(cds_exon) + AVI (linear)	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	1.0	0.25	1.0362845853087492
+sota	I(cds_exon) + AVI (linear)	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	1.0	0.25	3.422417718480574
+sota	I(cds_exon) + AVI (linear)	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	1.0	0.25	-0.005288728483719751
+sota	I(cds_exon) + AVI (linear)	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	1.0	0.25	-0.21201619261410087
+sota	I(cds_exon) + AVI (linear)	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	1.0	0.25	-0.018422959838062525
+sota	I(cds_exon) + AVI (linear)	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	1.0	0.25	1.1205431474372745
+sota	I(cds_exon) + AVI (linear)	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	1.0	0.25	1.1099185103739728
+sota	I(cds_exon) + AVI (linear)	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	1.0	0.25	0.12290658009442268
+sota	I(cds_exon) + AVI (linear)	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	1.0	0.25	-0.11209867484285496
+sota	I(cds_exon) + AVI (linear)	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	2.0	0.25	-2.3320627263674396
+sota	I(cds_exon) + AVI (linear)	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	2.0	0.25	-0.01918128671240993
+sota	I(cds_exon) + AVI (linear)	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	2.0	0.25	-0.3162081037153257
+sota	I(cds_exon) + AVI (linear)	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	2.0	0.25	-1.6787121584056877
+sota	I(cds_exon) + AVI (linear)	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	2.0	0.25	0.06524423191149253
+sota	I(cds_exon) + AVI (linear)	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	2.0	0.25	-0.026867818145547062
+sota	I(cds_exon) + AVI (linear)	Major_Depression_L1_chr18_53226k	Major_Depression	2.0	0.25	-0.0075801132479682565
+sota	I(cds_exon) + AVI (linear)	Major_Depression_L2_chr18_37666k	Major_Depression	2.0	0.25	-0.013952564564533532
+sota	I(cds_exon) + AVI (linear)	Major_Depression_L3_chr4_139925k	Major_Depression	2.0	0.25	-0.1124548792722635
+sota	I(cds_exon) + AVI (linear)	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	2.0	0.25	-0.6817104617948644
+sota	I(cds_exon) + AVI (linear)	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	2.0	0.25	0.07932609040290117
+sota	I(cds_exon) + AVI (linear)	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	2.0	0.25	-0.0037341806455515325
+sota	I(cds_exon) + AVI (linear)	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	1.0	0.25	1.0664190045790747
+sota	I(cds_exon) + AVI (linear)	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	1.0	0.25	0.366374165401794
+sota	I(cds_exon) + AVI (linear)	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	1.0	0.25	-0.017858477076515555
+sota	I(cds_exon) + AVI (linear)	Migraine_L1_chr12_57133k	Migraine	1.0	0.25	0.03218636813107878
+sota	I(cds_exon) + AVI (linear)	Migraine_L2_chr6_96611k	Migraine	1.0	0.25	0.06158558605238795
+sota	I(cds_exon) + AVI (linear)	Migraine_L3_chr12_4416k	Migraine	1.0	0.25	0.30922820803243667
+sota	I(cds_exon) + AVI (linear)	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	1.0	0.25	0.06489134719595313
+sota	I(cds_exon) + AVI (linear)	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	1.0	0.25	-0.3086193008348346
+sota	I(cds_exon) + AVI (linear)	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	1.0	0.25	-0.38040022552013397
+sota	I(cds_exon) + AVI (linear)	Gout_Urate_L2_chr4_88124k	Gout_Urate	1.0	0.25	-0.9329413285886403
+sota	I(cds_exon) + AVI (linear)	Gout_Urate_L3_chr2_27508k	Gout_Urate	1.0	0.25	0.87285129155498
+sota	I(cds_exon) + AVI (linear)	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	2.0	0.0	0.0
+sota	I(cds_exon) + AVI (linear)	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	2.0	0.0	0.0
+sota	I(cds_exon) + AVI (linear)	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	2.0	0.0	2.9751021172851324
+sota	I(cds_exon) + AVI (linear)	Hypertension_L1_chr10_114045k	Hypertension	2.0	0.0	1.1228314774343744
+sota	I(cds_exon) + AVI (linear)	Hypertension_L2_chr4_155718k	Hypertension	2.0	0.0	0.0
+sota	I(cds_exon) + AVI (linear)	Hypertension_L3_chr2_26691k	Hypertension	2.0	0.0	0.0
+sota	I(cds_exon) + AVI (linear)	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	2.0	0.0	0.34080635115969926
+sota	I(cds_exon) + AVI (linear)	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	2.0	0.0	-0.09074214496649802
+sota	I(cds_exon) + AVI (linear)	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	2.0	0.0	-0.10900994332041591
+sota	I(cds_exon) + AVI (linear)	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	2.0	0.0	0.0
+sota	I(cds_exon) + AVI (linear)	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	2.0	0.0	0.0
+sota	I(cds_exon) + AVI (linear)	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	2.0	0.0	0.0
+sota	I(cds_exon) + AVI (linear)	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	1.0	0.25	-0.3262100723804906
+sota	I(cds_exon) + AVI (linear)	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	1.0	0.25	0.17135313266771846
+sota	I(cds_exon) + AVI (linear)	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	1.0	0.25	0.027769307838752866
+sota	I(cds_exon) + AVI (linear)	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	1.0	0.25	-0.02288855217193486
+sota	I(cds_exon) + AVI (linear)	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	1.0	0.25	0.3671663260756759
+sota	I(cds_exon) + AVI (linear)	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	1.0	0.25	0.013191368663683534
+sota	I(cds_exon) + AVI (linear)	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	1.0	0.25	-0.28290602762717754
+sota	I(cds_exon) + AVI (linear)	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	1.0	0.25	-0.2543030852684751
+sota	I(cds_exon) + AVI (linear)	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	1.0	0.25	1.1634512429591268
+sota	I(cds_exon) + AVI (linear)	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	1.0	0.25	-0.026623242301866412
+sota	I(cds_exon) + AVI (linear)	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	1.0	0.25	0.018728614086285233
+sota	I(cds_exon) + AVI (linear)	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	1.0	0.25	1.309118842589669
+sota	I(cds_exon) + CADD (linear)	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	1.0	0.25	-0.8871054345509037
+sota	I(cds_exon) + CADD (linear)	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	1.0	0.25	0.29451218468602747
+sota	I(cds_exon) + CADD (linear)	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	1.0	0.25	0.035509222536347806
+sota	I(cds_exon) + CADD (linear)	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	1.0	0.25	0.8992837546684314
+sota	I(cds_exon) + CADD (linear)	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	1.0	0.25	3.8545043058111332
+sota	I(cds_exon) + CADD (linear)	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	1.0	0.25	-0.00573222222737968
+sota	I(cds_exon) + CADD (linear)	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	1.0	0.25	-0.30681704718153924
+sota	I(cds_exon) + CADD (linear)	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	1.0	0.25	0.30635917582549155
+sota	I(cds_exon) + CADD (linear)	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	1.0	0.25	0.9158827489009127
+sota	I(cds_exon) + CADD (linear)	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	1.0	0.25	1.5683833765579038
+sota	I(cds_exon) + CADD (linear)	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	1.0	0.25	-0.008124787964334246
+sota	I(cds_exon) + CADD (linear)	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	1.0	0.25	-0.16171994269825518
+sota	I(cds_exon) + CADD (linear)	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	1.0	0.25	-1.2421047686802922
+sota	I(cds_exon) + CADD (linear)	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	1.0	0.25	0.13886233809171245
+sota	I(cds_exon) + CADD (linear)	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	1.0	0.25	-0.20318736532499315
+sota	I(cds_exon) + CADD (linear)	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	1.0	0.25	-0.6155154968291754
+sota	I(cds_exon) + CADD (linear)	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	1.0	0.25	0.024768841321929358
+sota	I(cds_exon) + CADD (linear)	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	1.0	0.25	-0.010535321911447681
+sota	I(cds_exon) + CADD (linear)	Major_Depression_L1_chr18_53226k	Major_Depression	1.0	0.25	-0.048872403625864536
+sota	I(cds_exon) + CADD (linear)	Major_Depression_L2_chr18_37666k	Major_Depression	1.0	0.25	0.01839460281189531
+sota	I(cds_exon) + CADD (linear)	Major_Depression_L3_chr4_139925k	Major_Depression	1.0	0.25	-0.15067848173202947
+sota	I(cds_exon) + CADD (linear)	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	1.0	0.25	-0.3788269915385172
+sota	I(cds_exon) + CADD (linear)	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	1.0	0.25	0.001970520301256329
+sota	I(cds_exon) + CADD (linear)	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	1.0	0.25	0.023565428564324975
+sota	I(cds_exon) + CADD (linear)	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	2.0	0.0	0.9791190813994035
+sota	I(cds_exon) + CADD (linear)	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	2.0	0.0	0.0
+sota	I(cds_exon) + CADD (linear)	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	2.0	0.0	0.0
+sota	I(cds_exon) + CADD (linear)	Migraine_L1_chr12_57133k	Migraine	2.0	0.0	0.0
+sota	I(cds_exon) + CADD (linear)	Migraine_L2_chr6_96611k	Migraine	2.0	0.0	-0.04613960918504745
+sota	I(cds_exon) + CADD (linear)	Migraine_L3_chr12_4416k	Migraine	2.0	0.0	0.0
+sota	I(cds_exon) + CADD (linear)	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	2.0	0.0	0.0
+sota	I(cds_exon) + CADD (linear)	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	2.0	0.0	0.0
+sota	I(cds_exon) + CADD (linear)	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	2.0	0.0	0.0
+sota	I(cds_exon) + CADD (linear)	Gout_Urate_L2_chr4_88124k	Gout_Urate	2.0	0.0	-0.5077051190601196
+sota	I(cds_exon) + CADD (linear)	Gout_Urate_L3_chr2_27508k	Gout_Urate	2.0	0.0	1.3927437852544244
+sota	I(cds_exon) + CADD (linear)	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	1.0	0.25	-0.195981880184263
+sota	I(cds_exon) + CADD (linear)	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	1.0	0.25	-0.20049159647896886
+sota	I(cds_exon) + CADD (linear)	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	1.0	0.25	2.492835830547847
+sota	I(cds_exon) + CADD (linear)	Hypertension_L1_chr10_114045k	Hypertension	1.0	0.25	1.0006712700705975
+sota	I(cds_exon) + CADD (linear)	Hypertension_L2_chr4_155718k	Hypertension	1.0	0.25	0.0009007289772853255
+sota	I(cds_exon) + CADD (linear)	Hypertension_L3_chr2_26691k	Hypertension	1.0	0.25	-0.10890917666256428
+sota	I(cds_exon) + CADD (linear)	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	1.0	0.25	0.396339152357541
+sota	I(cds_exon) + CADD (linear)	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	1.0	0.25	-0.03628571843728423
+sota	I(cds_exon) + CADD (linear)	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	1.0	0.25	-0.03769744443707168
+sota	I(cds_exon) + CADD (linear)	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	1.0	0.25	0.7310827472247183
+sota	I(cds_exon) + CADD (linear)	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	1.0	0.25	0.45824326970614493
+sota	I(cds_exon) + CADD (linear)	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	1.0	0.25	-0.010099115199409425
+sota	I(cds_exon) + CADD (linear)	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	1.0	0.25	-0.47733167410478927
+sota	I(cds_exon) + CADD (linear)	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	1.0	0.25	-0.23323143663583323
+sota	I(cds_exon) + CADD (linear)	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	1.0	0.25	0.0014510010660160333
+sota	I(cds_exon) + CADD (linear)	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	1.0	0.25	-0.01691517547442345
+sota	I(cds_exon) + CADD (linear)	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	1.0	0.25	0.3484583028111956
+sota	I(cds_exon) + CADD (linear)	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	1.0	0.25	0.0600893219889258
+sota	I(cds_exon) + CADD (linear)	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	1.0	0.25	-0.2826370227849111
+sota	I(cds_exon) + CADD (linear)	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	1.0	0.25	-0.14254049654118717
+sota	I(cds_exon) + CADD (linear)	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	1.0	0.25	1.0312345881247893
+sota	I(cds_exon) + CADD (linear)	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	1.0	0.25	-0.0003895326517522335
+sota	I(cds_exon) + CADD (linear)	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	1.0	0.25	0.008877651765942574
+sota	I(cds_exon) + CADD (linear)	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	1.0	0.25	1.083846350084059
+20b	I(cds_exon) + 20B M4 Ratio	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	0.0	0.5	-1.5478524554055184
+20b	I(cds_exon) + 20B M4 Ratio	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	0.0	0.5	-0.44428308092756197
+20b	I(cds_exon) + 20B M4 Ratio	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	0.0	0.5	-0.5802578808506951
+20b	I(cds_exon) + 20B M4 Ratio	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	0.0	0.5	2.3395794764219318
+20b	I(cds_exon) + 20B M4 Ratio	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	0.0	0.5	4.489712777110981
+20b	I(cds_exon) + 20B M4 Ratio	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	0.0	0.5	-0.028461267123930156
+20b	I(cds_exon) + 20B M4 Ratio	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	0.0	0.5	-0.2991238144459203
+20b	I(cds_exon) + 20B M4 Ratio	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	0.0	0.5	0.6521917385980487
+20b	I(cds_exon) + 20B M4 Ratio	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	0.0	0.5	0.6739804695826024
+20b	I(cds_exon) + 20B M4 Ratio	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	0.0	0.5	1.7374519840232097
+20b	I(cds_exon) + 20B M4 Ratio	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	0.0	0.5	-0.14599568833364174
+20b	I(cds_exon) + 20B M4 Ratio	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	0.0	0.5	-0.11623486610187683
+20b	I(cds_exon) + 20B M4 Ratio	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	0.0	0.5	-1.5086619281282765
+20b	I(cds_exon) + 20B M4 Ratio	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	0.0	0.5	0.030763781964196824
+20b	I(cds_exon) + 20B M4 Ratio	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	0.0	0.5	0.9377989078784594
+20b	I(cds_exon) + 20B M4 Ratio	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	0.0	0.5	0.3639707965630805
+20b	I(cds_exon) + 20B M4 Ratio	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	0.0	0.5	0.26491266350785736
+20b	I(cds_exon) + 20B M4 Ratio	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	0.0	0.5	-0.11803552306082565
+20b	I(cds_exon) + 20B M4 Ratio	Major_Depression_L1_chr18_53226k	Major_Depression	0.0	0.5	-0.07783283659955487
+20b	I(cds_exon) + 20B M4 Ratio	Major_Depression_L2_chr18_37666k	Major_Depression	0.0	0.5	0.1693587969057262
+20b	I(cds_exon) + 20B M4 Ratio	Major_Depression_L3_chr4_139925k	Major_Depression	0.0	0.5	-0.20869519317056984
+20b	I(cds_exon) + 20B M4 Ratio	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	0.0	0.5	-0.4741598413675092
+20b	I(cds_exon) + 20B M4 Ratio	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	0.0	0.5	-0.06532118405448273
+20b	I(cds_exon) + 20B M4 Ratio	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	0.0	0.5	-0.5164892208995298
+20b	I(cds_exon) + 20B M4 Ratio	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	0.0	0.5	1.5093172424240038
+20b	I(cds_exon) + 20B M4 Ratio	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	0.0	0.5	0.8724554611835629
+20b	I(cds_exon) + 20B M4 Ratio	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	0.0	0.5	-0.1300640085246414
+20b	I(cds_exon) + 20B M4 Ratio	Migraine_L1_chr12_57133k	Migraine	0.0	0.5	0.14554458379279822
+20b	I(cds_exon) + 20B M4 Ratio	Migraine_L2_chr6_96611k	Migraine	0.0	0.5	-0.030280792503617704
+20b	I(cds_exon) + 20B M4 Ratio	Migraine_L3_chr12_4416k	Migraine	0.0	0.5	-0.13139946770388633
+20b	I(cds_exon) + 20B M4 Ratio	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	0.0	0.5	0.29345092782750726
+20b	I(cds_exon) + 20B M4 Ratio	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	0.0	0.5	2.2944989446550608
+20b	I(cds_exon) + 20B M4 Ratio	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	0.0	0.5	0.13887681998312473
+20b	I(cds_exon) + 20B M4 Ratio	Gout_Urate_L2_chr4_88124k	Gout_Urate	0.0	0.5	-0.8200077569636051
+20b	I(cds_exon) + 20B M4 Ratio	Gout_Urate_L3_chr2_27508k	Gout_Urate	0.0	0.5	0.8853110919881146
+20b	I(cds_exon) + 20B M4 Ratio	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	0.0	0.5	0.40790394274517894
+20b	I(cds_exon) + 20B M4 Ratio	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	0.0	0.5	0.26514300238341093
+20b	I(cds_exon) + 20B M4 Ratio	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	0.0	0.5	3.990308020496741
+20b	I(cds_exon) + 20B M4 Ratio	Hypertension_L1_chr10_114045k	Hypertension	0.0	0.5	1.4955804636701941
+20b	I(cds_exon) + 20B M4 Ratio	Hypertension_L2_chr4_155718k	Hypertension	0.0	0.5	-0.43295582360588014
+20b	I(cds_exon) + 20B M4 Ratio	Hypertension_L3_chr2_26691k	Hypertension	0.0	0.5	-0.6716906724032015
+20b	I(cds_exon) + 20B M4 Ratio	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	0.0	0.5	0.28305730840656906
+20b	I(cds_exon) + 20B M4 Ratio	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	0.0	0.5	-0.12253733142279088
+20b	I(cds_exon) + 20B M4 Ratio	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	0.0	0.5	-0.03974127897527069
+20b	I(cds_exon) + 20B M4 Ratio	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	0.0	0.5	0.3339525273768231
+20b	I(cds_exon) + 20B M4 Ratio	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	0.0	0.5	0.1772075300104916
+20b	I(cds_exon) + 20B M4 Ratio	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	0.0	0.5	0.27759984822478145
+20b	I(cds_exon) + 20B M4 Ratio	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	0.0	0.5	-0.9848780805477872
+20b	I(cds_exon) + 20B M4 Ratio	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	0.0	0.5	-0.46676877184654586
+20b	I(cds_exon) + 20B M4 Ratio	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	0.0	0.5	0.10359162106760778
+20b	I(cds_exon) + 20B M4 Ratio	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	0.0	0.5	0.2895074845800991
+20b	I(cds_exon) + 20B M4 Ratio	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	0.0	0.5	-0.1571390486060409
+20b	I(cds_exon) + 20B M4 Ratio	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	0.0	0.5	0.17893869368708692
+20b	I(cds_exon) + 20B M4 Ratio	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	0.0	0.5	-0.5088710845448077
+20b	I(cds_exon) + 20B M4 Ratio	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	0.0	0.5	0.1057786145247519
+20b	I(cds_exon) + 20B M4 Ratio	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	0.0	0.5	1.6126602647127584
+20b	I(cds_exon) + 20B M4 Ratio	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	0.0	0.5	-0.01885826454963535
+20b	I(cds_exon) + 20B M4 Ratio	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	0.0	0.5	0.01310415705665946
+20b	I(cds_exon) + 20B M4 Ratio	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	0.0	0.5	1.6884113382548094
+20b	I(cds_exon) + 20B PhyloP>0.3	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	0.0	0.5	-1.6883453867631033
+20b	I(cds_exon) + 20B PhyloP>0.3	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	0.0	0.5	-0.3127359361969866
+20b	I(cds_exon) + 20B PhyloP>0.3	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	0.0	0.5	-0.4857730363146402
+20b	I(cds_exon) + 20B PhyloP>0.3	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	0.0	0.5	0.6910594083892647
+20b	I(cds_exon) + 20B PhyloP>0.3	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	0.0	0.5	5.034917682554806
+20b	I(cds_exon) + 20B PhyloP>0.3	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	0.0	0.5	-0.014364888978889212
+20b	I(cds_exon) + 20B PhyloP>0.3	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	0.0	0.5	-0.5756842154078186
+20b	I(cds_exon) + 20B PhyloP>0.3	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	0.0	0.5	0.20497048704419285
+20b	I(cds_exon) + 20B PhyloP>0.3	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	0.0	0.5	1.020060227252543
+20b	I(cds_exon) + 20B PhyloP>0.3	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	0.0	0.5	2.091971316578565
+20b	I(cds_exon) + 20B PhyloP>0.3	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	0.0	0.5	-0.14930342127627227
+20b	I(cds_exon) + 20B PhyloP>0.3	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	0.0	0.5	-0.1048664045665646
+20b	I(cds_exon) + 20B PhyloP>0.3	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	1.0	0.25	-1.739536508837773
+20b	I(cds_exon) + 20B PhyloP>0.3	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	1.0	0.25	-0.026515289726376068
+20b	I(cds_exon) + 20B PhyloP>0.3	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	1.0	0.25	0.31905693637236254
+20b	I(cds_exon) + 20B PhyloP>0.3	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	1.0	0.25	-0.4252343682019273
+20b	I(cds_exon) + 20B PhyloP>0.3	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	1.0	0.25	0.008974672309705056
+20b	I(cds_exon) + 20B PhyloP>0.3	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	1.0	0.25	-0.11628895891772117
+20b	I(cds_exon) + 20B PhyloP>0.3	Major_Depression_L1_chr18_53226k	Major_Depression	1.0	0.25	-0.0310410387464799
+20b	I(cds_exon) + 20B PhyloP>0.3	Major_Depression_L2_chr18_37666k	Major_Depression	1.0	0.25	0.059114626259543
+20b	I(cds_exon) + 20B PhyloP>0.3	Major_Depression_L3_chr4_139925k	Major_Depression	1.0	0.25	-0.0068799532018601894
+20b	I(cds_exon) + 20B PhyloP>0.3	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	1.0	0.25	-0.3661365248844959
+20b	I(cds_exon) + 20B PhyloP>0.3	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	1.0	0.25	-0.0741672114818357
+20b	I(cds_exon) + 20B PhyloP>0.3	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	1.0	0.25	0.055576731625478715
+20b	I(cds_exon) + 20B PhyloP>0.3	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	1.0	0.25	1.239568893564865
+20b	I(cds_exon) + 20B PhyloP>0.3	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	1.0	0.25	0.30347853258717805
+20b	I(cds_exon) + 20B PhyloP>0.3	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	1.0	0.25	-0.046081089531071484
+20b	I(cds_exon) + 20B PhyloP>0.3	Migraine_L1_chr12_57133k	Migraine	1.0	0.25	-0.07031867827754468
+20b	I(cds_exon) + 20B PhyloP>0.3	Migraine_L2_chr6_96611k	Migraine	1.0	0.25	-0.04454027803149074
+20b	I(cds_exon) + 20B PhyloP>0.3	Migraine_L3_chr12_4416k	Migraine	1.0	0.25	-0.014887247234582901
+20b	I(cds_exon) + 20B PhyloP>0.3	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	1.0	0.25	0.031527549494057894
+20b	I(cds_exon) + 20B PhyloP>0.3	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	1.0	0.25	2.3526335982605815
+20b	I(cds_exon) + 20B PhyloP>0.3	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	1.0	0.25	0.49412414291873574
+20b	I(cds_exon) + 20B PhyloP>0.3	Gout_Urate_L2_chr4_88124k	Gout_Urate	1.0	0.25	-0.35190075560240075
+20b	I(cds_exon) + 20B PhyloP>0.3	Gout_Urate_L3_chr2_27508k	Gout_Urate	1.0	0.25	1.556486120709451
+20b	I(cds_exon) + 20B PhyloP>0.3	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	1.0	0.25	-0.10213179851416498
+20b	I(cds_exon) + 20B PhyloP>0.3	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	1.0	0.25	0.3138787999050692
+20b	I(cds_exon) + 20B PhyloP>0.3	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	1.0	0.25	3.315847806748934
+20b	I(cds_exon) + 20B PhyloP>0.3	Hypertension_L1_chr10_114045k	Hypertension	1.0	0.25	1.2252717014634982
+20b	I(cds_exon) + 20B PhyloP>0.3	Hypertension_L2_chr4_155718k	Hypertension	1.0	0.25	-0.13051340717356652
+20b	I(cds_exon) + 20B PhyloP>0.3	Hypertension_L3_chr2_26691k	Hypertension	1.0	0.25	-0.16858739219605923
+20b	I(cds_exon) + 20B PhyloP>0.3	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	1.0	0.25	0.38947958138305694
+20b	I(cds_exon) + 20B PhyloP>0.3	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	1.0	0.25	-0.035163716645911336
+20b	I(cds_exon) + 20B PhyloP>0.3	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	1.0	0.25	-0.12835835246369243
+20b	I(cds_exon) + 20B PhyloP>0.3	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	1.0	0.25	0.08278410602360964
+20b	I(cds_exon) + 20B PhyloP>0.3	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	1.0	0.25	-0.03584202681668103
+20b	I(cds_exon) + 20B PhyloP>0.3	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	1.0	0.25	0.08183336548972875
+20b	I(cds_exon) + 20B PhyloP>0.3	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	1.0	0.25	-0.15762575788539834
+20b	I(cds_exon) + 20B PhyloP>0.3	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	1.0	0.25	-0.04900503624230623
+20b	I(cds_exon) + 20B PhyloP>0.3	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	1.0	0.25	0.03958954615518451
+20b	I(cds_exon) + 20B PhyloP>0.3	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	1.0	0.25	-0.008956234996730927
+20b	I(cds_exon) + 20B PhyloP>0.3	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	1.0	0.25	0.1449662437007646
+20b	I(cds_exon) + 20B PhyloP>0.3	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	1.0	0.25	0.007476433660485782
+20b	I(cds_exon) + 20B PhyloP>0.3	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	1.0	0.25	-0.16712928866036236
+20b	I(cds_exon) + 20B PhyloP>0.3	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	1.0	0.25	0.09737186727579683
+20b	I(cds_exon) + 20B PhyloP>0.3	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	1.0	0.25	1.527121452614665
+20b	I(cds_exon) + 20B PhyloP>0.3	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	1.0	0.25	-0.006323462817817926
+20b	I(cds_exon) + 20B PhyloP>0.3	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	1.0	0.25	-0.017936644610017538
+20b	I(cds_exon) + 20B PhyloP>0.3	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	1.0	0.25	1.5674752311315387
+20b	I(cds_exon) + 20B M4 Loss	Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	0.0	0.5	-1.7600817601778544
+20b	I(cds_exon) + 20B M4 Loss	Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	0.0	0.5	0.08115413074847311
+20b	I(cds_exon) + 20B M4 Loss	Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	0.0	0.5	-0.3066489286138676
+20b	I(cds_exon) + 20B M4 Loss	Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	0.0	0.5	0.6567029434954748
+20b	I(cds_exon) + 20B M4 Loss	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	0.0	0.5	3.7980039240501355
+20b	I(cds_exon) + 20B M4 Loss	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	0.0	0.5	-0.009261973958928138
+20b	I(cds_exon) + 20B M4 Loss	Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	0.0	0.5	-0.4275819822214544
+20b	I(cds_exon) + 20B M4 Loss	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	0.0	0.5	0.8025241434806958
+20b	I(cds_exon) + 20B M4 Loss	Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	0.0	0.5	0.07134550949558616
+20b	I(cds_exon) + 20B M4 Loss	Lupus_SLE_L1_chr10_48817k	Lupus_SLE	0.0	0.5	1.4872429407478194
+20b	I(cds_exon) + 20B M4 Loss	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	0.0	0.5	0.10227492147532757
+20b	I(cds_exon) + 20B M4 Loss	Lupus_SLE_L3_chr16_31265k	Lupus_SLE	0.0	0.5	-0.1458689045466599
+20b	I(cds_exon) + 20B M4 Loss	Crohns_Disease_L1_chr16_50724k	Crohns_Disease	1.0	0.5	-1.9436504755794886
+20b	I(cds_exon) + 20B M4 Loss	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	1.0	0.5	-0.11326233492582105
+20b	I(cds_exon) + 20B M4 Loss	Crohns_Disease_L3_chr10_62679k	Crohns_Disease	1.0	0.5	0.1588377084772219
+20b	I(cds_exon) + 20B M4 Loss	Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	1.0	0.5	-0.7295959274488268
+20b	I(cds_exon) + 20B M4 Loss	Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	1.0	0.5	-0.2192202489968622
+20b	I(cds_exon) + 20B M4 Loss	Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	1.0	0.5	-0.06682264916889835
+20b	I(cds_exon) + 20B M4 Loss	Major_Depression_L1_chr18_53226k	Major_Depression	1.0	0.5	-0.06872346962336451
+20b	I(cds_exon) + 20B M4 Loss	Major_Depression_L2_chr18_37666k	Major_Depression	1.0	0.5	-0.0515242381952703
+20b	I(cds_exon) + 20B M4 Loss	Major_Depression_L3_chr4_139925k	Major_Depression	1.0	0.5	0.1321720277192071
+20b	I(cds_exon) + 20B M4 Loss	Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	1.0	0.5	-0.6556763500557281
+20b	I(cds_exon) + 20B M4 Loss	Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	1.0	0.5	-0.5278729097917676
+20b	I(cds_exon) + 20B M4 Loss	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	1.0	0.5	-0.2888080438133329
+20b	I(cds_exon) + 20B M4 Loss	Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	1.0	0.5	2.0796895418316126
+20b	I(cds_exon) + 20B M4 Loss	Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	1.0	0.5	-0.23087378521449864
+20b	I(cds_exon) + 20B M4 Loss	Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	1.0	0.5	-0.2777049435535446
+20b	I(cds_exon) + 20B M4 Loss	Migraine_L1_chr12_57133k	Migraine	1.0	0.5	-0.5050919711356983
+20b	I(cds_exon) + 20B M4 Loss	Migraine_L2_chr6_96611k	Migraine	1.0	0.5	0.04063404188491404
+20b	I(cds_exon) + 20B M4 Loss	Migraine_L3_chr12_4416k	Migraine	1.0	0.5	-0.08952111378312111
+20b	I(cds_exon) + 20B M4 Loss	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	1.0	0.5	0.5357974991202354
+20b	I(cds_exon) + 20B M4 Loss	Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	1.0	0.5	1.7085162494331598
+20b	I(cds_exon) + 20B M4 Loss	Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	1.0	0.5	0.6186979445628822
+20b	I(cds_exon) + 20B M4 Loss	Gout_Urate_L2_chr4_88124k	Gout_Urate	1.0	0.5	-0.8982631605467759
+20b	I(cds_exon) + 20B M4 Loss	Gout_Urate_L3_chr2_27508k	Gout_Urate	1.0	0.5	1.6799324251478538
+20b	I(cds_exon) + 20B M4 Loss	Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	1.0	0.5	-0.5338803335325792
+20b	I(cds_exon) + 20B M4 Loss	Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	1.0	0.5	0.5602581416023895
+20b	I(cds_exon) + 20B M4 Loss	Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	1.0	0.5	3.2580419790465385
+20b	I(cds_exon) + 20B M4 Loss	Hypertension_L1_chr10_114045k	Hypertension	1.0	0.5	0.8994760072091594
+20b	I(cds_exon) + 20B M4 Loss	Hypertension_L2_chr4_155718k	Hypertension	1.0	0.5	-0.17358402092941105
+20b	I(cds_exon) + 20B M4 Loss	Hypertension_L3_chr2_26691k	Hypertension	1.0	0.5	-0.29152498370967805
+20b	I(cds_exon) + 20B M4 Loss	Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	1.0	0.5	0.5250747643876821
+20b	I(cds_exon) + 20B M4 Loss	Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	1.0	0.5	0.0459105318877846
+20b	I(cds_exon) + 20B M4 Loss	Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	1.0	0.5	-0.261414339998737
+20b	I(cds_exon) + 20B M4 Loss	Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	1.0	0.5	-0.02915378042962402
+20b	I(cds_exon) + 20B M4 Loss	Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	1.0	0.5	-0.015949831693433225
+20b	I(cds_exon) + 20B M4 Loss	Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	1.0	0.5	0.19929854478687048
+20b	I(cds_exon) + 20B M4 Loss	Breast_Cancer_L1_chr10_121577k	Breast_Cancer	1.0	0.25	-0.13620096747763455
+20b	I(cds_exon) + 20B M4 Loss	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	1.0	0.25	0.07196773326722905
+20b	I(cds_exon) + 20B M4 Loss	Breast_Cancer_L3_chr8_127359k	Breast_Cancer	1.0	0.25	0.045582668361021206
+20b	I(cds_exon) + 20B M4 Loss	Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	1.0	0.25	-0.04332464791514212
+20b	I(cds_exon) + 20B M4 Loss	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	1.0	0.25	0.1379328668335802
+20b	I(cds_exon) + 20B M4 Loss	Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	1.0	0.25	0.037317996604542714
+20b	I(cds_exon) + 20B M4 Loss	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	1.0	0.25	-0.07783995068166405
+20b	I(cds_exon) + 20B M4 Loss	Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	1.0	0.25	0.18262149416841567
+20b	I(cds_exon) + 20B M4 Loss	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	1.0	0.25	1.4000235759885982
+20b	I(cds_exon) + 20B M4 Loss	Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	1.0	0.25	-0.04233302816282958
+20b	I(cds_exon) + 20B M4 Loss	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	1.0	0.25	-0.02591725008096546
+20b	I(cds_exon) + 20B M4 Loss	Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	1.0	0.25	1.530609730980359

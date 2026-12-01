@@ -1,0 +1,13 @@
+{
+  "model_name": "evo2_7b_262k",
+  "sae_repo": "Goodfire/Evo-2-Layer-26-Mixed",
+  "sae_file": "sae-layer26-mixed-expansion_8-k_64.pt",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "selected_scale": 1.0,
+  "batch_size": 1,
+  "theta_ref": 0.7109375,
+  "n_ref": 1024,
+  "n_hd": 940,
+  "n_ctrl": 400,
+  "completed_utc": "2026-11-28T17:13:04Z"
+}

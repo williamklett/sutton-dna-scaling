@@ -1,0 +1,13 @@
+tier	gene	rsid	variant_id	locus_id	ld_cluster	p_value	beta	consequence	snv_partners_r2_08	snv_partners_r2_05	snvs_in_cluster	snvs_in_locus	evidence
+Tier1_Coding	FAN1	rs150393409	chr15:30910758:G:A	L13_chr15	L13_chr15_C02	5.0305559999999995e-36	-0.6984176	missense_variant	6	30	37	355	R507H missense; impairs FAN1-PCNA-DNA complex (Aretz et al. 2025)
+Tier1_Coding	FAN1	rs151322829	chr15:30905792:C:T	L13_chr15	L13_chr15_C05	1.038852e-16	-0.556256	missense_variant	2	2	7	355	R377W missense; impairs FAN1 DNA binding/nuclease (GeM-HD 2019/2025)
+Tier1_Coding	LIG1	rs145821638	chr19:48117686:C:A	L14_chr19	L14_chr19_C01	2.364655e-13	1.230147	missense_variant	0	0	1	69	K845N missense; enhances LIG1 fidelity, suppresses striatal CAG expansion
+Tier1_Noncoding_UTR	FAN1	rs3512	chr15:30942802:G:C	L13_chr15	L13_chr15_C01	2.189221e-35	0.173244	3_prime_UTR_variant	38	91	178	355	3-prime UTR; C allele weakens miR-124-3p repression (Kim et al. 2024)
+Tier2_Splice	FAN1	rs118089305	chr15:30912434:C:T	L13_chr15	L13_chr15_C09	2.078242e-11	-0.3016038	splice_polypyrimidine_tract_variant	1	1	3	355	Independent FAN1 signal (15AM4); splice polypyrimidine tract variant
+Tier2_Coding	MLH1	rs1799977	chr3:37012077:A:G	L05_chr3	L05_chr3_C01	1.708128e-14	0.1062929	missense_variant	8	141	143	143	I219V missense; lead coding modifier in MLH1 locus
+Tier2_Coding_Splice	MSH3	rs1650697	chr5:80654962:A:G	L07_chr5	L07_chr5_C01	2.6039560000000002e-17	-0.1240407	missense_variant	6	30	62	73	I79V missense/splice_region in MSH3 exon 1
+Tier2_Splice	PMS2	rs1805326	chr7:5982995:C:T	L10_chr7	L10_chr7_C01	3.956461e-15	0.1396852	splice_region_variant	8	20	59	114	Splice region / polypyrimidine tract variant; lead PMS2 signal
+Tier2_Coding	PMS2	rs1805321	chr7:5987357:G:A	L10_chr7	L10_chr7_C01	2.499004e-12	0.0900097	missense_variant	29	49	59	114	P470S missense in PMS2
+Tier2_Coding	PMS2	rs62456182	chr7:5999091:T:C	L10_chr7	L10_chr7_C01	2.29197e-11	0.08641101	missense_variant	45	49	59	114	Y241C missense in PMS2
+Tier2_Coding	RRM2B	rs1037699	chr8:102238702:C:T	L11_chr8	L11_chr8_C01	2.780435e-10	-0.1354157	missense_variant	19	76	77	77	A26T missense in RRM2B
+Tier2_Coding	CCDC82	rs10831519	chr11:96383280:T:C	L12_chr11	L12_chr11_C01	6.005218e-09	0.09186005	missense_variant	22	22	23	23	Q327R missense in CCDC82

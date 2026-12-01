@@ -1,0 +1,53 @@
+{
+  "study": "Prospective 500-Locus Even-Chr Tight-LD GWAS Replication of Evo 2 20B 61M Feature-Space Two-Track SAE",
+  "frozen_utc": "2026-11-30T05:16:15Z",
+  "sae_checkpoint_gcs": "gs://evo2-sae-wk-20261129-ckpts/run3_60m/sae_evo2_20b_b19_61M_infer.pt",
+  "odd_chr_atlases": [
+    "stage1_20b_odd_cons_motif_atlas.npz",
+    "stage2_20b_odd_dhs_12k_atlas.npz",
+    "stage3_20b_odd_2952_sparse.npz"
+  ],
+  "cohort_rules": {
+    "target_loci": 500,
+    "chromosomes": "even_only_non_HLA_non_HTT",
+    "exclude_discovery_60_radius_bp": 500000,
+    "within_disease_clump_bp": 1000000,
+    "cross_disease_unique_bp": 250000,
+    "min_lead_abs_z": 5.4513,
+    "min_sign_agree": 0.95,
+    "min_r2_05_partners": 2,
+    "max_snps_per_locus": 50,
+    "win_len_bp": 2049,
+    "bidirectional": true
+  },
+  "primary_model": {
+    "name": "20B Two-Track SAE (0-GENCODE, CDS + enhPromCTCF)",
+    "track1_cds": "A64 @ (w_ph03 * I(dom_strat == CDS)) / (u64 + odd_med_u)",
+    "track2_reg": "A64 @ (w_ph03 * I(dom_strat in {CTCF, enhancer, promoter})) / (u64 + odd_med_u)",
+    "combination": "0.5 * z_infold(track1_cds) + 0.5 * z_infold(track2_reg)"
+  },
+  "coprimary_variants": [
+    "20B Two-Track SAE (0-GENCODE, CDS + regDom)",
+    "20B Two-Track SAE (0-GENCODE, CDS + notCDSdom)",
+    "20B Two-Track SAE (0-GENCODE, CDS + cds<1.5)",
+    "20B NC Ph03 (enhPromCTCF) [standalone non-coding track]",
+    "20B NC Ph03 (regDom) [standalone non-coding track]",
+    "20B NC DHS*Ph+ (cds<1.5, log1p) [standalone non-coding track]",
+    "20B Orig M4 Ratio [1-track ablation]"
+  ],
+  "primary_baselines": [
+    "Borzoi-SNIFF (BLF + Borzoi-102, 5 non-overlapping UKBB traits)",
+    "PolyFun Baseline-LF (187 annotations, 5 non-overlapping UKBB traits)",
+    "AlphaGenome AVI (Phred linear & Phred>5 excess)",
+    "CADD v1.7 PHRED (linear)",
+    "AlphaMissense (0-fill)",
+    "I(missense) binary (0-AI)",
+    "I(cds_exon) binary (0-AI)",
+    "Borzoi Mean-6 PC0"
+  ],
+  "primary_endpoints": [
+    "5-fold strictly disease-disjoint LODO EB-SuSiE held-out Delta-ELBO (all loci, NC-only, CD-only, LD-ambiguous, trim2, Wilcoxon)",
+    "Sequence-only AUROC & AUPRC (All, Coding, Strictly Missense vs AlphaMissense, Non-Coding, Non-Conserved PhyloP<=0)",
+    "Open Targets Gold-Standard causal gene Top-1 accuracy and Gene Sum-PIP margin"
+  ]
+}

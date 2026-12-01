@@ -1,0 +1,289 @@
+table	prior	locus_id	disease	system	organ_axis	tau_lodo	elbo	delta_elbo	max_pip	n_cs	min_cs_size
+A_single	Uniform SuSiE	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.0	-197342.01460684583	0.0	0.999571661497863	2	1
+A_single	Uniform SuSiE	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.0	-198898.91784497877	0.0	1.0	4	1
+A_single	Uniform SuSiE	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.0	-198978.60936885423	0.0	0.06229722003917071	1	53
+A_single	Uniform SuSiE	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.0	-687480.199925586	0.0	0.29456658802096825	2	5
+A_single	Uniform SuSiE	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.0	-57001.86974894775	0.0	0.1950997009983536	1	25
+A_single	Uniform SuSiE	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.0	-65185.60768424735	0.0	0.24987194874401952	2	10
+A_single	Uniform SuSiE	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.0	-684836.8751201666	0.0	0.40291156498001446	3	3
+A_single	Uniform SuSiE	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.0	-684916.8819163502	0.0	0.9999978530808012	2	1
+A_single	Uniform SuSiE	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.0	-691548.7266891063	0.0	0.9999999993225324	1	1
+A_single	Uniform SuSiE	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.0	-32781.00521098633	0.0	0.9082165995445142	2	2
+A_single	Uniform SuSiE	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.0	-511880.6627184326	0.0	0.9999999956008445	3	1
+A_single	Uniform SuSiE	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.0	-1461579.3928030627	0.0	0.9877738812524166	3	1
+A_single	Uniform SuSiE	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.0	-740105.8965469863	0.0	0.14722303580999108	2	14
+A_single	Uniform SuSiE	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.0	-154313.15067094815	0.0	1.0	5	1
+A_single	Uniform SuSiE	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.0	-156207.74397091317	0.0	0.9896106151329855	5	1
+A_single	Uniform SuSiE	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.0	-156483.25458527906	0.0	0.9436581094873923	1	2
+A_single	CADD v1.7 PHRED	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.25	-198898.3022358583	0.6156091204611585	1.0	4	1
+A_single	CADD v1.7 PHRED	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.25	-198978.61361578156	-0.004246927332133055	0.057222095908616266	1	52
+A_single	CADD v1.7 PHRED	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.25	-691548.4870334481	0.23965565825346857	0.9999999997830032	1	1
+A_single	CADD v1.7 PHRED	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.25	-154312.21708510653	0.93358584161615	1.0	5	1
+A_single	CADD v1.7 PHRED	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.25	-156208.70177630647	-0.9578053932928015	0.9874976356650114	5	1
+A_single	CADD v1.7 PHRED	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.25	-156482.58058958015	0.6739956989185885	0.9681197256529349	1	1
+A_single	CADD v1.7 PHRED	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.5	-687480.4206632016	-0.2207376156002283	0.48474621972584686	2	6
+A_single	CADD v1.7 PHRED	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65185.035888640625	0.5717956067237537	0.25798049046520943	2	8
+A_single	CADD v1.7 PHRED	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511880.54021571553	0.12250271707307547	0.9999999958175938	3	1
+A_single	CADD v1.7 PHRED	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1461578.9409876366	0.45181542611680925	0.9973965791362195	3	1
+A_single	CADD v1.7 PHRED	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740105.9092826458	-0.012735659489408135	0.2544736613038766	2	14
+A_single	CADD v1.7 PHRED	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.5	-197342.98253193137	-0.9679250855406281	0.9994853456304112	2	1
+A_single	CADD v1.7 PHRED	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32780.913425321436	0.09178566489572404	0.950607630750353	2	2
+A_single	CADD v1.7 PHRED	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57001.5565193386	0.3132296091498574	0.2451888729127173	1	21
+A_single	CADD v1.7 PHRED	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.5	-684837.5777739182	-0.7026537515921518	0.35110615894957264	3	4
+A_single	CADD v1.7 PHRED	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.5	-684916.2995660825	0.5823502676794305	0.9999994131719536	1	1
+A_single	CADD v1.7 Raw	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.25	-198897.7606055794	1.1572393993847072	1.0	3	1
+A_single	CADD v1.7 Raw	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.25	-198978.60997071394	-0.0006018597050569952	0.06003743273270401	1	52
+A_single	CADD v1.7 Raw	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.25	-691548.4898623767	0.23682672961149365	0.9999999997232376	1	1
+A_single	CADD v1.7 Raw	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.25	-154312.4213754152	0.7292955329467077	1.0	5	1
+A_single	CADD v1.7 Raw	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.25	-156209.05608798246	-1.3121170692902524	0.9881686959063546	5	1
+A_single	CADD v1.7 Raw	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.25	-156482.53933085737	0.7152544216951355	0.9662814273212931	1	1
+A_single	CADD v1.7 Raw	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.5	-687480.6399311102	-0.4400055242003873	0.42679657320862974	2	5
+A_single	CADD v1.7 Raw	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65185.10830170459	0.49938254275912186	0.31276939398368286	2	8
+A_single	CADD v1.7 Raw	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511880.5694658981	0.09325253451243043	0.9999999959533169	3	1
+A_single	CADD v1.7 Raw	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1461579.0735999218	0.3192031409125775	0.9969621283511667	3	1
+A_single	CADD v1.7 Raw	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740105.9029184002	-0.006371413939632475	0.23165283366354472	2	14
+A_single	CADD v1.7 Raw	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.5	-197343.02023602038	-1.005629174556816	0.999298674420537	2	1
+A_single	CADD v1.7 Raw	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32780.925356628904	0.07985435742739355	0.9448902615662336	2	2
+A_single	CADD v1.7 Raw	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57001.61055303057	0.25919591717683943	0.23675739074559388	1	22
+A_single	CADD v1.7 Raw	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.5	-684837.4141230405	-0.5390028739348054	0.35546198969784326	3	3
+A_single	CADD v1.7 Raw	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.5	-684916.2904307366	0.5914856136078015	0.9999993239455317	2	1
+A_single	PhyloP-447way	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	1.0	-198900.8151620119	-1.8973170331155416	0.9999999999999998	3	1
+A_single	PhyloP-447way	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	1.0	-198978.64211920026	-0.032750346028478816	0.04644305982001762	1	45
+A_single	PhyloP-447way	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	1.0	-691548.7297704847	-0.0030813784105703235	0.9999999992989642	1	1
+A_single	PhyloP-447way	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	1.0	-154159.88637277664	153.26429817150347	1.0	5	1
+A_single	PhyloP-447way	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	1.0	-156211.0712583277	-3.3272874145186506	0.9911346385810049	5	1
+A_single	PhyloP-447way	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	1.0	-156483.7274118546	-0.472826575540239	0.9710170616906371	1	1
+A_single	PhyloP-447way	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.5	-687480.490023601	-0.2900980149861425	0.4480811921248701	2	5
+A_single	PhyloP-447way	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65185.48525264522	0.12243160212528892	0.23243162320834865	2	10
+A_single	PhyloP-447way	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511880.6335776466	0.029140786034986377	0.9999999964260488	3	1
+A_single	PhyloP-447way	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1461579.8490777193	-0.45627465657889843	0.9897625773280472	3	1
+A_single	PhyloP-447way	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740105.8892539795	0.007293006754480302	0.18175728019041726	2	14
+A_single	PhyloP-447way	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.5	-197342.57963242274	-0.565025576914195	0.9995848996989041	2	1
+A_single	PhyloP-447way	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32780.826124611514	0.17908637481741607	0.9002622296735389	2	3
+A_single	PhyloP-447way	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57001.780631293135	0.08911765461380128	0.2167611624186626	1	22
+A_single	PhyloP-447way	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.5	-684836.7946694007	0.08045076590497047	0.3991915474099149	3	3
+A_single	PhyloP-447way	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.5	-684916.2519894099	0.6299269403098151	0.9999984371285986	2	1
+A_single	20B Dense L2 (no SAE)	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.25	-198898.53838361352	0.379461365257157	1.0	4	1
+A_single	20B Dense L2 (no SAE)	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.25	-198978.60717710148	0.002191752748331055	0.0541572665399872	1	52
+A_single	20B Dense L2 (no SAE)	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.25	-691548.5742517837	0.15243732265662402	0.9999999981244315	1	1
+A_single	20B Dense L2 (no SAE)	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.25	-154314.09032216427	-0.9396512161183637	1.0	5	1
+A_single	20B Dense L2 (no SAE)	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.25	-156208.0400628004	-0.2960918872267939	0.99335469956427	5	1
+A_single	20B Dense L2 (no SAE)	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.25	-156482.6932251339	0.5613601451623254	0.9699335848847145	1	1
+A_single	20B Dense L2 (no SAE)	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	1.0	-687481.1576400426	-0.9577144565992057	0.43287255136474545	2	5
+A_single	20B Dense L2 (no SAE)	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	1.0	-65185.69805932791	-0.09037508055916987	0.4615902262143994	2	7
+A_single	20B Dense L2 (no SAE)	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	1.0	-511881.4482048542	-0.7854864216060378	0.9999999976231565	2	1
+A_single	20B Dense L2 (no SAE)	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	1.0	-1461579.2029437697	0.18985929293558002	0.9828390508662055	3	1
+A_single	20B Dense L2 (no SAE)	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	1.0	-740105.9900993917	-0.0935524053638801	0.291755919371694	2	12
+A_single	20B Dense L2 (no SAE)	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	1.0	-197341.2198953301	0.7947115157148801	0.9997544831868234	2	1
+A_single	20B Dense L2 (no SAE)	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	1.0	-32781.62565101835	-0.6204400320202694	0.35815154678392336	2	4
+A_single	20B Dense L2 (no SAE)	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	1.0	-57002.44478180635	-0.5750328586000251	0.124588717275947	1	24
+A_single	20B Dense L2 (no SAE)	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	1.0	-684837.1094246985	-0.234304531943053	0.6619963653610229	3	3
+A_single	20B Dense L2 (no SAE)	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	1.0	-684916.5052588668	0.376657483400777	0.999997324258376	1	1
+A_single	20B Unfiltered SAE (ctrl)	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.5	-198898.51267026505	0.4051747137273196	1.0	3	1
+A_single	20B Unfiltered SAE (ctrl)	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.5	-198978.5891183839	0.020250470319297165	0.06963940713696437	1	49
+A_single	20B Unfiltered SAE (ctrl)	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.5	-691548.5039581391	0.22273096721619368	0.9999999978541662	1	1
+A_single	20B Unfiltered SAE (ctrl)	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.5	-154315.05999680233	-1.9093258541834075	1.0	5	1
+A_single	20B Unfiltered SAE (ctrl)	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.5	-156208.14067924744	-0.3967083342722617	0.9964546896511342	5	1
+A_single	20B Unfiltered SAE (ctrl)	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.5	-156482.7450846935	0.5095005855546333	0.9671118888039044	1	1
+A_single	20B Unfiltered SAE (ctrl)	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	2.0	-687482.1306467106	-1.9307211246341467	0.6655160853331124	2	4
+A_single	20B Unfiltered SAE (ctrl)	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	2.0	-65186.031931227866	-0.424246980517637	0.7160238525366938	2	4
+A_single	20B Unfiltered SAE (ctrl)	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	2.0	-511881.4585383304	-0.7958198977867141	0.999999997597609	2	1
+A_single	20B Unfiltered SAE (ctrl)	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	2.0	-1461579.9032606492	-0.5104575864970684	0.9775196745870415	3	1
+A_single	20B Unfiltered SAE (ctrl)	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	2.0	-740106.3170166818	-0.4204696954693645	0.3061280255490413	2	9
+A_single	20B Unfiltered SAE (ctrl)	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	2.0	-197342.04323667608	-0.02862983025261201	0.9999156595420216	2	1
+A_single	20B Unfiltered SAE (ctrl)	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	2.0	-32781.997278992654	-0.9920680063223699	0.5032521071051399	2	4
+A_single	20B Unfiltered SAE (ctrl)	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	2.0	-57002.98718246354	-1.1174335157920723	0.30542085923226514	1	15
+A_single	20B Unfiltered SAE (ctrl)	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	2.0	-684836.7526679578	0.12245220877230167	0.7599704038410915	3	2
+A_single	20B Unfiltered SAE (ctrl)	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	2.0	-684917.7433348995	-0.8614185493206605	0.9999261924906492	1	1
+A_single	20B 61M M4 Cons-Sharp Loss	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.5	-198895.0622499773	3.8555950014851987	1.0	3	1
+A_single	20B 61M M4 Cons-Sharp Loss	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.5	-198978.61889422382	-0.009525369590846822	0.047864632472386925	1	50
+A_single	20B 61M M4 Cons-Sharp Loss	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.5	-691547.9105230855	0.8161660208133981	0.9999999988064248	1	1
+A_single	20B 61M M4 Cons-Sharp Loss	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.5	-154154.06226837463	159.08840257351403	1.0	5	1
+A_single	20B 61M M4 Cons-Sharp Loss	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.5	-156207.9707925442	-0.22682163101853803	0.9948933833534368	5	1
+A_single	20B 61M M4 Cons-Sharp Loss	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.5	-156482.1547313649	1.0998539141728543	0.9904949898351812	1	1
+A_single	20B 61M M4 Cons-Sharp Loss	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.5	-687480.5124735795	-0.3125479934969917	0.38074985691145313	2	5
+A_single	20B 61M M4 Cons-Sharp Loss	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65185.6379263652	-0.030242117849411443	0.2344444139715247	2	9
+A_single	20B 61M M4 Cons-Sharp Loss	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511880.9601861274	-0.29746769479243085	0.9999999910821717	3	1
+A_single	20B 61M M4 Cons-Sharp Loss	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1461578.8668873818	0.5259156809188426	0.9920875574677198	3	1
+A_single	20B 61M M4 Cons-Sharp Loss	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740105.9574812116	-0.060934225330129266	0.13831699492459115	2	14
+A_single	20B 61M M4 Cons-Sharp Loss	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.5	-197341.95262622568	0.06198062014300376	0.9995410292157381	2	1
+A_single	20B 61M M4 Cons-Sharp Loss	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32780.90250341117	0.10270757516263984	0.5557802036076989	2	4
+A_single	20B 61M M4 Cons-Sharp Loss	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57001.98798436222	-0.1182354144693818	0.1873426158798981	1	23
+A_single	20B 61M M4 Cons-Sharp Loss	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.5	-684837.0914902288	-0.21637006220407784	0.43186917167273664	3	3
+A_single	20B 61M M4 Cons-Sharp Loss	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.5	-684915.3254281364	1.5564882138278335	0.9999996069228787	2	1
+A_single	20B 61M M4 Cons-Sharp L1	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.5	-198894.88682206356	4.031022915209178	1.0	3	1
+A_single	20B 61M M4 Cons-Sharp L1	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.5	-198978.6182027829	-0.008833928673993796	0.048901976100787725	1	50
+A_single	20B 61M M4 Cons-Sharp L1	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.5	-691547.9680067673	0.7586823389865458	0.9999999991651584	1	1
+A_single	20B 61M M4 Cons-Sharp L1	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.5	-154154.22856846268	158.92210248546326	1.0	5	1
+A_single	20B 61M M4 Cons-Sharp L1	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.5	-156207.96946485742	-0.2254939442500472	0.9954576320711892	5	1
+A_single	20B 61M M4 Cons-Sharp L1	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.5	-156482.04559299882	1.2089922802406363	0.9916618927904153	1	1
+A_single	20B 61M M4 Cons-Sharp L1	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.5	-687480.7086085428	-0.5086829568026587	0.38303161106215833	2	5
+A_single	20B 61M M4 Cons-Sharp L1	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65185.58331542213	0.024368825215788092	0.24111031553932327	2	8
+A_single	20B 61M M4 Cons-Sharp L1	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511880.82173811435	-0.1590196817414835	0.9999999923871487	3	1
+A_single	20B 61M M4 Cons-Sharp L1	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1461579.1146304363	0.27817262639291584	0.9911760056804366	3	1
+A_single	20B 61M M4 Cons-Sharp L1	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740105.9827967312	-0.0862497448688373	0.13811029312825096	2	14
+A_single	20B 61M M4 Cons-Sharp L1	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.5	-197341.81125059907	0.20335624675499275	0.9996017760888125	2	1
+A_single	20B 61M M4 Cons-Sharp L1	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32780.94121729982	0.06399368651182158	0.5541197917888843	2	4
+A_single	20B 61M M4 Cons-Sharp L1	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57002.01502287761	-0.14527392986201448	0.17316052548774885	1	23
+A_single	20B 61M M4 Cons-Sharp L1	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.5	-684837.1193884072	-0.2442682406399399	0.44567672740098163	3	3
+A_single	20B 61M M4 Cons-Sharp L1	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.5	-684915.2679709463	1.6139454039512202	0.9999996862946695	1	1
+A_single	20B 61M M4 Ratio	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.25	-198896.29532551463	2.622519464144716	1.0	3	1
+A_single	20B 61M M4 Ratio	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.25	-198978.6244759625	-0.015107108280062675	0.05040492230065452	1	52
+A_single	20B 61M M4 Ratio	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.25	-691548.2958281011	0.43086100521031767	0.999999999456398	1	1
+A_single	20B 61M M4 Ratio	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.25	-154153.2993881072	159.8512828409439	1.0	5	1
+A_single	20B 61M M4 Ratio	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.25	-156207.9539499191	-0.20997900591464713	0.9871986204147207	5	1
+A_single	20B 61M M4 Ratio	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.25	-156482.69034624984	0.5642390292196069	0.9823739029033937	1	1
+A_single	20B 61M M4 Ratio	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.5	-687480.8607881716	-0.6608625856461003	0.38423479532396787	2	5
+A_single	20B 61M M4 Ratio	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65185.762861548086	-0.15517730073770508	0.3072697075727745	2	8
+A_single	20B 61M M4 Ratio	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511881.1638725176	-0.5011540849809535	0.9999999845685579	3	1
+A_single	20B 61M M4 Ratio	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1461579.1127171004	0.2800859622657299	0.9956280781654409	3	1
+A_single	20B 61M M4 Ratio	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740105.883994204	0.012552782311104238	0.19851055981254073	2	14
+A_single	20B 61M M4 Ratio	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.5	-197342.45902658065	-0.4444197348202579	0.9993728102384052	2	1
+A_single	20B 61M M4 Ratio	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32781.13337806133	-0.1281670749958721	0.9008083340056227	2	3
+A_single	20B 61M M4 Ratio	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57001.83762820121	0.03212074653856689	0.23190893988551697	1	23
+A_single	20B 61M M4 Ratio	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.5	-684837.3864518149	-0.5113316483329982	0.35257650736329194	3	3
+A_single	20B 61M M4 Ratio	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.5	-684915.2658026045	1.616113745723851	0.9999998256798653	2	1
+A_single	20B 61M PhyloP>0.3 Share	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.25	-198896.02178597174	2.896059007034637	1.0	3	1
+A_single	20B 61M PhyloP>0.3 Share	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.25	-198978.61728266414	-0.007913809909950942	0.05436789067740655	1	53
+A_single	20B 61M PhyloP>0.3 Share	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.25	-691548.4857292685	0.24095983779989183	0.9999999993343214	1	1
+A_single	20B 61M PhyloP>0.3 Share	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.25	-154153.4412133402	159.70945760793984	1.0	5	1
+A_single	20B 61M PhyloP>0.3 Share	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.25	-156207.59592019275	0.14805072042508982	0.9915233690623247	5	1
+A_single	20B 61M PhyloP>0.3 Share	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.25	-156482.38919322283	0.8653920562355779	0.9835741863268952	1	1
+A_single	20B 61M PhyloP>0.3 Share	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.5	-687480.6263855759	-0.42645998985972255	0.3254819270551116	2	5
+A_single	20B 61M PhyloP>0.3 Share	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65185.68559625823	-0.0779120108782081	0.4205739778577485	2	8
+A_single	20B 61M PhyloP>0.3 Share	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511880.45519553346	0.20752289914526045	0.9999999923825856	3	1
+A_single	20B 61M PhyloP>0.3 Share	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1461579.3643224721	0.028480590553954244	0.99192793450499	3	1
+A_single	20B 61M PhyloP>0.3 Share	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740105.9391482507	-0.04260126443114132	0.1698247588521522	2	14
+A_single	20B 61M PhyloP>0.3 Share	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.5	-197342.12940700894	-0.114800163108157	0.9995028506380288	2	1
+A_single	20B 61M PhyloP>0.3 Share	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32781.13185693196	-0.12664594563102582	0.8826886471635941	2	3
+A_single	20B 61M PhyloP>0.3 Share	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57001.91867757511	-0.0489286273586913	0.18490871220238225	1	24
+A_single	20B 61M PhyloP>0.3 Share	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.5	-684837.2373740736	-0.36225390702020377	0.3880618288429408	3	3
+A_single	20B 61M PhyloP>0.3 Share	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.5	-684915.0642079613	1.817708388902247	0.9999998393674595	1	1
+A_single	20B 61M Org-Sust-Enh (0-cons)	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.0	-198898.91784497877	0.0	1.0	4	1
+A_single	20B 61M Org-Sust-Enh (0-cons)	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.0	-198978.60936885423	0.0	0.06229722003917071	1	53
+A_single	20B 61M Org-Sust-Enh (0-cons)	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.0	-691548.7266891063	0.0	0.9999999993225324	1	1
+A_single	20B 61M Org-Sust-Enh (0-cons)	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.0	-154313.15067094815	0.0	1.0	5	1
+A_single	20B 61M Org-Sust-Enh (0-cons)	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.0	-156207.74397091317	0.0	0.9896106151329855	5	1
+A_single	20B 61M Org-Sust-Enh (0-cons)	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.0	-156483.25458527906	0.0	0.9436581094873923	1	2
+A_single	20B 61M Org-Sust-Enh (0-cons)	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	2.0	-687482.0378580621	-1.8379324760753661	0.6800918793194752	2	3
+A_single	20B 61M Org-Sust-Enh (0-cons)	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	2.0	-65185.663022775836	-0.05533852848748211	0.4458350036001405	2	7
+A_single	20B 61M Org-Sust-Enh (0-cons)	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	2.0	-511883.03055747715	-2.367839044542052	0.9999999459183382	2	1
+A_single	20B 61M Org-Sust-Enh (0-cons)	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	2.0	-1461587.4954963017	-8.102693238994107	1.0	4	1
+A_single	20B 61M Org-Sust-Enh (0-cons)	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	2.0	-740105.8934979152	0.003049071063287556	0.32129281242802	2	10
+A_single	20B 61M Org-Sust-Enh (0-cons)	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	2.0	-197343.39259806904	-1.37799122321303	0.9964573764732736	2	1
+A_single	20B 61M Org-Sust-Enh (0-cons)	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	2.0	-32785.94799208744	-4.942781101104629	0.8436376016022786	2	3
+A_single	20B 61M Org-Sust-Enh (0-cons)	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	2.0	-57003.78947423074	-1.9197252829908393	0.8662021177213325	1	3
+A_single	20B 61M Org-Sust-Enh (0-cons)	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	2.0	-684842.2776443985	-5.402524231933057	0.8331058740235535	3	3
+A_single	20B 61M Org-Sust-Enh (0-cons)	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	2.0	-684921.09717154	-4.215255189803429	0.999523035634384	1	1
+A_single	20B 61M Org-Sust-Enh WrongOrg (ctrl)	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.0	-198898.91784497877	0.0	1.0	4	1
+A_single	20B 61M Org-Sust-Enh WrongOrg (ctrl)	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.0	-198978.60936885423	0.0	0.06229722003917071	1	53
+A_single	20B 61M Org-Sust-Enh WrongOrg (ctrl)	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.0	-691548.7266891063	0.0	0.9999999993225324	1	1
+A_single	20B 61M Org-Sust-Enh WrongOrg (ctrl)	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.0	-154313.15067094815	0.0	1.0	5	1
+A_single	20B 61M Org-Sust-Enh WrongOrg (ctrl)	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.0	-156207.74397091317	0.0	0.9896106151329855	5	1
+A_single	20B 61M Org-Sust-Enh WrongOrg (ctrl)	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.0	-156483.25458527906	0.0	0.9436581094873923	1	2
+A_single	20B 61M Org-Sust-Enh WrongOrg (ctrl)	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	2.0	-687482.6664157106	-2.466490124585107	0.7781385010970916	2	2
+A_single	20B 61M Org-Sust-Enh WrongOrg (ctrl)	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	2.0	-65187.12743481846	-1.5197505711112171	0.38126048991639927	2	6
+A_single	20B 61M Org-Sust-Enh WrongOrg (ctrl)	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	2.0	-511885.11916943546	-4.456451002857648	0.9999997403674111	2	1
+A_single	20B 61M Org-Sust-Enh WrongOrg (ctrl)	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	2.0	-1461587.5101840044	-8.117380941752344	1.0	4	1
+A_single	20B 61M Org-Sust-Enh WrongOrg (ctrl)	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	2.0	-740105.8330847817	0.06346220464911312	0.2516892177858677	2	10
+A_single	20B 61M Org-Sust-Enh WrongOrg (ctrl)	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	2.0	-197343.4592923026	-1.4446854567795526	0.9959939186369906	2	1
+A_single	20B 61M Org-Sust-Enh WrongOrg (ctrl)	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	2.0	-32784.1486724028	-3.143461416468199	0.7926953737122948	2	3
+A_single	20B 61M Org-Sust-Enh WrongOrg (ctrl)	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	2.0	-57003.50540359596	-1.6356546482129488	0.6085794055362874	1	7
+A_single	20B 61M Org-Sust-Enh WrongOrg (ctrl)	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	2.0	-684840.9901648655	-4.115044698934071	0.665554710582807	3	3
+A_single	20B 61M Org-Sust-Enh WrongOrg (ctrl)	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	2.0	-684920.0760285289	-3.194112178636715	0.9998566023571681	1	1
+A_single	20B 61M M2 Bg-NonRep (0-cons)	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.5	-198895.4398716093	3.477973369474057	1.0	3	1
+A_single	20B 61M M2 Bg-NonRep (0-cons)	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.5	-198978.61902438657	-0.009655532339820638	0.13142693927752824	1	49
+A_single	20B 61M M2 Bg-NonRep (0-cons)	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.5	-691548.1723117816	0.5543773247627541	0.9999999984437041	1	1
+A_single	20B 61M M2 Bg-NonRep (0-cons)	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.5	-154314.29314700223	-1.1424760540830903	1.0	5	1
+A_single	20B 61M M2 Bg-NonRep (0-cons)	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.5	-156208.9090926253	-1.1651217121398076	0.9923334970267174	5	1
+A_single	20B 61M M2 Bg-NonRep (0-cons)	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.5	-156481.7176974022	1.536887876864057	0.9954069843052651	1	1
+A_single	20B 61M M2 Bg-NonRep (0-cons)	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	1.0	-687481.3965309899	-1.196605403907597	0.4579561150618312	2	5
+A_single	20B 61M M2 Bg-NonRep (0-cons)	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	1.0	-65185.69374829395	-0.08606404659803957	0.700920947566996	2	6
+A_single	20B 61M M2 Bg-NonRep (0-cons)	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	1.0	-511879.9138242434	0.7488941891933791	0.999999999381685	2	1
+A_single	20B 61M M2 Bg-NonRep (0-cons)	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	1.0	-1461578.8233043305	0.5694987322203815	0.9897502340664965	3	1
+A_single	20B 61M M2 Bg-NonRep (0-cons)	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	1.0	-740105.9924538936	-0.09590690734330565	0.22835325660114714	2	13
+A_single	20B 61M M2 Bg-NonRep (0-cons)	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	1.0	-197341.75303098245	0.26157586337649263	0.9995200425537912	2	1
+A_single	20B 61M M2 Bg-NonRep (0-cons)	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	1.0	-32781.704105584955	-0.6988945986231556	0.7423377031385877	2	4
+A_single	20B 61M M2 Bg-NonRep (0-cons)	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	1.0	-57002.149840532715	-0.2800915849657031	0.4542809134368584	1	18
+A_single	20B 61M M2 Bg-NonRep (0-cons)	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	1.0	-684837.4048030084	-0.5296828418504447	0.6934919195657399	3	3
+A_single	20B 61M M2 Bg-NonRep (0-cons)	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	1.0	-684915.2830118479	1.598904502345249	0.9999991092211739	1	1
+A_single	20B 61M DHS Share (0-cons)	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.0	-198898.91784497877	0.0	1.0	4	1
+A_single	20B 61M DHS Share (0-cons)	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.0	-198978.60936885423	0.0	0.06229722003917071	1	53
+A_single	20B 61M DHS Share (0-cons)	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.0	-691548.7266891063	0.0	0.9999999993225324	1	1
+A_single	20B 61M DHS Share (0-cons)	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.0	-154313.15067094815	0.0	1.0	5	1
+A_single	20B 61M DHS Share (0-cons)	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.0	-156207.74397091317	0.0	0.9896106151329855	5	1
+A_single	20B 61M DHS Share (0-cons)	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.0	-156483.25458527906	0.0	0.9436581094873923	1	2
+A_single	20B 61M DHS Share (0-cons)	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	2.5	-687485.1475935547	-4.947667968692258	0.5732358222352953	2	2
+A_single	20B 61M DHS Share (0-cons)	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	2.5	-65187.50644746897	-1.898763221623085	0.356754583133968	2	7
+A_single	20B 61M DHS Share (0-cons)	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	2.5	-511885.8642139576	-5.201495525019709	0.9999993003439044	2	1
+A_single	20B 61M DHS Share (0-cons)	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	3.0	-1461588.12215567	-8.729352607391775	1.0	4	1
+A_single	20B 61M DHS Share (0-cons)	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	3.0	-740106.008174784	-0.11162779771257192	0.7150122679735633	2	6
+A_single	20B 61M DHS Share (0-cons)	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	3.0	-197347.17411653188	-5.159509686054662	0.9920414709605094	2	1
+A_single	20B 61M DHS Share (0-cons)	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	3.0	-32780.819873438835	0.18533754749660147	0.9937115099979013	3	1
+A_single	20B 61M DHS Share (0-cons)	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	2.5	-57003.657072596594	-1.7873236488449038	0.7677447834215143	1	2
+A_single	20B 61M DHS Share (0-cons)	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	2.5	-684842.8965937936	-6.021473627071828	0.7226968773493481	3	3
+A_single	20B 61M DHS Share (0-cons)	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	2.5	-684920.3748037919	-3.4928874416509643	0.9997727235523235	1	1
+A_single	20B 61M Motif28 Share (0-cons)	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.25	-198898.07741314135	0.8404318374232389	1.0	4	1
+A_single	20B 61M Motif28 Share (0-cons)	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.25	-198978.60214088485	0.007227969384985045	0.061665344962569035	1	51
+A_single	20B 61M Motif28 Share (0-cons)	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.25	-691548.4429288288	0.2837602775543928	0.9999999988219157	1	1
+A_single	20B 61M Motif28 Share (0-cons)	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.25	-154313.30922866566	-0.1585577175137587	1.0	5	1
+A_single	20B 61M Motif28 Share (0-cons)	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.25	-156208.30364663145	-0.5596757182793226	0.9907452806974537	5	1
+A_single	20B 61M Motif28 Share (0-cons)	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.25	-156482.88402966975	0.37055560931912623	0.9680797853269756	1	1
+A_single	20B 61M Motif28 Share (0-cons)	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.75	-687480.6027019765	-0.4027763905469328	0.499727927335912	2	5
+A_single	20B 61M Motif28 Share (0-cons)	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.75	-65185.34032990471	0.2673543426353717	0.45085628825213864	2	7
+A_single	20B 61M Motif28 Share (0-cons)	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.75	-511880.5511344508	0.11158398177940398	0.999999998535243	2	1
+A_single	20B 61M Motif28 Share (0-cons)	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.75	-1461579.0689674083	0.32383565441705287	0.9945738670910201	3	1
+A_single	20B 61M Motif28 Share (0-cons)	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.75	-740105.8362924978	0.060254488489590585	0.2317994903696493	2	13
+A_single	20B 61M Motif28 Share (0-cons)	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.75	-197341.16552860147	0.8490782443550415	0.9996143911712454	2	1
+A_single	20B 61M Motif28 Share (0-cons)	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.75	-32781.83936462614	-0.8341536398074823	0.47660004518082644	2	4
+A_single	20B 61M Motif28 Share (0-cons)	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.75	-57002.04656919537	-0.17682024762325455	0.18093096014653653	1	22
+A_single	20B 61M Motif28 Share (0-cons)	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.75	-684837.0485281079	-0.17340794135816395	0.6632478690002441	3	3
+A_single	20B 61M Motif28 Share (0-cons)	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.75	-684915.9728460611	0.9090702891116962	0.999998237289157	1	1
+A_single	20B 61M M4 Loss + Org-Sust-Enh	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.25	-198897.16466840333	1.7531765754392836	1.0	4	1
+A_single	20B 61M M4 Loss + Org-Sust-Enh	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.25	-198978.6097951085	-0.00042625426431186497	0.06220339353492066	1	52
+A_single	20B 61M M4 Loss + Org-Sust-Enh	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.25	-691548.1695521508	0.5571369555545971	0.9999999992166616	1	1
+A_single	20B 61M M4 Loss + Org-Sust-Enh	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.25	-154312.97126611898	0.1794048291631043	1.0	5	1
+A_single	20B 61M M4 Loss + Org-Sust-Enh	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.25	-156208.1094275459	-0.36545663271681406	0.9907062965449247	5	1
+A_single	20B 61M M4 Loss + Org-Sust-Enh	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.25	-156482.75712370372	0.49746157534536906	0.9737528910460408	1	1
+A_single	20B 61M M4 Loss + Org-Sust-Enh	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.75	-687481.1796063288	-0.979680742835626	0.53728237288975	2	5
+A_single	20B 61M M4 Loss + Org-Sust-Enh	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.75	-65185.667498950585	-0.05981470323604299	0.31435985087518725	2	8
+A_single	20B 61M M4 Loss + Org-Sust-Enh	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.75	-511881.0408562568	-0.3781378241837956	0.9999999865483759	3	1
+A_single	20B 61M M4 Loss + Org-Sust-Enh	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1461578.7644683789	0.6283346838317811	0.9953038170602447	3	1
+A_single	20B 61M M4 Loss + Org-Sust-Enh	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740105.8708915217	0.025655464618466794	0.1502083911765426	2	14
+A_single	20B 61M M4 Loss + Org-Sust-Enh	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.5	-197341.86771669902	0.14689014680334367	0.9993626974632831	2	1
+A_single	20B 61M M4 Loss + Org-Sust-Enh	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32781.15917681129	-0.15396582496032352	0.8152326207938646	2	3
+A_single	20B 61M M4 Loss + Org-Sust-Enh	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57002.061212441826	-0.1914634940767428	0.20127854119650768	1	24
+A_single	20B 61M M4 Loss + Org-Sust-Enh	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.5	-684837.5367642482	-0.6616440815851092	0.4610994373868772	3	3
+A_single	20B 61M M4 Loss + Org-Sust-Enh	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.5	-684916.0256245972	0.856291753007099	0.9999989404684364	2	1
+B_ens	20B M4 Loss + CADD v1.7 (Ens)	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.5	-198895.72680206937	3.191042909398675	1.0	3	1
+B_ens	20B M4 Loss + CADD v1.7 (Ens)	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.5	-198978.62119135764	-0.011822503409348428	0.052173019248111685	1	50
+B_ens	20B M4 Loss + CADD v1.7 (Ens)	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.5	-691548.0029979526	0.7236911536892876	0.99999999960395	1	1
+B_ens	20B M4 Loss + CADD v1.7 (Ens)	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.5	-154154.57532687832	158.57534406983177	1.0	5	1
+B_ens	20B M4 Loss + CADD v1.7 (Ens)	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.5	-156209.32022546738	-1.5762545542092994	0.991752632877685	5	1
+B_ens	20B M4 Loss + CADD v1.7 (Ens)	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.5	-156481.6862343788	1.5683509002556093	0.9917841679234061	1	1
+B_ens	20B M4 Loss + CADD v1.7 (Ens)	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	0.5	-687480.4937563997	-0.2938308137236163	0.4924370230119268	2	5
+B_ens	20B M4 Loss + CADD v1.7 (Ens)	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	0.5	-65185.21642129351	0.391262953839032	0.25134737268729335	2	8
+B_ens	20B M4 Loss + CADD v1.7 (Ens)	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	0.5	-511880.753052878	-0.09033444541273639	0.9999999937534576	3	1
+B_ens	20B M4 Loss + CADD v1.7 (Ens)	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	0.5	-1461578.7423628941	0.6504401685670018	0.9964449934590742	3	1
+B_ens	20B M4 Loss + CADD v1.7 (Ens)	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	0.5	-740105.9237337174	-0.027186731109395623	0.20065749320974346	2	14
+B_ens	20B M4 Loss + CADD v1.7 (Ens)	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	0.5	-197342.5421698664	-0.5275630205869675	0.9994970059423108	2	1
+B_ens	20B M4 Loss + CADD v1.7 (Ens)	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	0.5	-32780.84643699914	0.15877398719021585	0.9208332448908358	2	2
+B_ens	20B M4 Loss + CADD v1.7 (Ens)	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	0.5	-57001.757414083564	0.11233486418495886	0.24894543817346115	1	22
+B_ens	20B M4 Loss + CADD v1.7 (Ens)	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	0.5	-684837.4106837149	-0.535563548328355	0.3923889393386055	3	3
+B_ens	20B M4 Loss + CADD v1.7 (Ens)	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	0.5	-684915.5094447731	1.37247157713864	0.9999996930570608	2	1
+B_ens	20B Org-Sust-Enh + CADD v1.7 (Ens)	Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	Oncology	kidney	0.0	-198898.91784497877	0.0	1.0	4	1
+B_ens	20B Org-Sust-Enh + CADD v1.7 (Ens)	Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	Oncology	kidney	0.0	-198978.60936885423	0.0	0.06229722003917071	1	53
+B_ens	20B Org-Sust-Enh + CADD v1.7 (Ens)	Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	Neurologic	brain	0.0	-691548.7266891063	0.0	0.9999999993225324	1	1
+B_ens	20B Org-Sust-Enh + CADD v1.7 (Ens)	Gout_Urate_L1_chr4_9942k	Gout_Urate	Metabolic	kidney	0.0	-154313.15067094815	0.0	1.0	5	1
+B_ens	20B Org-Sust-Enh + CADD v1.7 (Ens)	Gout_Urate_L2_chr4_88124k	Gout_Urate	Metabolic	kidney	0.0	-156207.74397091317	0.0	0.9896106151329855	5	1
+B_ens	20B Org-Sust-Enh + CADD v1.7 (Ens)	Gout_Urate_L3_chr2_27508k	Gout_Urate	Metabolic	kidney	0.0	-156483.25458527906	0.0	0.9436581094873923	1	2
+B_ens	20B Org-Sust-Enh + CADD v1.7 (Ens)	Hypertension_L3_chr2_26691k	Hypertension	Cardiovascular	vascular_heart	1.5	-687481.4548172551	-1.254891669144854	0.5064386079728262	2	3
+B_ens	20B Org-Sust-Enh + CADD v1.7 (Ens)	Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	Autoimmune	myeloid	1.5	-65184.63758061506	0.9701036322876462	0.31695720292695007	2	6
+B_ens	20B Org-Sust-Enh + CADD v1.7 (Ens)	Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	Autoimmune	lymphoid	1.5	-511880.90883805044	-0.2461196178337559	0.9999999893983628	3	1
+B_ens	20B Org-Sust-Enh + CADD v1.7 (Ens)	Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	Cardiovascular	vascular_heart	1.5	-1461587.3985045813	-8.00570151861757	1.0	4	1
+B_ens	20B Org-Sust-Enh + CADD v1.7 (Ens)	Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	Cardiovascular	vascular_heart	1.5	-740105.9028898309	-0.006342844571918249	0.478894760364841	2	9
+B_ens	20B Org-Sust-Enh + CADD v1.7 (Ens)	Breast_Cancer_L2_chr2_217056k	Breast_Cancer	Oncology	bone_stromal	1.5	-197344.0761342058	-2.06152735996875	0.9982091978593917	2	1
+B_ens	20B Org-Sust-Enh + CADD v1.7 (Ens)	Lupus_SLE_L2_chr2_191093k	Lupus_SLE	Autoimmune	lymphoid	1.5	-32783.190033219784	-2.184822233451996	0.9641780310871169	2	1
+B_ens	20B Org-Sust-Enh + CADD v1.7 (Ens)	Crohns_Disease_L2_chr2_233277k	Crohns_Disease	Autoimmune	myeloid	1.5	-57002.67161950594	-0.8018705581926042	0.3543881861672771	1	15
+B_ens	20B Org-Sust-Enh + CADD v1.7 (Ens)	Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	Neurologic	brain	1.5	-684840.7746091285	-3.8994889619061723	0.5795936791702382	3	3
+B_ens	20B Org-Sust-Enh + CADD v1.7 (Ens)	Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	Neurologic	brain	1.5	-684917.2687731182	-0.38685676793102175	0.9999993232536508	1	1

@@ -1,0 +1,61 @@
+locus_id	disease	gcst_id	organ_axis	system	chrom	lead_pos1	lead_abs_z	n_snps	n_r2_05	sign_agree	n_strong_pairs	n_gwas	n_eur	ot_match_type	ot_gold_ensgs	ot_gold_genes
+Type_2_Diabetes_L1_chr10_112998k	Type_2_Diabetes	GCST006867	pancreas_metab	Metabolic	10	112998590	39.72727272727273	58	29	1.0	655	571658	525	exact_study	ENSG00000148737	TCF7L2
+Type_2_Diabetes_L2_chr6_20679k	Type_2_Diabetes	GCST006867	pancreas_metab	Metabolic	6	20679478	16.62820512820513	58	51	1.0	744	596212	525	exact_study	ENSG00000145996	CDKAL1
+Type_2_Diabetes_L3_chr8_117172k	Type_2_Diabetes	GCST006867	pancreas_metab	Metabolic	8	117172786	15.2125	58	6	1.0	241	576145	525	exact_study	ENSG00000164756	SLC30A8
+Coronary_Artery_Dis_L1_chr6_160584k	Coronary_Artery_Dis	GCST005194	vascular_heart	Cardiovascular	6	160584578	26.457627118644066	58	5	1.0	185	296525	525	exact_study	ENSG00000122194	PLG
+Coronary_Artery_Dis_L2_chr4_155714k	Coronary_Artery_Dis	GCST005194	vascular_heart	Cardiovascular	4	155714157	9.892307692307693	58	39	1.0	599	296525	525	exact_study	ENSG00000061918	GUCY1B1
+Coronary_Artery_Dis_L3_chr4_119988k	Coronary_Artery_Dis	GCST005194	vascular_heart	Cardiovascular	4	119988346	7.7142857142857135	58	37	1.0	608	296525	525	exact_study	ENSG00000138735	PDE5A
+Breast_Cancer_L1_chr10_121577k	Breast_Cancer	GCST004988	bone_stromal	Oncology	10	121577821	37.714285714285715	56	29	1.0	444	139274	525	exact_study	ENSG00000066468	FGFR2
+Breast_Cancer_L2_chr2_217056k	Breast_Cancer	GCST004988	bone_stromal	Oncology	2	217056046	20.885245901639344	56	9	1.0	390	139274	525	exact_study	ENSG00000115461	IGFBP5
+Breast_Cancer_L3_chr8_127359k	Breast_Cancer	GCST004988	bone_stromal	Oncology	8	127359926	17.016129032258064	57	56	1.0	784	139274	525	exact_study	ENSG00000136997	MYC
+Prostate_Cancer_L1_chr8_127519k	Prostate_Cancer	GCST006085	kidney	Oncology	8	127519892	29.289256198347108	58	54	1.0	1466	140254	525	exact_study	ENSG00000136997;ENSG00000249859	MYC;ENSG00000249859
+Prostate_Cancer_L2_chr2_241200k	Prostate_Cancer	GCST006085	kidney	Oncology	2	241200185	9.774193548387096	58	8	1.0	987	140254	525	exact_study	ENSG00000188389	PDCD1
+Prostate_Cancer_L3_chr2_10641k	Prostate_Cancer	GCST006085	kidney	Oncology	2	10641849	8.556962025316453	56	55	1.0	1540	140254	525	exact_study	ENSG00000115758	ODC1
+Hypertension_L1_chr10_114045k	Hypertension	GCST90038604	vascular_heart	Cardiovascular	10	114045297	12.849581801771714	58	4	1.0	257	484598	525	exact_study	ENSG00000043591	ADRB1
+Hypertension_L2_chr4_155718k	Hypertension	GCST90038604	vascular_heart	Cardiovascular	4	155718736	9.20619693767842	55	31	1.0	478	484598	525	exact_study	ENSG00000061918;ENSG00000164116	GUCY1B1;GUCY1A1
+Hypertension_L3_chr2_26691k	Hypertension	GCST90038604	vascular_heart	Cardiovascular	2	26691496	16.41420383264699	58	23	1.0	610	484598	525	same_disease_efo	ENSG00000171303	KCNK3
+Type_1_Diabetes_L1_chr12_111446k	Type_1_Diabetes	GCST90014023	lymphoid	Autoimmune	12	111446804	16.434615930711345	55	11	1.0	312	520580	525	exact_study	ENSG00000111252	SH2B3
+Type_1_Diabetes_L2_chr10_6052k	Type_1_Diabetes	GCST90014023	lymphoid	Autoimmune	10	6052734	13.74773076923077	58	20	1.0	283	520580	525	exact_study	ENSG00000134460	IL2RA
+Type_1_Diabetes_L3_chr16_11100k	Type_1_Diabetes	GCST90014023	lymphoid	Autoimmune	16	11100914	13.42382143797735	58	57	1.0	1369	520580	525	exact_study	ENSG00000038532	CLEC16A
+Crohns_Disease_L1_chr16_50724k	Crohns_Disease	GCST004132	myeloid	Autoimmune	16	50724938	22.132183908045977	58	17	1.0	237	40266	525	exact_study	ENSG00000167207	NOD2
+Crohns_Disease_L2_chr2_233277k	Crohns_Disease	GCST004132	myeloid	Autoimmune	2	233277353	16.691358024691358	58	57	1.0	1653	40266	525	none		
+Crohns_Disease_L3_chr10_62679k	Crohns_Disease	GCST004132	myeloid	Autoimmune	10	62679011	11.277777777777779	58	23	1.0	772	40266	525	none		
+Ulcerative_Colitis_L1_chr12_68099k	Ulcerative_Colitis	GCST004133	myeloid	Autoimmune	12	68099200	11.732919254658386	58	53	1.0	1281	45975	525	none		
+Ulcerative_Colitis_L2_chr2_60977k	Ulcerative_Colitis	GCST004133	myeloid	Autoimmune	2	60977506	9.919254658385094	57	24	1.0	338	45975	525	none		
+Ulcerative_Colitis_L3_chr10_99533k	Ulcerative_Colitis	GCST004133	myeloid	Autoimmune	10	99533711	9.591194968553458	58	54	1.0	1408	45975	525	none		
+Rheumatoid_Arthritis_L1_chr6_44266k	Rheumatoid_Arthritis	GCST002318	lymphoid	Autoimmune	6	44266802	8.865736521853483	53	33	1.0	583	80799	525	exact_study	ENSG00000112759	SLC29A1
+Rheumatoid_Arthritis_L2_chr20_46120k	Rheumatoid_Arthritis	GCST002318	lymphoid	Autoimmune	20	46120612	7.752642119648448	57	16	1.0	418	80799	525	exact_study	ENSG00000100985	MMP9
+Rheumatoid_Arthritis_L3_chr12_56001k	Rheumatoid_Arthritis	GCST002318	lymphoid	Autoimmune	12	56001170	6.239133985900341	57	44	1.0	776	80799	525	exact_study	ENSG00000110944	IL23A
+Parkinsons_Disease_L1_chr4_89744k	Parkinsons_Disease	GCST009325	brain	Neurologic	4	89744890	13.471910112359552	58	15	1.0	511	482730	525	exact_study	ENSG00000145335	SNCA
+Parkinsons_Disease_L2_chr12_40379k	Parkinsons_Disease	GCST009325	brain	Neurologic	12	40379882	5.811572700296735	53	5	1.0	313	482730	525	exact_study	ENSG00000188906	LRRK2
+Parkinsons_Disease_L3_chr4_958k	Parkinsons_Disease	GCST009325	brain	Neurologic	4	958159	9.835497835497836	58	8	1.0	440	482730	525	none		
+Alzheimers_Disease_L1_chr8_27608k	Alzheimers_Disease	GCST90027158	brain	Neurologic	8	27608640	12.08433734939759	58	10	1.0	364	487511	525	same_disease_efo	ENSG00000120907	ADRA1A
+Alzheimers_Disease_L2_chr2_127135k	Alzheimers_Disease	GCST90027158	brain	Neurologic	2	127135234	20.071428571428573	58	6	1.0	360	487511	525	none		
+Alzheimers_Disease_L3_chr6_40974k	Alzheimers_Disease	GCST90027158	brain	Neurologic	6	40974457	8.898936170212766	43	6	1.0	245	487511	525	none		
+Major_Depression_L1_chr18_53226k	Major_Depression	GCST006477	brain	Psychiatric	18	53226240	7.604	58	57	1.0	1374	361974	525	none		
+Major_Depression_L2_chr18_37666k	Major_Depression	GCST006477	brain	Psychiatric	18	37666359	5.74	58	44	1.0	665	361946	525	none		
+Major_Depression_L3_chr4_139925k	Major_Depression	GCST006477	brain	Psychiatric	4	139925087	5.69	58	18	1.0	520	361086	525	none		
+Bipolar_Disorder_L1_chr4_161358k	Bipolar_Disorder	GCST90016604	brain	Psychiatric	4	161358233	6.0	47	15	1.0	163	413466	525	none		
+Bipolar_Disorder_L2_chr12_48995k	Bipolar_Disorder	GCST90016604	brain	Psychiatric	12	48995537	6.0	58	25	1.0	581	413466	525	none		
+Bipolar_Disorder_L3_chr4_122586k	Bipolar_Disorder	GCST90016604	brain	Psychiatric	4	122586759	5.714285714285714	58	48	1.0	689	413466	525	none		
+Migraine_L1_chr12_57133k	Migraine	GCST90038646	brain	Neurologic	12	57133500	11.342298189477095	58	27	1.0	295	484598	525	exact_study	ENSG00000185633	NDUFA4L2
+Migraine_L2_chr6_96611k	Migraine	GCST90038646	brain	Neurologic	6	96611790	9.397174824251627	57	56	1.0	1596	484598	525	exact_study	ENSG00000123545	NDUFAF4
+Migraine_L3_chr12_4416k	Migraine	GCST90038646	brain	Neurologic	12	4416598	6.568070880557726	29	9	1.0	98	484598	525	exact_study	ENSG00000139180	NDUFA9
+Lupus_SLE_L1_chr10_48817k	Lupus_SLE	GCST003156	lymphoid	Autoimmune	10	48817351	6.4896433626352374	58	49	1.0	633	23210	525	exact_study	ENSG00000107643	MAPK8
+Lupus_SLE_L2_chr2_191093k	Lupus_SLE	GCST003156	lymphoid	Autoimmune	2	191093930	17.12456917242591	58	18	1.0	202	23210	525	none		
+Lupus_SLE_L3_chr16_31265k	Lupus_SLE	GCST003156	lymphoid	Autoimmune	16	31265490	14.560255730537655	57	56	1.0	1596	23210	525	none		
+Asthma_Allergy_L1_chr12_47802k	Asthma_Allergy	GCST005038	lymphoid	Autoimmune	12	47802090	6.768115942028985	58	20	1.0	238	360838	525	exact_study	ENSG00000111424	VDR
+Asthma_Allergy_L2_chr10_6070k	Asthma_Allergy	GCST005038	lymphoid	Autoimmune	10	6070030	7.525773195876288	58	21	1.0	286	360838	525	same_disease_efo	ENSG00000134460	IL2RA
+Asthma_Allergy_L3_chr2_102324k	Asthma_Allergy	GCST005038	lymphoid	Autoimmune	2	102324851	14.86904761904762	58	56	1.0	1411	360838	525	none		
+Atrial_Fibrillation_L1_chr4_110780k	Atrial_Fibrillation	GCST006414	vascular_heart	Cardiovascular	4	110780642	45.1604938271605	58	57	1.0	929	1030836	525	none		
+Atrial_Fibrillation_L2_chr16_73019k	Atrial_Fibrillation	GCST006414	vascular_heart	Cardiovascular	16	73019123	20.30232558139535	58	46	1.0	834	1030836	525	none		
+Atrial_Fibrillation_L3_chr10_103582k	Atrial_Fibrillation	GCST006414	vascular_heart	Cardiovascular	10	103582915	17.07777777777778	58	20	1.0	499	1030836	525	none		
+Ischemic_Stroke_L1_chr6_1356k	Ischemic_Stroke	GCST005843	vascular_heart	Cardiovascular	6	1356681	5.942857142857142	58	56	1.0	1384	521612	525	same_disease_efo	ENSG00000054598	FOXC1
+Ischemic_Stroke_L2_chr4_110775k	Ischemic_Stroke	GCST005843	vascular_heart	Cardiovascular	4	110775495	8.166666666666668	58	54	1.0	815	521612	525	none		
+Ischemic_Stroke_L3_chr12_111446k	Ischemic_Stroke	GCST005843	vascular_heart	Cardiovascular	12	111446804	7.663265306122449	58	11	1.0	400	521612	525	none		
+Osteoarthritis_Hip_L1_chr12_27862k	Osteoarthritis_Hip	GCST007091	bone_stromal	Musculoskeletal	12	27862037	10.256756756756756	57	21	1.0	409	393873	525	exact_study	ENSG00000087494	PTHLH
+Osteoarthritis_Hip_L2_chr6_55772k	Osteoarthritis_Hip	GCST007091	bone_stromal	Musculoskeletal	6	55772142	5.940217391304348	26	2	1.0	96	393873	525	exact_study	ENSG00000112175	BMP5
+Osteoarthritis_Hip_L3_chr6_75454k	Osteoarthritis_Hip	GCST007091	bone_stromal	Musculoskeletal	6	75454873	8.157068062827225	58	57	1.0	1610	393873	525	none		
+Gout_Urate_L1_chr4_9942k	Gout_Urate	GCST001791	kidney	Metabolic	4	9942428	60.317460317460316	58	50	1.0	785	110347	525	exact_study	ENSG00000109667	SLC2A9
+Gout_Urate_L2_chr4_88124k	Gout_Urate	GCST001791	kidney	Metabolic	4	88124179	24.46808510638298	58	7	1.0	197	110347	525	exact_study	ENSG00000118777	ABCG2
+Gout_Urate_L3_chr2_27508k	Gout_Urate	GCST001791	kidney	Metabolic	2	27508073	14.0	57	4	1.0	1055	110347	525	none		
