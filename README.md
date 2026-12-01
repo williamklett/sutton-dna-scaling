@@ -48,6 +48,26 @@ Code, results, figures, and manuscript materials for **"Update Your Priors: Scal
 
 ---
 
+## Datasets Used
+
+- **GRCh38 (`hg38`) Human Reference Genome** (UCSC)
+- **Zoonomia `PhyloP-447way` & `PhyloP-241m`**
+- **UCSC `PhastCons-100way`**
+- **GENCODE v44 Basic (`GRCh38`)**
+- **ENCODE Registry of cCREs** (`PLS`, `pELS`, `dELS`, `CTCF`)
+- **Meuleman Pan-Tissue DNase I Hypersensitive Site (DHS) Index & ENCODE Organ DNase-seq**
+- **TraitGym** (`complex_traits_matched_9` & `mendelian_traits_matched_9`)
+- **NHGRI-EBI GWAS Catalog** (29 Harmonised European Clinical Disease GWAS)
+- **1000 Genomes Project High-Coverage Phased Panel** (`3,202` samples, EUR LD)
+- **Open Targets Genetics Gold-Standard Causal Genes**
+- **GeM-HD Age-at-Onset Modifier GWAS** (2019 & 2025)
+- **FUMA GWAS** (2022 & 2025 runs), **GTEx v8** brain eQTLs, & **PsychENCODE** brain eQTLs
+- **Post-Mortem HD Prefrontal Cortex RNA-seq (`GSE64810`)**
+- **Ensembl Variant Effect Predictor (`VEP`)**
+- **External Baseline Score Datasets:** `CADD v1.7`, `PolyFun Baseline-LF`, `AlphaGenome AVI`, `AlphaMissense`, `Borzoi`, `Enformer`, & `GPN-MSA`
+
+---
+
 ## Repository Structure
 
 ```text
