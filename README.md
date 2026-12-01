@@ -1,6 +1,6 @@
 # SUTTON: Scaling Laws in Human Genetics via Sparse Autoencoder Decomposition
 
-Code, results, figures, and manuscript materials for **"Update Your Priors: Scaling Laws Hold in Human Genetics — If You Decompose the Residual Stream"** (and the Princeton QCB 455 Huntington's Disease fine-mapping study).
+Code, results, figures, and manuscript materials for **"Update Your Priors: SAEs Uncover Hidden Scaling Laws in Human Genetics and Reach the Fine-Mapping Frontier"** (and the Princeton QCB 455 Huntington's Disease fine-mapping study).
 
 > **Core finding:** Entangled readouts from pretrained DNA language models (`absLLR`, isotropic `Dense L2`, and dense GWAS linear probes) obscure scaling on complex human traits. Decomposing a single frozen mid-layer with an unsupervised **BatchTopK Sparse Autoencoder (SAE)** and weighting latents solely on **odd chromosomes** via conservation (`PhyloP-447`) and open chromatin (`ENCODE DHS`) — with **zero GWAS labels** — unlocks log-linear compute scaling across **14 multi-species DNA LMs (4 architectures, 50M–40B)**, reaches SOTA-parity fine-mapping across **494 prospective tight-LD disease loci (29 diseases)**, and isolates **8 undiscovered Huntington's disease modifier candidates at `<1%` FPR** with explicit SAE regulatory mechanisms.
 
