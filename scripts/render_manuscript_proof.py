@@ -412,12 +412,12 @@ def main():
 </head>
 <body>
   <div class="title-block">
-    <div class="kicker">Working Preprint Proof · Manuscript Draft v4</div>
+    <div class="kicker">Working Preprint Proof · Manuscript Draft v6</div>
     <h1 class="paper-title">{title}</h1>
     <div class="authors">William Klett</div>
     <div class="affil">Department of Electrical and Computer Engineering · Quantitative and Computational Biology (QCB 455) · Princeton University</div>
     <div class="meta-links">
-      December 1, 2026 &nbsp;·&nbsp; Code, frozen weights, &amp; full tables:
+      December 2, 2026 &nbsp;·&nbsp; Code, frozen weights, &amp; full tables:
       <a href="https://github.com/williamklett/sutton-dna-scaling">github.com/williamklett/sutton-dna-scaling</a>
     </div>
   </div>

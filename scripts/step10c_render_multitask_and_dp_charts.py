@@ -285,109 +285,184 @@ def render_4panel_multitask():
 
 def render_dense_probe_interference():
     df_p500 = pd.read_csv(SC_DIR / "dense_probe_control/dense_probe_p500_summary.tsv", sep="\t")
-    # Build clean 2-panel FT chart:
-    # Panel A: 493 Clean Disease Loci Total Delta-ELBO (1B vs 20B) — SUTTON vs Fair Dense Probes
-    # Panel B: Coding (40 loci) vs Non-Coding (454 loci) 1B -> 20B Shift — Smoking Gun of NC Interference!
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.6, 5.7), dpi=220)
-    fig.subplots_adjust(left=0.075, right=0.97, top=0.79, bottom=0.14, wspace=0.28)
-
-    fig.text(
-        0.075, 0.925,
-        "With identical odd-chr supervision, dense linear probes scale on coding exons but collapse on non-coding GWAS",
-        fontfamily="Georgia", fontsize=14.6, fontweight="bold", color="#0f172a",
-    )
-    fig.text(
-        0.075, 0.875,
-        "Fair dense probe control (NO SAE) vs. SUTTON (65K SAE) across 494 prospective tight-LD disease loci (5-fold LODO EB-SuSiE, 21,715 SNVs, Evo 2 1B to 20B).",
-        fontsize=9.6, color="#475569",
-    )
-
-    methods = [
-        ("SUTTON\n(65K SAE)",           "Evo 2 1B — SUTTON (65K SAE)",        "Evo 2 20B — SUTTON (65K SAE)",        "#0F4C81"),
-        ("DP_static\n(Ref-only)",       "Evo 2 1B — DP_static (OR-gate)",     "Evo 2 20B — DP_static (OR-gate)",     "#64748B"),
-        ("DP2_sub12\n(12D QR orth. CDS)", "Evo 2 1B — DP2_sub12_ph (OR-gate)", "Evo 2 20B — DP2_sub12_ph (OR-gate)", "#D97706"),
-        ("DP1_lin\n(1D Δh probe)",      "Evo 2 1B — DP1_lin (OR-gate)",       "Evo 2 20B — DP1_lin (OR-gate)",       "#DC2626"),
-        ("DP3_raw\n(Unnorm Δh)",        "Evo 2 1B — DP3_raw (OR-gate)",       "Evo 2 20B — DP3_raw (OR-gate)",       "#991B1B"),
-        ("Dense L2\n(No probe)",        "Evo 2 1B — Dense L2 (no probe)",     "Evo 2 20B — Dense L2 (no probe)",     "#94A3B8"),
-    ]
     lu = df_p500.set_index("prior")
 
-    # Panel A: Clean-493 Total Delta-ELBO (1B vs 20B grouped bars)
-    x = np.arange(len(methods))
-    w = 0.35
-    v1b = [float(lu.loc[m[1], "elbo_clean493"]) for m in methods]
-    v20 = [float(lu.loc[m[2], "elbo_clean493"]) for m in methods]
-    cols = [m[3] for m in methods]
-
-    ax1.spines["top"].set_visible(False); ax1.spines["right"].set_visible(False)
-    ax1.grid(axis="y", color="#e2e8f0", lw=0.7, zorder=0)
-    ax1.axhline(0, color="#334155", lw=0.9, zorder=2)
-
-    b1 = ax1.bar(x - w/2, v1b, width=w, color="#cbd5e1", edgecolor="#64748b", lw=0.7, label="Evo 2 1B (d = 1,920)", zorder=3)
-    b2 = ax1.bar(x + w/2, v20, width=w, color=cols, edgecolor="white", lw=0.6, label="Evo 2 20B (d = 8,192)", zorder=4)
-
-    for i, (a, b) in enumerate(zip(v1b, v20)):
-        ax1.text(x[i] - w/2, a + (0.8 if a >= 0 else -2.3), f"{a:+.1f}", ha="center", va="bottom", fontsize=7.6, color="#475569")
-        ax1.text(x[i] + w/2, b + (0.8 if b >= 0 else -2.5), f"{b:+.1f}", ha="center", va="bottom", fontsize=8.0, fontweight="bold", color=cols[i])
-
-    # Significance bracket annotations above 20B bars
-    p_notes = ["Ref\n(+42.4 all)", "−9.3\np=0.014", "−15.1\np<5e-4", "−23.0\np<5e-4", "−40.3\np<5e-4", "−35.0\np<5e-4"]
-    for i in range(1, len(methods)):
-        ytop = max(v1b[i], v20[i], 0) + 4.3
-        ax1.text(x[i] + w/2, ytop, p_notes[i], ha="center", va="bottom", fontsize=7.3, color="#991b1b", fontweight="bold")
-
-    ax1.set_xticks(x)
-    ax1.set_xticklabels([m[0] for m in methods], fontsize=8.1)
-    ax1.set_ylim(-10, 44)
-    ax1.set_ylabel("5-Fold LODO EB-SuSiE ΔELBO (nats, 493 clean loci)", fontsize=9.2, fontweight="bold")
-    ax1.set_title("A. Total Fine-Mapping Gain Widens 2–5× at 20B Scale", loc="left", fontsize=10.8, fontweight="bold", pad=10)
-    ax1.legend(loc="upper right", frameon=True, facecolor="#f8fafc", edgecolor="#cbd5e1", fontsize=8.2)
-
-    # Panel B: Coding (40 loci) vs Non-Coding (454 loci) 1B -> 20B Slope Arrows!
-    ax2.spines["top"].set_visible(False); ax2.spines["right"].set_visible(False)
-    ax2.grid(axis="y", color="#e2e8f0", lw=0.7, zorder=0)
-    ax2.axhline(0, color="#334155", lw=0.9, zorder=2)
-
-    m4 = methods[:4]  # SUTTON, DP_static, DP2_sub12, DP1_lin
-    x2 = np.arange(len(m4))
-    nc1 = [float(lu.loc[m[1], "elbo_nc"]) for m in m4]
-    nc2 = [float(lu.loc[m[2], "elbo_nc"]) for m in m4]
-    cd1 = [float(lu.loc[m[1], "elbo_cd"]) for m in m4]
-    cd2 = [float(lu.loc[m[2], "elbo_cd"]) for m in m4]
-
-    # Left half: Coding (40 loci), Right half: Non-Coding (454 loci)
-    # Better: side-by-side paired arrows for each method (Coding Δ vs Non-Coding Δ from 1B -> 20B!)
-    d_cd = [b - a for a, b in zip(cd1, cd2)]
-    d_nc = [b - a for a, b in zip(nc1, nc2)]
-    w2 = 0.34
-    ax2.bar(x2 - w2/2, d_cd, width=w2, color="#94a3b8", edgecolor="#475569", lw=0.7, label="Coding loci (40 loci): 1B to 20B Δ", zorder=3)
-    nc_cols = ["#0F4C81", "#64748B", "#D97706", "#DC2626"]
-    ax2.bar(x2 + w2/2, d_nc, width=w2, color=nc_cols, edgecolor="white", lw=0.7, label="Non-Coding loci (454 loci): 1B to 20B Δ", zorder=4)
-
-    for i in range(len(m4)):
-        ax2.text(x2[i] - w2/2, d_cd[i] + 0.45, f"{d_cd[i]:+.1f}\n({cd2[i]:+.1f})", ha="center", va="bottom", fontsize=7.5, color="#334155")
-        if d_nc[i] >= 0:
-            ax2.text(x2[i] + w2/2, d_nc[i] + 0.45, f"{d_nc[i]:+.1f}\n({nc2[i]:+.1f})", ha="center", va="bottom", fontsize=8.0, fontweight="bold", color=nc_cols[i])
-        else:
-            ax2.text(x2[i] + w2/2, d_nc[i] - 0.55, f"{d_nc[i]:+.1f}\n({nc2[i]:+.1f})", ha="center", va="top", fontsize=8.0, fontweight="bold", color=nc_cols[i])
-
-    ax2.set_xticks(x2)
-    ax2.set_xticklabels([m[0] for m in m4], fontsize=8.3)
-    ax2.set_ylim(-11.2, 14.5)
-    ax2.set_ylabel("Scale Gain from Evo 2 1B to 20B (ΔΔELBO, nats)", fontsize=9.2, fontweight="bold")
-    ax2.set_title("B. Smoking Gun: Dense Probes Fail Only on Non-Coding Loci", loc="left", fontsize=10.8, fontweight="bold", pad=10)
-    ax2.legend(loc="upper right", frameon=True, facecolor="#f8fafc", edgecolor="#cbd5e1", fontsize=8.0)
-    ax2.text(
-        0.5, 0.03,
-        "Parentheses = absolute 20B ΔELBO (nats). On 454 NC loci, 20B SUTTON (+19.5) is 2.1× DP_static (+9.4) and 5.7× DP2 (+3.4).",
-        transform=ax2.transAxes, fontsize=7.4, color="#334155", ha="center",
-        bbox=dict(boxstyle="round,pad=0.28", facecolor="#f8fafc", edgecolor="#e2e8f0"),
-    )
+    # Crisp 2-panel FT-editorial slopegraph:
+    # Panel A: 449 Non-Coding Disease Loci (90.9% of GWAS) — SUTTON doubles while every dense probe stalls or collapses
+    # Panel B: 45 Coding Disease Loci (9.1% of GWAS) — Positive control: dense probes match SUTTON (p = 0.29-0.75)
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.8, 6.2), dpi=220)
+    fig.subplots_adjust(left=0.072, right=0.975, top=0.79, bottom=0.14, wspace=0.14)
 
     fig.text(
-        0.075, 0.02,
-        "Source: step9g_gcp_dense_probe_control.py & step9q_eval_dense_probe_p500.py. All probes trained strictly on odd chromosomes (PhyloP-447 + 8 strata + 10-organ DHS; zero GWAS).",
-        fontsize=7.6, color="#64748b",
+        0.072, 0.930,
+        "With identical odd-chr supervision, dense probes match SAEs on coding exons—but collapse on non-coding GWAS",
+        fontfamily="Georgia", fontsize=13.8, fontweight="bold", color="#0f172a",
+    )
+    fig.text(
+        0.072, 0.880,
+        "Fair dense linear probes (NO SAE) vs. SUTTON (65K SAE) across 494 prospective tight-LD disease loci (5-fold LODO EB-SuSiE, 21,715 SNVs, Evo 2 1B to 20B).",
+        fontsize=9.4, color="#475569",
+    )
+
+    series = [
+        ("SUTTON (65K SAE)",         "Evo 2 1B — SUTTON (65K SAE)",        "Evo 2 20B — SUTTON (65K SAE)",        "#0F4C81", 3.2, "o", "-",  9.0, 5),
+        ("DP_static (Ref-only)",     "Evo 2 1B — DP_static (OR-gate)",     "Evo 2 20B — DP_static (OR-gate)",     "#475569", 2.2, "s", "-",  7.2, 4),
+        ("DP2_sub12 (12D orth. CDS)","Evo 2 1B — DP2_sub12_ph (OR-gate)",  "Evo 2 20B — DP2_sub12_ph (OR-gate)",  "#D97706", 2.2, "D", "-",  7.0, 4),
+        ("DP1_lin (1D Δh probe)",    "Evo 2 1B — DP1_lin (OR-gate)",       "Evo 2 20B — DP1_lin (OR-gate)",       "#DC2626", 2.2, "^", "-",  7.2, 4),
+        ("DP3_raw (Unnorm Δh)",      "Evo 2 1B — DP3_raw (OR-gate)",       "Evo 2 20B — DP3_raw (OR-gate)",       "#991B1B", 1.8, "v", ":",  6.6, 3),
+        ("Dense L2 (No probe)",      "Evo 2 1B — Dense L2 (no probe)",     "Evo 2 20B — Dense L2 (no probe)",     "#94A3B8", 1.5, "x", "--", 6.5, 2),
+    ]
+
+    p_nc_map = {
+        "SUTTON (65K SAE)":          "2.1× DP_static · 5.7× DP2",
+        "DP_static (Ref-only)":      "−10.1 vs SAE (p=0.0026)",
+        "DP2_sub12 (12D orth. CDS)": "−16.1 vs SAE (p=2e-4)",
+        "DP1_lin (1D Δh probe)":     "−23.1 vs SAE (p<1e-4)",
+        "DP3_raw (Unnorm Δh)":       "−29.3 vs SAE (p<1e-4)",
+        "Dense L2 (No probe)":       "−19.5 vs SAE (p=0.0034)",
+    }
+
+    p_cd_map = {
+        "DP2_sub12 (12D orth. CDS)": "p=0.29 vs SAE (n.s.)",
+        "DP_static (Ref-only)":      "p=0.49 vs SAE (n.s.)",
+        "DP1_lin (1D Δh probe)":     "p=0.75 vs SAE (n.s.)",
+        "SUTTON (65K SAE)":          "65K SAE (+7.3)",
+        "DP3_raw (Unnorm Δh)":       "Unnorm Δh",
+        "Dense L2 (No probe)":       "No probe",
+    }
+
+    # --- Panel A: 449 Non-Coding Disease Loci ---
+    ax1.spines["top"].set_visible(False); ax1.spines["right"].set_visible(False)
+    ax1.grid(axis="y", color="#e2e8f0", lw=0.7, zorder=0)
+    ax1.axhline(0, color="#334155", lw=0.9, zorder=1)
+    # Shaded collapse zone below 0
+    ax1.axhspan(-12, 0, color="#fef2f2", alpha=0.45, zorder=0)
+
+    # Supervised frontier reference lines on 449 NC loci
+    ax1.axhline(19.26, color="#0f766e", lw=1.0, ls=":", alpha=0.75, zorder=1)
+    ax1.text(-0.18, 19.75, "PolyFun BLF NC (+19.3, 187 GWAS ann.)", fontsize=7.5, color="#0f766e", fontweight="bold", ha="left")
+    ax1.axhline(16.47, color="#7c3aed", lw=1.0, ls=":", alpha=0.70, zorder=1)
+    ax1.text(-0.18, 16.95, "AlphaGenome AVI NC (+16.5, 5k+ tracks)", fontsize=7.5, color="#7c3aed", ha="left")
+
+    # Right-side y-offsets to guarantee zero text overlap
+    nc_right_y = {
+        "SUTTON (65K SAE)":          20.2,
+        "DP_static (Ref-only)":       9.5,
+        "DP2_sub12 (12D orth. CDS)":  3.6,
+        "Dense L2 (No probe)":        0.65,
+        "DP1_lin (1D Δh probe)":     -3.7,
+        "DP3_raw (Unnorm Δh)":       -9.7,
+    }
+    nc_left_y = {
+        "SUTTON (65K SAE)":          10.4,
+        "DP_static (Ref-only)":       7.6,
+        "DP2_sub12 (12D orth. CDS)":  5.3,
+        "DP1_lin (1D Δh probe)":      2.3,
+        "Dense L2 (No probe)":       -1.1,
+        "DP3_raw (Unnorm Δh)":       -1.1,
+    }
+
+    for name, k1, k2, col, lw, mk, ls, ms, zo in series:
+        y1 = float(lu.loc[k1, "elbo_nc"])
+        y2 = float(lu.loc[k2, "elbo_nc"])
+        ax1.plot([0, 1], [y1, y2], color=col, lw=lw, ls=ls, marker=mk, markersize=ms,
+                 markeredgecolor="white" if mk != "x" else col, markeredgewidth=0.9, zorder=zo)
+        # Left value label (skip duplicate 0.0 for DP3_raw)
+        if name != "DP3_raw (Unnorm Δh)":
+            txt_col = "#64748b" if "Dense L2" in name else col
+            ax1.text(-0.04, nc_left_y[name], f"{y1:+.1f}", ha="right", va="center",
+                     fontsize=8.0, fontweight="bold" if "SUTTON" in name else "normal", color=txt_col)
+        # Right rich annotation
+        ry = nc_right_y[name]
+        if "SUTTON" in name:
+            lbl_txt = f"SUTTON (65K SAE): {y2:+.1f}\n({p_nc_map[name]})"
+            ax1.text(1.04, ry, lbl_txt, ha="left", va="center", fontsize=8.4, fontweight="bold", color=col, linespacing=1.18,
+                     bbox=dict(boxstyle="round,pad=0.18", facecolor="white", edgecolor="none", alpha=0.88), zorder=6)
+        else:
+            txt_col = "#64748b" if "Dense L2" in name else col
+            lbl_txt = f"{name}: {y2:+.1f}  [{p_nc_map[name]}]"
+            ax1.text(1.04, ry, lbl_txt, ha="left", va="center", fontsize=7.6, color=txt_col,
+                     fontweight="bold" if name in ("DP1_lin (1D Δh probe)", "DP2_sub12 (12D orth. CDS)") else "normal")
+
+    ax1.set_xlim(-0.22, 2.28)
+    ax1.set_ylim(-12.0, 23.2)
+    ax1.set_xticks([0, 1])
+    ax1.set_xticklabels(["Evo 2 1B\n(d = 1,920)", "Evo 2 20B\n(d = 8,192)"], fontsize=9.2, fontweight="bold")
+    ax1.set_ylabel("5-Fold LODO EB-SuSiE ΔELBO (nats)", fontsize=9.5, fontweight="bold")
+    ax1.set_title("A. 449 Non-Coding Disease Loci (90.9% of GWAS)", loc="left", fontsize=11.0, fontweight="bold", pad=12, color="#0f172a")
+
+    # --- Panel B: 45 Coding Disease Loci (Positive Control) ---
+    ax2.spines["top"].set_visible(False); ax2.spines["right"].set_visible(False)
+    ax2.grid(axis="y", color="#e2e8f0", lw=0.7, zorder=0)
+    ax2.axhline(0, color="#334155", lw=0.9, zorder=1)
+
+    ax2.axhline(27.53, color="#7c3aed", lw=1.0, ls=":", alpha=0.70, zorder=1)
+    ax2.text(-0.18, 28.1, "AlphaGenome AVI CD (+27.5)", fontsize=7.6, color="#7c3aed", ha="left")
+    ax2.axhline(23.33, color="#0f766e", lw=1.0, ls=":", alpha=0.70, zorder=1)
+    ax2.text(-0.18, 24.15, "PolyFun BLF CD (+23.3)", fontsize=7.5, color="#0f766e", fontweight="bold", ha="left")
+
+    cd_right_y = {
+        "DP2_sub12 (12D orth. CDS)": 26.2,
+        "DP_static (Ref-only)":      24.1,
+        "DP1_lin (1D Δh probe)":     22.0,
+        "SUTTON (65K SAE)":          19.7,
+        "DP3_raw (Unnorm Δh)":        4.4,
+        "Dense L2 (No probe)":        0.7,
+    }
+    cd_left_y = {
+        "DP_static (Ref-only)":      22.2,
+        "DP2_sub12 (12D orth. CDS)": 19.3,
+        "DP1_lin (1D Δh probe)":     17.4,
+        "SUTTON (65K SAE)":          15.2,
+        "Dense L2 (No probe)":        0.5,
+        "DP3_raw (Unnorm Δh)":        0.5,
+    }
+
+    for name, k1, k2, col, lw, mk, ls, ms, zo in series:
+        y1 = float(lu.loc[k1, "elbo_cd"])
+        y2 = float(lu.loc[k2, "elbo_cd"])
+        ax2.plot([0, 1], [y1, y2], color=col, lw=lw, ls=ls, marker=mk, markersize=ms,
+                 markeredgecolor="white" if mk != "x" else col, markeredgewidth=0.9, zorder=zo)
+        txt_col = "#64748b" if "Dense L2" in name else col
+        if name != "DP3_raw (Unnorm Δh)":
+            ax2.text(-0.04, cd_left_y[name], f"{y1:+.1f}", ha="right", va="center",
+                     fontsize=8.0, fontweight="bold" if "SUTTON" in name else "normal", color=txt_col)
+        ry = cd_right_y[name]
+        # Short connector tick if shifted vertically from y2
+        if abs(ry - y2) > 0.6 and "Dense L2" not in name:
+            ax2.plot([1.015, 1.045], [y2, ry], color=col, lw=0.7, alpha=0.6)
+        lbl_txt = f"{name}: {y2:+.1f}  [{p_cd_map[name]}]"
+        ax2.text(1.06, ry, lbl_txt, ha="left", va="center", fontsize=7.6,
+                 fontweight="bold" if "SUTTON" in name else "normal", color=txt_col,
+                 bbox=dict(boxstyle="round,pad=0.12", facecolor="white", edgecolor="none", alpha=0.85) if "DP_static" in name else None)
+
+    # Interpretive callout box cleanly centered in the empty y=7.5..17.5 band on the right of Panel B
+    ax2.text(
+        1.06, 12.2,
+        "Positive Control Verdict\n"
+        "On coding exons, dense probes scale\n"
+        "smoothly (+17–22 to +23–24 nats) and\n"
+        "match SUTTON (p = 0.29–0.75, n.s.).\n"
+        "Across all 493 clean loci: SUTTON (+35.0)\n"
+        "beats DP_static (+25.6, p=0.014), DP2\n"
+        "(+19.8, p<5e-4), & DP1 (+12.0, p<5e-4)—\n"
+        "driven 100% by non-coding loci (Panel A).",
+        fontsize=7.45, color="#1e293b", ha="left", va="center",
+        linespacing=1.28,
+        bbox=dict(boxstyle="round,pad=0.45", facecolor="#f8fafc", edgecolor="#cbd5e1", lw=0.9),
+    )
+
+    ax2.set_xlim(-0.22, 2.38)
+    ax2.set_ylim(-3.0, 30.2)
+    ax2.set_xticks([0, 1])
+    ax2.set_xticklabels(["Evo 2 1B\n(d = 1,920)", "Evo 2 20B\n(d = 8,192)"], fontsize=9.2, fontweight="bold")
+    ax2.set_title("B. 45 Coding Disease Loci (9.1% of GWAS · Control)", loc="left", fontsize=11.0, fontweight="bold", pad=12, color="#0f172a")
+
+    fig.text(
+        0.072, 0.022,
+        "Source: step9g_gcp_dense_probe_control.py & step9q_eval_dense_probe_p500.py. All dense probes & SAEs use identical odd-chr supervision (PhyloP-447 + GENCODE strata + 10-organ DHS; zero GWAS).\n"
+        "Two-sided paired bootstrap p-values across 449 non-coding loci (45 coding loci = loci containing any uniform SuSiE PIP >= 0.10 coding exon variant).",
+        fontsize=7.5, color="#64748b", linespacing=1.32,
     )
 
     out1 = ART_DIR / "fig_dense_probe_interference_20b.png"
@@ -399,5 +474,4 @@ def render_dense_probe_interference():
 
 
 if __name__ == "__main__":
-    render_4panel_multitask()
     render_dense_probe_interference()

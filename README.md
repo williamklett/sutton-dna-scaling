@@ -16,20 +16,21 @@ Code, results, figures, and manuscript materials for **"Update Your Priors: SAEs
 - Across all `14` multi-species models: `R² = 0.55` (`r = +0.74, p = 2.4e-3`) in AUROC and `R² = 0.47` (`p = 6.5e-3`) in AUPRC; within **Evo 2 (`1B → 7B → 20B/40B`)**: `R² = 0.97` AUROC (`0.604 → 0.628`) and `R² = 0.999` AUPRC (`0.146 → 0.167`).
 - Outperforms TraitGym's published GWAS-trained `Evo 2 40B Sup. LogReg` by **`+0.069` AUROC (`p < 0.0005`)** and **`+0.030` AUPRC** with **0 GWAS labels**, and beats alignment-based `GPN-Star-P243` (`0.6237`) and `GPN-Star-V100` (`0.6186`) while closing **94%** of the AUROC gap to `GPN-Star-M447` (`0.6406`) with **zero alignments** (beating `GPN-Star-M447` across the `91.1%` non-ultra-conserved variants with `PhyloP-M447 ≤ 1.0`, `0.5898` vs `0.5776`).
 
-![With identical odd-chr supervision, dense linear probes scale on coding exons but collapse on non-coding GWAS](figures/poster/fig_dense_probe_interference_20b.png)
+![With identical odd-chr supervision, dense probes match SAEs on coding exons—but collapse on non-coding GWAS](figures/poster/fig_dense_probe_interference_20b.png)
 
-- **Fair Dense Probe Knockout (`1B → 20B`, 494 tight-LD disease loci):** Giving linear probes on the dense residual stream the *exact same* odd-chromosome supervision (`PhyloP` + `ENCODE DHS` + `GENCODE`) reveals a sharp structural split: on the `40` coding loci, dense probes scale up (`DP1_lin +17.42 → +23.34`, `DP2 +19.30 → +24.23`), whereas on the **`454` non-coding loci (`92%` of GWAS)** every dense perturbation probe collapses with scale (`DP1_lin +1.90 → −3.60`, `DP2 +5.32 → +3.43`, `DP_static` flat `+8.95 → +9.39`), while `SUTTON` more than doubles (`+9.16 → +19.49`, beating all dense probes on 493 clean loci, `p = 0.013` to `< 5e-4`).
+- **Fair Dense Probe Control (`1B → 20B`, 494 tight-LD disease loci):** Giving linear probes on the dense residual stream the *exact same* odd-chromosome supervision (`PhyloP` + `ENCODE DHS` + `GENCODE`) exposes a sharp mechanistic split:
+  - **Positive control (`45` coding loci, `9.1%` of GWAS):** Dense probes scale cleanly (`+17–22 → +23–24` nats) and are statistically indistinguishable from `SUTTON` (`+22.9`, `p = 0.29–0.75`).
+  - **Non-coding collapse (`449` non-coding loci, `90.9%` of GWAS):** Every dense perturbation probe stalls or goes negative with scale (`DP_static` flat `+9.0 → +9.4, p = 0.0026`; `DP2_sub12 +5.3 → +3.4, p = 2e-4`; `DP1_lin +1.9 → −3.6, p < 1e-4`; `DP3_raw 0.0 → −9.8, p < 1e-4`), while **`SUTTON` more than doubles (`+9.2 → +19.5` nats)**, matching `PolyFun BLF NC` (`+19.3`) and passing `AlphaGenome AVI NC` (`+16.5`).
 
 ---
 
-### 2. Zero-Shot Multi-Task Scaling Across 4 Orthogonal Human-Genetics Regimes (`16` Frozen SAEs)
+### 2. Scope & Boundary Conditions (Zero-Shot Transfer to `7,035` Non-GWAS SNVs)
 
-![Zero-shot frozen SAEs uncover compute scaling across four orthogonal human-genetics regimes](figures/poster/fig_multitask_4panel_scaling.png)
-
-- Reusing the **exact 16 frozen odd-chromosome SAEs** (`0` retraining, `0` task labels) on `7,035` held-out even-chromosome / `chrX` variants uncovers compute scaling across three independent external benchmarks:
-  - **TraitGym Mendelian Non-Coding (`N = 1,240`, 124 OMIM):** Frozen `SUTTON` AUPRC scales `R² = 0.674` (`p = 3.2e-4`); unnormalized `regDom_mag` scales AUROC `R² = 0.711` (`p = 1.5e-4`) and AUPRC `R² = 0.794` (`p = 1.9e-5`, `20B = 0.350`); `orig_ph03_mag` beats `Dense L2` on `15/16` models and `-LLR` on `14/15` models.
-  - **CAGI5 / Kircher Wet-Lab Saturation-Mutagenesis MPRA (`N = 1,949`, 8 promoters/enhancers):** Raw `absLLR` is flat (`R² = 0.000, p = 0.985`); frozen SAE `regDom_mag` recovers **`R² = 0.774` (`p = 3.3e-5`)** across all 14 multi-species models and **`R² = 0.973`** across `Evo 2` (`0.204 → 0.299`). *(Inside fixed active elements, unnormalized SAE magnitude outperforms share-normalized `SUTTON`, and isotropic `Dense L2` also scales at `R² = 0.526`.)*
-  - **GTEx v8 Fine-Mapped Causal eQTLs (`N = 3,854`, 49 tissues, eQTL Catalogue r7):** Raw `absLLR` sits at chance (`0.481–0.508`); frozen SAE `nc_dhs_mag` beats `absLLR` on `15/15` models and `Dense L2` on `15/16` overall (`16/16` on TSS-proximal, median `+0.048`), scaling significantly across all 14 models (All `R² = 0.376, p = 0.020`; TSS-proximal `R² = 0.408, p = 0.014`, `Evo 2 regDom_mag R² = 0.960` while `Dense L2` is flat at `0.507`).
+Evaluating the exact same `16` frozen odd-chromosome SAEs zero-shot across three non-GWAS regimes maps precisely **where sparse decomposition is essential—and where it is not**:
+- **Genome-wide complex non-coding GWAS (`TraitGym Complex` & `494` loci):** Core regime—both `absLLR` and `Dense L2` fail, dense probes collapse on non-coding loci at `20B`, and `SUTTON` is essential (`16/16` models lifted).
+- **Rare Mendelian purifying selection (`TraitGym Mendelian NC`, `N = 1,240`, 124 OMIM):** Plain signed `−LLR` already scales well in 1-bp causal models (`Evo 2 40B = 0.824`); frozen SAEs (`regDom_mag` `R² = 0.71` ROC / `0.79` PR) primarily rescue masked 6-mer models (`NT-v1 2.5B`: `0.519 → 0.731`) where `−LLR` breaks.
+- **Pre-selected active promoters/enhancers (`CAGI5 MPRA`, `N = 1,949`, 8 elements):** Assay filtering already strips out genome-wide repeat/intergenic background; `absLLR` remains dead (`R² = 0.000`), while isotropic `Dense L2` (`R² = 0.53`, `20B = 0.298`) already tracks local motif disruption alongside unnormalized `regDom_mag` (`R² = 0.77`, `Evo 2 R² = 0.97`, `20B = 0.299`).
+- **TSS-distance-matched common eQTLs (`GTEx v8`, `N = 3,854`, 49 tissues):** Frozen SAEs beat `absLLR` (`15/15`) and proximal `Dense L2` (`16/16`, `R² = 0.38–0.41, p ≤ 0.020`), **but plateau at `0.54–0.55` AUROC**, directly confirming the expression-supervision ceiling for unsupervised DNA LMs.
 
 ---
 
@@ -89,11 +90,11 @@ Code, results, figures, and manuscript materials for **"Update Your Priors: SAEs
 
 ```text
 ├── docs/
-│   ├── PAPER_DRAFT_v1.md                  # Full manuscript draft (v5) with verified tables & 8 figures
-│   ├── SUTTON_Manuscript_Proof_v2.pdf     # Typeset 22-page manuscript proof PDF
+│   ├── PAPER_DRAFT_v1.md                  # Full manuscript draft (v6) with verified tables & 7 main figures
+│   ├── SUTTON_Manuscript_Proof_v2.pdf     # Typeset 20-page manuscript proof PDF
 │   └── HD_FUMA_vs_SUTTON_SAE_Report.md    # Detailed Huntington's Disease FUMA vs. SUTTON audit
 ├── figures/
-│   ├── poster/                            # 7 final FT-editorial manuscript & poster figures (white background)
+│   ├── poster/                            # 6 final FT-editorial manuscript & poster figures (white background)
 │   └── supporting/                        # Supporting multi-family scaling, ΔELBO, & GSE64810 GSEA figures
 ├── scripts/                               # Complete end-to-end training, evaluation, & plotting pipeline
 │   ├── step6c_train_evo2_20b_human_sae.py # Odd-chr BatchTopK SAE training
