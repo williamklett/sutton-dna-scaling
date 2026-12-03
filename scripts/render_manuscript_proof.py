@@ -11,9 +11,9 @@ DOCS_DIR = Path("/Users/williamklett/Documents/ChatGPT/QCB 455/experiments/hd_on
 DOCS_DIR.mkdir(parents=True, exist_ok=True)
 
 MD_PATH = ART_DIR / "PAPER_DRAFT_v1.md"
-HTML_PATH = ART_DIR / "scratch/SUTTON_Manuscript_Proof_v1.html"
-PDF_ART = ART_DIR / "SUTTON_Manuscript_Proof_v1.pdf"
-PDF_DOCS = DOCS_DIR / "SUTTON_Manuscript_Proof_v1.pdf"
+HTML_PATH = ART_DIR / "scratch/SUTTON_Manuscript_Proof_v2.html"
+PDF_ART = ART_DIR / "SUTTON_Manuscript_Proof_v2.pdf"
+PDF_DOCS = DOCS_DIR / "SUTTON_Manuscript_Proof_v2.pdf"
 
 
 def latex_to_html_math(expr: str) -> str:
@@ -28,6 +28,7 @@ def latex_to_html_math(expr: str) -> str:
     s = re.sub(r"\\text\{([^{}]+)\}", r'<span class="rm">\1</span>', s)
     s = re.sub(r"\\operatorname\{([^{}]+)\}", r'<span class="op">\1</span>', s)
     s = re.sub(r"\\mathbf\{([^{}]+)\}", r"<b>\1</b>", s)
+    s = re.sub(r"\\boldsymbol\{([^{}]+)\}", r"<b>\1</b>", s)
     s = re.sub(r"\\overline\{([^{}]+)\}", r'<span class="ovl">\1</span>', s)
     s = re.sub(r"\\bar\{([^{}]+)\}", r'<span class="ovl">\1</span>', s)
     s = re.sub(r"\\mathbb\{I\}", '<b class="rm">1</b>', s)
@@ -65,11 +66,21 @@ def latex_to_html_math(expr: str) -> str:
         (r"\perp", "&perp;"),
         (r"\in", "&isin;"),
         (r"\Delta", "&Delta;"),
+        (r"\alpha", "&alpha;"),
         (r"\tau", "&tau;"),
         (r"\beta", "&beta;"),
         (r"\mu", "&mu;"),
+        (r"\sigma", "&sigma;"),
         (r"\rho", "&rho;"),
+        (r"\dots", "&hellip;"),
+        (r"\ldots", "&hellip;"),
+        (r"\text{–}", "&ndash;"),
         (r"\|", "&#8214;"),
+        (r"\lVert", "&#8214;"),
+        (r"\rVert", "&#8214;"),
+        (r"\lvert", "&#124;"),
+        (r"\rvert", "&#124;"),
+        (r"|", "&#124;"),
         (r"\{", "{"),
         (r"\}", "}"),
     ]
@@ -92,8 +103,8 @@ def preprocess_markdown(md_text: str) -> tuple:
             break
     body = "\n".join(lines[body_start:])
 
-    # Ensure blank line before list items after ':' so Python-Markdown creates proper <ul>/<ol>
-    body = re.sub(r"(:\s*)\n([ \t]*(?:- |\* |\d+\. ))", r"\1\n\n\2", body)
+    # Ensure blank line before top-level list items after ':' (never break indented nested sub-bullets!)
+    body = re.sub(r"(:\s*)\n((?:- |\* |\d+\. ))", r"\1\n\n\2", body)
 
     # Protect code spans (`...`) before math parsing
     code_spans = []
@@ -148,7 +159,7 @@ CSS = """
   size: letter;
   margin: 0.72in 0.68in 0.76in 0.68in;
   @top-left {
-    content: "UPDATE YOUR PRIORS: SAEs UNCOVER HIDDEN SCALING LAWS IN HUMAN GENETICS";
+    content: "SPARSE AUTOENCODERS REVEAL HIDDEN REGULATORY SCALING IN GENOMIC LANGUAGE MODELS";
     font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
     font-size: 7.2pt;
     letter-spacing: 0.04em;
@@ -376,8 +387,8 @@ figure.fig-block figcaption {
   text-align: left;
   padding: 0 2pt;
 }
-.refs ul { list-style: none; padding-left: 0; font-size: 8.4pt; line-height: 1.38; }
-.refs li { padding-left: 14pt; text-indent: -14pt; margin-bottom: 3pt; }
+.refs ul { list-style: none; padding-left: 0; font-size: 8.1pt; line-height: 1.33; }
+.refs li { padding-left: 14pt; text-indent: -14pt; margin-bottom: 2.0pt; }
 """
 
 
@@ -388,7 +399,7 @@ def main():
 
     # Wrap Abstract section nicely inside .abstract-box
     body_html = re.sub(
-        r"<h2>Abstract</h2>\s*(<p>.*?</p>)\s*<hr\s*/?>",
+        r"<h2>Abstract</h2>\s*(.*?)<hr\s*/?>",
         r'<div class="abstract-box"><h2>Abstract</h2>\1</div>',
         body_html,
         count=1,
@@ -412,12 +423,12 @@ def main():
 </head>
 <body>
   <div class="title-block">
-    <div class="kicker">Working Preprint Proof · Manuscript Draft v6</div>
+    <div class="kicker">Working Preprint Proof · Manuscript Draft v8</div>
     <h1 class="paper-title">{title}</h1>
     <div class="authors">William Klett</div>
     <div class="affil">Department of Electrical and Computer Engineering · Quantitative and Computational Biology (QCB 455) · Princeton University</div>
     <div class="meta-links">
-      December 2, 2026 &nbsp;·&nbsp; Code, frozen weights, &amp; full tables:
+      December 3, 2026 &nbsp;·&nbsp; Code, frozen weights, &amp; full tables:
       <a href="https://github.com/williamklett/sutton-dna-scaling">github.com/williamklett/sutton-dna-scaling</a>
     </div>
   </div>

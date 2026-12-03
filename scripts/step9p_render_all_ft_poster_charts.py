@@ -269,7 +269,7 @@ def render_chart1():
              fontsize=8.2, color=FT_MUTED, fontweight="bold")
     ax2.text(0.03, 0.955,
              f"SUTTON SAE (14 models, 4 arch): R² = {res_s.rvalue**2:.2f} (r = {res_s.rvalue:+.2f}, p = {res_s.pvalue:.1e}, {res_s.slope:+.3f}/dec)\n"
-             f"Evo 2 family alone (1B → 7B → 40B): R² = {res_evo.rvalue**2:.2f} AUROC · R² = 0.999 AUPRC",
+             f"Evo 2 1B → 20B* paired bootstrap: +0.024 ALL AUROC (p = 0.001) · +0.036 Enhancers (p = 0.017)",
              transform=ax2.transAxes, ha="left", va="top", fontsize=8.3, color=FT_TEXT, linespacing=1.35)
 
     handles = [
@@ -288,7 +288,7 @@ def render_chart1():
         fig,
         "Scaling laws emerge in human genetics once DNA LM representations are disentangled",
         "Sealed TraitGym AUROC on N = 4,200 non-coding complex-trait SNVs (unseen even chromosomes) vs. pretraining compute C ≈ 6·N·D",
-        "Source: Official songlab/TraitGym published predictions (Panel A) and frozen mid-layer SAE SUTTON readouts across 14 multi-species checkpoints (Panel B). Error bars = ±1 cluster-bootstrap SE.",
+        "Source: Official songlab/TraitGym published predictions (Panel A) and frozen mid-layer SAE SUTTON readouts across 14 multi-species checkpoints (Panel B). *Evo 2 20B = block 19 (~20B active) of Evo 2 40B. Error bars = ±1 cluster-bootstrap SE.",
         left=0.055, top=0.968, bottom=0.015,
     )
     fig.subplots_adjust(left=0.068, right=0.975, top=0.700, bottom=0.145, wspace=0.07)

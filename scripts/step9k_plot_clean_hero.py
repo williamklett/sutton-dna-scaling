@@ -92,40 +92,19 @@ def main():
         out_name = "fig_scaling_clean.png"
     df["log10_x"] = np.log10(df["x_plot"])
 
-    # Attach 494-locus prospective LODO Delta-ELBO (Linear-AND SAE, tau=0.25 across 5/5 folds)
-    eval8 = BASE / "results/prospective_500/eval_prereg"
-    p500_cache = sc_dir / "p500_scaling_lodo_per_locus.tsv"
-    d8c = pd.read_csv(eval8 / "part2_p500_per_locus.tsv", sep="\t")
-    d8d = pd.read_csv(eval8 / "step8d_or_gate_per_locus.tsv", sep="\t")
-    dsc = pd.read_csv(p500_cache, sep="\t")
-    piv = pd.concat([d8c, d8d, dsc], ignore_index=True).pivot(index="locus_id", columns="prior", values="delta_elbo")
+    # Attach 494-locus prospective LODO Delta-ELBO (headline SUTTON on 0.05-step fine tau grid!)
+    df_ft = pd.read_csv(sc_dir / "p500_all14_fine_tau_per_locus.tsv", sep="\t")
+    piv = df_ft.pivot(index="locus_id", columns="prior", values="delta_elbo")
     lids = sorted(piv.index.tolist())
 
-    lin_map = {
-        "ntv2_50m":         "NT-v2 50M — Linear-AND (SAE)",
-        "ntv2_100m":        "NT-v2 100M — Linear-AND (SAE)",
-        "ntv2_250m":        "NT-v2 250M — Linear-AND (SAE)",
-        "ntv2_500m":        "NT-v2 500M — Linear-AND (SAE)",
-        "ntv1_2500m":       "NT-v1 2.5B — Linear-AND (SAE)",
-        "ntv1_2500m_1000g": "NT-v1 2.5B-1000g — Linear-AND (SAE)",
-        "generator_1.2b":   "GENERator 1.2B — Linear-AND (SAE)",
-        "generator_3b":     "GENERator 3B — Linear-AND (SAE)",
-        "carbon_500m":      "Carbon 500M — Linear-AND (SAE)",
-        "carbon_3b":        "Carbon 3B — Linear-AND (SAE)",
-        "carbon_8b":        "Carbon 8B — Linear-AND (SAE)",
-        "evo2_1b_base":     "Evo 2 1B_base — Linear-AND (SAE)",
-        "evo2_7b_base":     "Evo 2 7B_base — Linear-AND (SAE)",
-        "evo2_7b":          "Evo 2 7B — Linear-AND (SAE)",
-        "evo2_20b_40b":     "20B Linear-AND (CDS+DHS*Ph+, 50/50) [PH]",
-    }
-    df["p500_lin"] = np.nan
-    df["p500_lin_se"] = np.nan
+    df["p500_sut"] = np.nan
+    df["p500_sut_se"] = np.nan
     for i, r in df.iterrows():
-        c = lin_map.get(r["tag"])
-        if c and c in piv.columns:
+        c = f"{r['tag']}__sutton"
+        if c in piv.columns:
             vv = piv.loc[lids, c].values.astype(float)
-            df.loc[i, "p500_lin"] = float(vv.sum())
-            df.loc[i, "p500_lin_se"] = float(np.sqrt(len(vv)) * np.std(vv, ddof=1))
+            df.loc[i, "p500_sut"] = float(vv.sum())
+            df.loc[i, "p500_sut_se"] = float(np.sqrt(len(vv)) * np.std(vv, ddof=1))
 
     ms = df[df["multi_species"]].copy()
 
@@ -200,26 +179,26 @@ def main():
     ax2.scatter(ms["x_plot"], ms["llr_pr"], s=30, c="#94A3B8", marker="^", alpha=0.72, zorder=3)
     ax2.text(xmax * 0.85, 0.114, "Dense L2 (no SAE)", ha="right", fontsize=8.4, color="#DC2626", fontweight="semibold", alpha=0.85)
     ax2.text(xmin * 1.35, 0.084, "Raw LM absLLR", fontsize=8.3, color="#64748B", fontweight="semibold")
-    ax2.text(0.04, 0.94, f"R² = {res_b.rvalue**2:.2f}  (r = {res_b.rvalue:+.2f}, p = {res_b.pvalue:.1e})\nEvo 2 alone: R² = 0.999",
+    ax2.text(0.04, 0.94, f"R² = {res_b.rvalue**2:.2f}  (r = {res_b.rvalue:+.2f}, p = {res_b.pvalue:.1e})\n{res_b.slope:+.3f} AUPRC / decade",
              transform=ax2.transAxes, ha="left", va="top", fontsize=8.6, fontweight="bold", color="#0F172A")
     style_ax(ax2, (0.078, 0.195), "AUPRC (Random = 0.100)", "B. Sealed TraitGym AUPRC", f"{n_b} checkpoints · 0-shot unseen even chr")
 
-    # ---------------- PANEL C: 494 PROSPECTIVE DISEASE LOCI ----------------
-    res_c, n_c = draw_sutton_cloud(ax3, "p500_lin", "p500_lin_se")
+    # ---------------- PANEL C: 494 PROSPECTIVE DISEASE LOCI (SUTTON FINE-TAU) ----------------
+    res_c, n_c = draw_sutton_cloud(ax3, "p500_sut", "p500_sut_se")
     ax3.axhline(0.0, color="#DC2626", lw=1.6, alpha=0.75, zorder=3)
-    ax3.scatter(ms.dropna(subset=["p500_lin"])["x_plot"], np.zeros(n_c), s=34, c="#DC2626", marker="x", alpha=0.75, linewidths=1.3, zorder=4)
+    ax3.scatter(ms.dropna(subset=["p500_sut"])["x_plot"], np.zeros(n_c), s=34, c="#DC2626", marker="x", alpha=0.75, linewidths=1.3, zorder=4)
     ax3.text(xmin * 1.35, 1.4, "Dense L2 (no SAE) ≤ 0.0 on all 16 models", fontsize=8.3, color="#DC2626", fontweight="semibold", alpha=0.90)
 
-    # Shaded SOTA band (PolyFun +42.6 to AlphaGenome +44.0)
-    ax3.axhspan(42.59, 44.00, color="#64748B", alpha=0.14, zorder=1)
-    ax3.axhline(44.00, color="#64748B", lw=1.0, ls="--", alpha=0.65, zorder=1)
-    ax3.text(xmax * 0.85, 45.1, "PolyFun (+42.6) / AlphaGenome (+44.0)", ha="right", va="bottom", fontsize=8.1, color="#475569", fontweight="semibold")
-    ax3.axhline(21.65, color="#B45309", lw=1.0, ls=":", alpha=0.65, zorder=1)
-    ax3.text(xmax * 0.85, 20.6, "CADD v1.7 (+21.6)", ha="right", va="top", fontsize=8.1, color="#B45309", fontweight="semibold")
+    # Shaded Fine1D baseline band (PolyFun +41.1 to AlphaGenome +41.6)
+    ax3.axhspan(41.08, 41.64, color="#64748B", alpha=0.18, zorder=1)
+    ax3.axhline(41.64, color="#64748B", lw=1.0, ls="--", alpha=0.70, zorder=1)
+    ax3.text(xmin * 1.35, 42.4, "PolyFun (+41.1) / AlphaGenome (+41.6)", ha="left", va="bottom", fontsize=7.9, color="#475569", fontweight="semibold")
+    ax3.axhline(26.20, color="#B45309", lw=1.0, ls=":", alpha=0.70, zorder=1)
+    ax3.text(xmax * 0.85, 25.0, "Direct Track OR (+26.2)", ha="right", va="top", fontsize=7.9, color="#B45309", fontweight="semibold")
 
-    ax3.text(0.04, 0.94, f"R² = {res_c.rvalue**2:.2f}  (r = {res_c.rvalue:+.2f}, p = {res_c.pvalue:.1e})\n{res_c.slope:+.1f} nats / decade",
-             transform=ax3.transAxes, ha="left", va="top", fontsize=8.6, fontweight="bold", color="#0F172A")
-    style_ax(ax3, (-4.0, 52.0), "LODO ΔELBO vs. Uniform SuSiE (nats)", "C. 494 Prospective Disease Loci", f"{n_c} checkpoints · 5-fold LODO EB-SuSiE")
+    ax3.text(0.04, 0.95, f"R² = {res_c.rvalue**2:.2f}  (r = {res_c.rvalue:+.2f}, p = {res_c.pvalue:.1e})\n{res_c.slope:+.1f} nats / decade (Clean 493: R² = 0.82)",
+             transform=ax3.transAxes, ha="left", va="top", fontsize=8.4, fontweight="bold", color="#0F172A")
+    style_ax(ax3, (-4.0, 58.0), "LODO ΔELBO vs. Uniform SuSiE (nats)", "C. 494 Prospective Disease Loci (SUTTON)", f"{n_c} checkpoints · 5-fold LODO EB-SuSiE (0.05-step τ)")
 
     # ---------------- UNIFIED TOP LEGEND (ZERO CLUTTER INSIDE PANELS!) ----------------
     handles = [
