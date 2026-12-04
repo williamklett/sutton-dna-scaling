@@ -24,19 +24,25 @@ def latex_to_html_math(expr: str) -> str:
     s = s.replace(r"\,", "&#8239;").replace(r"\;", "&#8201;").replace(r"\qquad", "&emsp;&emsp;").replace(r"\quad", "&emsp;")
     s = s.replace(r"\!", "").replace(r"\left", "").replace(r"\right", "").replace(r"\big", "")
 
-    # Expand \text, \operatorname, \mathbf, \overline, \bar BEFORE \frac so nested braces flatten cleanly!
+    # Expand \text, \operatorname, \mathbf, \overline, \bar, \hat, norms BEFORE ^/_ and \frac so nested braces flatten cleanly!
     s = re.sub(r"\\text\{([^{}]+)\}", r'<span class="rm">\1</span>', s)
     s = re.sub(r"\\operatorname\{([^{}]+)\}", r'<span class="op">\1</span>', s)
     s = re.sub(r"\\mathbf\{([^{}]+)\}", r"<b>\1</b>", s)
     s = re.sub(r"\\boldsymbol\{([^{}]+)\}", r"<b>\1</b>", s)
     s = re.sub(r"\\overline\{([^{}]+)\}", r'<span class="ovl">\1</span>', s)
     s = re.sub(r"\\bar\{([^{}]+)\}", r'<span class="ovl">\1</span>', s)
+    s = re.sub(r"\\hat\{([^{}]+)\}", r"\1&#770;", s)
     s = re.sub(r"\\mathbb\{I\}", '<b class="rm">1</b>', s)
+    s = re.sub(r"\\mathbb\{1\}", '<b class="rm">1</b>', s)
     s = re.sub(r"\\mathbb\{R\}", '<b class="rm">R</b>', s)
+    s = re.sub(r"\\mathcal\{([A-Za-z]+)\}", r'<i>\1</i>', s)
+    for k, v in [(r"\lVert", "&#8214;"), (r"\rVert", "&#8214;"), (r"\lvert", "&#124;"), (r"\rvert", "&#124;"), (r"\|", "&#8214;")]:
+        s = s.replace(k, v)
 
-    # Superscripts & subscripts inside numerator/denominator before \frac so nested ^{...} doesn't break \frac
-    s = re.sub(r"\^\{([^{}]+)\}", r"<sup>\1</sup>", s)
-    s = re.sub(r"_\{([^{}]+)\}", r"<sub>\1</sub>", s)
+    # Superscripts & subscripts (looped for nested subscripts like _{j \in \mathcal{F}_{\text{reg}}})
+    for _ in range(3):
+        s = re.sub(r"\^\{([^{}]+)\}", r"<sup>\1</sup>", s)
+        s = re.sub(r"_\{([^{}]+)\}", r"<sub>\1</sub>", s)
     s = re.sub(r"\^([A-Za-z0-9\+\-])", r"<sup>\1</sup>", s)
     s = re.sub(r"_([A-Za-z0-9])", r"<sub>\1</sub>", s)
 
@@ -52,9 +58,12 @@ def latex_to_html_math(expr: str) -> str:
     repl = [
         (r"\arg\max", '<span class="op">argmax</span>'),
         (r"\max", '<span class="op">max</span>'),
+        (r"\exp", '<span class="op">exp</span>'),
+        (r"\log", '<span class="op">log</span>'),
         (r"\ln", '<span class="op">ln</span>'),
         (r"\sum", "&sum;"),
         (r"\approx", "&approx;"),
+        (r"\propto", "&prop;"),
         (r"\times", "&times;"),
         (r"\cdot", "&middot;"),
         (r"\pm", "&plusmn;"),
@@ -68,6 +77,7 @@ def latex_to_html_math(expr: str) -> str:
         (r"\Delta", "&Delta;"),
         (r"\alpha", "&alpha;"),
         (r"\tau", "&tau;"),
+        (r"\pi", "&pi;"),
         (r"\beta", "&beta;"),
         (r"\mu", "&mu;"),
         (r"\sigma", "&sigma;"),
@@ -372,7 +382,7 @@ figure.fig-block {
 }
 figure.fig-block img {
   max-width: 100%;
-  max-height: 4.15in;
+  max-height: 6.2in;
   width: auto;
   height: auto;
   object-fit: contain;
@@ -387,8 +397,13 @@ figure.fig-block figcaption {
   text-align: left;
   padding: 0 2pt;
 }
-.refs ul { list-style: none; padding-left: 0; font-size: 8.1pt; line-height: 1.33; }
-.refs li { padding-left: 14pt; text-indent: -14pt; margin-bottom: 2.0pt; }
+.refs ol { padding-left: 18pt; font-size: 7.5pt; line-height: 1.25; }
+.refs li { margin-bottom: 1.1pt; }
+.ext-data-start { page-break-before: always; break-before: page; }
+.ext-data-start table { font-size: 6.7pt; line-height: 1.24; }
+.ext-data-start th, .ext-data-start td { padding: 2.7pt 3.2pt; }
+.ext-data-start p { font-size: 8.3pt; line-height: 1.36; color: #374151; margin: 3pt 0 5pt 0; }
+.ext-data-start p code { font-size: 8.2pt; }
 """
 
 
@@ -405,10 +420,18 @@ def main():
         count=1,
         flags=re.S,
     )
-    # Wrap References list nicely
+    # Wrap References list nicely (supports both numbered <ol> and <ul>)
     body_html = re.sub(
-        r"(<h2>References</h2>\s*<ul>.*?</ul>)",
+        r"(<h2>References</h2>\s*<[ou]l>.*?</[ou]l>)",
         r'<div class="refs">\1</div>',
+        body_html,
+        count=1,
+        flags=re.S,
+    )
+    # Clean page break before Extended Data section
+    body_html = re.sub(
+        r"(<h2>Extended Data Tables</h2>.*)",
+        r'<div class="ext-data-start">\1</div>',
         body_html,
         count=1,
         flags=re.S,
@@ -423,12 +446,12 @@ def main():
 </head>
 <body>
   <div class="title-block">
-    <div class="kicker">Working Preprint Proof · Manuscript Draft v8</div>
+    <div class="kicker">Working Preprint Proof · Manuscript Draft v9 (NMI Format)</div>
     <h1 class="paper-title">{title}</h1>
     <div class="authors">William Klett</div>
     <div class="affil">Department of Electrical and Computer Engineering · Quantitative and Computational Biology (QCB 455) · Princeton University</div>
     <div class="meta-links">
-      December 3, 2026 &nbsp;·&nbsp; Code, frozen weights, &amp; full tables:
+      December 4, 2026 &nbsp;·&nbsp; Code, frozen weights, &amp; full tables:
       <a href="https://github.com/williamklett/sutton-dna-scaling">github.com/williamklett/sutton-dna-scaling</a>
     </div>
   </div>
