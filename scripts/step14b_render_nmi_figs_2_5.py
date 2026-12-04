@@ -304,27 +304,26 @@ def analyze_and_render():
     # FIGURE 2: 1B -> 20B* LINEAR & NONLINEAR MLPs vs SUTTON (IDENTICAL 0.05-STEP TAU!)
     # ==========================================================================
     setup_nmi_rc()
-    fig, (ax1, ax2, ax3) = plt.subplots(1, 3, figsize=(15.4, 4.9))
-    plt.subplots_adjust(wspace=0.26, top=0.82, bottom=0.14)
+    fig, (ax1, ax2, ax3) = plt.subplots(1, 3, figsize=(16.0, 4.9))
+    plt.subplots_adjust(wspace=0.30, top=0.82, bottom=0.14)
 
     df_e2 = pd.DataFrame(summary_exp2).set_index("method")
     # 2-point trajectory series (1B -> 20B*) for Panel a (All 494), Panel b (NC 449), Panel c (CD 45)
     traj_specs = [
-        ("SUTTON (65K SAE, Bayes-OR)",     "SUTTON (65K SAE)",         C_NAVY,   "o", "-",  2.6, 8.0),
-        ("NC SAE solo (65K SAE, Track 2)", "NC SAE solo (65K SAE)",    C_TEAL,   "s", "--", 2.0, 6.5),
-        ("MLP-2048 Static (OR)",           "MLP-2048 Static",          C_VIOLET, "D", "-",  1.9, 6.2),
-        ("Res-MLP-1024 Static (OR)",       "Res-MLP-1024 Static",      "#A855F7","^", "-.", 1.7, 6.0),
-        ("Res-MLP-1024 Prod-Δ (OR)",       "Res-MLP-1024 Prod-Δ",      C_ORANGE, "P", "-",  1.9, 6.8),
-        ("MLP-2048 Output-Δ (OR)",         "MLP-2048 Output-Δ",        "#EA580C","v", ":",  1.6, 6.0),
-        ("Linear Static (OR)",             "Linear Static",            C_SLATE,  "s", ":",  1.5, 5.5),
-        ("Linear 12D ⊥ CDS (OR)",          "Linear 12D (orth. CDS)",   "#64748B","x", ":",  1.5, 6.0),
-        ("Linear 1D Δh (OR)",              "Linear 1D Δh",             C_RED,    "x", "--", 1.8, 6.5),
+        ("SUTTON (65K SAE, Bayes-OR)",     "SUTTON (SAE)",            C_NAVY,   "o", "-",  2.6, 8.0),
+        ("NC SAE solo (65K SAE, Track 2)", "SUTTON Non-Coding",       C_TEAL,   "s", "--", 2.0, 6.5),
+        ("Res-MLP-1024 Static (OR)",       "Static Res-MLP-1024",     C_VIOLET, "^", "-",  1.9, 6.2),
+        ("MLP-2048 Static (OR)",           "Static MLP-2048",         "#A855F7","D", "-.", 1.7, 5.8),
+        ("Res-MLP-1024 Prod-Δ (OR)",       "Perturb MLP (Prod-Δ)",    C_ORANGE, "P", "-",  1.9, 6.8),
+        ("Res-MLP-1024 Output-Δ (OR)",     "Perturb MLP (Output-Δ)",  "#EA580C","v", ":",  1.7, 6.0),
+        ("Linear Static (OR)",             "Linear Static",           C_SLATE,  "s", ":",  1.6, 5.5),
+        ("Linear 1D Δh (OR)",              "Linear Δh",               C_RED,    "x", "--", 1.8, 6.5),
     ]
 
     panels_f2 = [
-        (ax1, "a", "All 494 tight-LD disease loci",    "elbo1b_all", "elbo20b_all", "494-locus ΔELBO (nats; 0.05-step τ)", True),
-        (ax2, "b", "449 non-coding disease loci (91%)", "elbo1b_nc",  "elbo20b_nc",  "449 NC loci ΔELBO (nats; 0.05-step τ)", False),
-        (ax3, "c", "45 coding loci (9% · positive ctrl)", "elbo1b_cd", "elbo20b_cd", "45 CD loci ΔELBO (nats; 0.05-step τ)", False),
+        (ax1, "a", "All 494 tight-LD disease loci",     "elbo1b_all", "elbo20b_all", "Fine-mapping ΔELBO (nats)", True),
+        (ax2, "b", "449 non-coding loci (91%)",         "elbo1b_nc",  "elbo20b_nc",  "Non-coding ΔELBO (nats)",   False),
+        (ax3, "c", "45 coding loci (9% · positive ctrl)","elbo1b_cd", "elbo20b_cd",  "Coding ΔELBO (nats)",       False),
     ]
     for ax, letter, title, c1, c20, ylab, is_all in panels_f2:
         clean_ax(ax, "y")
@@ -332,8 +331,8 @@ def analyze_and_render():
         ax.set_title(title, loc="left", fontweight="bold", pad=6)
         ax.axhline(0.0, color=C_AXIS, lw=0.9, zorder=1)
         ax.set_xticks([0, 1])
-        ax.set_xticklabels(["Evo 2 1B\n(d = 1,920)", "Evo 2 40B/20B*\n(d = 8,192)"], fontsize=9.5)
-        ax.set_xlim(-0.18, 1.52)
+        ax.set_xticklabels(["Evo 2 1B\n(d = 1,920)", "Evo 2 40B*\n(d = 8,192)"], fontsize=9.5)
+        ax.set_xlim(-0.18, 1.76)
         ax.set_ylabel(ylab)
 
         end_pts = []
@@ -367,8 +366,8 @@ def analyze_and_render():
         ax.set_ylim(ymin_p, ymax_p)
 
     handles, labels = ax1.get_legend_handles_labels()
-    fig.legend(handles, labels, loc="upper center", bbox_to_anchor=(0.5, 0.99), ncol=5,
-               columnspacing=1.1, handletextpad=0.4, fontsize=8.5)
+    fig.legend(handles, labels, loc="upper center", bbox_to_anchor=(0.5, 0.99), ncol=4,
+               columnspacing=1.2, handletextpad=0.45, fontsize=8.8)
     save_fig(fig, "nmi_fig2_mlp_controls.png")
     plt.close(fig)
 
@@ -418,37 +417,42 @@ def analyze_and_render():
     sub["am_max_fill"] = sub["am_max"].fillna(0.0)
 
     f5_specs = [
-        ("3-Way: AVI + GPN-M447 + SUTTON",       "Combo",    "Fine1D: 3-Way (AVI + GPN-M447 + SUTTON)",  "Fine1D: AVI + GPN-M447 (-LLR)", "three_way", "avi_gpn", "AVI+GPN"),
+        ("3-Way: AlphaGenome + GPN-Star + SUTTON","Combo",    "Fine1D: 3-Way (AVI + GPN-M447 + SUTTON)",  "Fine1D: AVI + GPN-M447 (-LLR)", "three_way", "avi_gpn", "AVI+GPN"),
         ("AlphaGenome AVI + SUTTON",             "Combo",    "Fine1D: AVI + SUTTON",                     "Fine1D: AlphaGenome AVI",       "avi_sutton","avi_phred","AVI"),
-        ("PolyFun BLF + SUTTON",                 "Combo",    "Fine1D: PolyFun + SUTTON",                 "Fine1D: PolyFun BLF",           "pf_sutton", "polyfun_log_snpvar_mean5","PolyFun"),
-        ("GPN-Star-M447 (−LLR) + SUTTON",        "Combo",    "GPN-M447 (-LLR) + SUTTON",                 "Fine1D: GPN-Star-M447 (-LLR)",  "gpn_sutton","gpn_nllr","GPN"),
-        ("SUTTON (Evo 2 40B/20B* SAE)",          "Ours",     "Fine1D: SUTTON (Evo 2 20B SAE)",           None,                            "sutton",    None, None),
-        ("AVI + GPN-Star-M447 (−LLR)",           "Baseline", "Fine1D: AVI + GPN-M447 (-LLR)",            None,                            "avi_gpn",   None, None),
+        ("PolyFun + SUTTON",                     "Combo",    "Fine1D: PolyFun + SUTTON",                 "Fine1D: PolyFun BLF",           "pf_sutton", "polyfun_log_snpvar_mean5","PolyFun"),
+        ("GPN-Star-M447 + SUTTON",               "Combo",    "GPN-M447 (-LLR) + SUTTON",                 "Fine1D: GPN-Star-M447 (-LLR)",  "gpn_sutton","gpn_nllr","GPN"),
+        ("SUTTON (Evo 2 40B* SAE)",              "Ours",     "Fine1D: SUTTON (Evo 2 20B SAE)",           None,                            "sutton",    None, None),
+        ("AlphaGenome + GPN-Star-M447",          "Baseline", "Fine1D: AVI + GPN-M447 (-LLR)",            None,                            "avi_gpn",   None, None),
         ("AlphaGenome AVI",                      "Baseline", "Fine1D: AlphaGenome AVI",                  None,                            "avi_phred", None, None),
-        ("PolyFun BLF (187 ann.)",               "Baseline", "Fine1D: PolyFun BLF",                      None,                            "polyfun_log_snpvar_mean5", None, None),
+        ("PolyFun (187 GWAS annot.)",            "Baseline", "Fine1D: PolyFun BLF",                      None,                            "polyfun_log_snpvar_mean5", None, None),
         ("Borzoi-SNIFF",                         "Baseline", "Borzoi-SNIFF",                             None,                            "sniff_log_snpvar_mean5", None, None),
         ("CADD v1.7",                            "Baseline", "CADD v1.7",                                None,                            "cadd_v17_phred", None, None),
-        ("Direct Track OR (even-chr mirror)",    "Control",  "Direct Track OR: Bayes-OR(CDS*Ph, Ph*DHS)",None,                            "track_or",  None, None),
-        ("GPN-Star-M447 (−LLR, 447-mammal)",     "Baseline", "Fine1D: GPN-Star-M447 (-LLR)",             None,                            "gpn_nllr",  None, None),
+        ("Direct annotation control",            "Control",  "Direct Track OR: Bayes-OR(CDS*Ph, Ph*DHS)",None,                            "track_or",  None, None),
+        ("GPN-Star-M447 (447-mammal)",           "Baseline", "Fine1D: GPN-Star-M447 (-LLR)",             None,                            "gpn_nllr",  None, None),
         ("AlphaMissense",                        "Baseline", "AlphaMissense (am_max)",                   None,                            "am_max_fill", None, None),
-        ("Evo 2 40B/20B* Dense L2 (no SAE)",     "Ablation", "Evo 2 20B* Dense L2 (no SAE)",             None,                            "dense_l2",  None, None),
+        ("Evo 2 40B* Dense L2 (no SAE)",         "Ablation", "Evo 2 20B* Dense L2 (no SAE)",             None,                            "dense_l2",  None, None),
     ]
 
-    rows5 = []
-    for lbl, cat, key, vs_k, scol, vs_scol, vs_lbl in f5_specs:
-        s = elbo[key]
-        ea, en, ec = float(s.sum()), float(s.loc[nc_lids].sum()), float(s.loc[cd_lids].sum())
-        _, pe = perm_p(s, elbo[vs_k]) if vs_k else (ea, np.nan)
-        ra, rn, rc, ap, rse, droc, proc = _cluster_boot_roc(sub, scol, vs_scol, n_boot=2000)
-        rows5.append(dict(label=lbl, cat=cat, elbo_all=ea, elbo_nc=en, elbo_cd=ec, p_elbo=pe,
-                          vs_lbl=vs_lbl, roc_all=ra, roc_nc=rn, roc_cd=rc, ap_all=ap, roc_se=rse, droc=droc, p_roc=proc))
-    df5 = pd.DataFrame(rows5)
-    df5.to_csv(EVAL / "step14b_nmi_fig5_data.tsv", sep="\t", index=False)
+    cache5 = EVAL / "step14b_nmi_fig5_data.tsv"
+    if cache5.exists() and len(pd.read_csv(cache5, sep="\t")) == len(f5_specs):
+        df5 = pd.read_csv(cache5, sep="\t")
+        df5["label"] = [r[0] for r in f5_specs]
+    else:
+        rows5 = []
+        for lbl, cat, key, vs_k, scol, vs_scol, vs_lbl in f5_specs:
+            s = elbo[key]
+            ea, en, ec = float(s.sum()), float(s.loc[nc_lids].sum()), float(s.loc[cd_lids].sum())
+            _, pe = perm_p(s, elbo[vs_k]) if vs_k else (ea, np.nan)
+            ra, rn, rc, ap, rse, droc, proc = _cluster_boot_roc(sub, scol, vs_scol, n_boot=2000)
+            rows5.append(dict(label=lbl, cat=cat, elbo_all=ea, elbo_nc=en, elbo_cd=ec, p_elbo=pe,
+                              vs_lbl=vs_lbl, roc_all=ra, roc_nc=rn, roc_cd=rc, ap_all=ap, roc_se=rse, droc=droc, p_roc=proc))
+        df5 = pd.DataFrame(rows5)
+        df5.to_csv(cache5, sep="\t", index=False)
 
     setup_nmi_rc()
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(14.8, 6.8), sharey=True,
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(15.0, 7.0), sharey=True,
                                    gridspec_kw={"width_ratios": [1.18, 1.0], "wspace": 0.08})
-    plt.subplots_adjust(top=0.88, bottom=0.11, left=0.22, right=0.98)
+    plt.subplots_adjust(top=0.845, bottom=0.10, left=0.24, right=0.98)
     y_pos = np.arange(len(df5))[::-1]
 
     # Stacked NC (lighter) + CD (darker) bars on Panel a!
@@ -462,7 +466,7 @@ def analyze_and_render():
 
     clean_ax(ax1, "x")
     add_panel_label(ax1, "a", x=-0.30, y=1.04)
-    ax1.set_title("494-locus fine-mapping ΔELBO (0.05-step τ)", loc="left", fontweight="bold", pad=6)
+    ax1.set_title("Prospective fine-mapping ΔELBO (494 loci)", loc="left", fontweight="bold", pad=6)
     ax1.axvline(0.0, color=C_DARK, lw=0.9, zorder=2)
     ax1.axhline(y_pos[3] - 0.5, color=C_AXIS, ls="--", lw=0.85, zorder=2)
     ax1.axhline(y_pos[4] - 0.5, color=C_AXIS, ls="--", lw=0.85, zorder=2)
@@ -480,7 +484,7 @@ def analyze_and_render():
             x_end = max(r.elbo_cd, r.elbo_all, 0.0)
 
         is_hi = r.cat in ("Ours", "Combo")
-        if r.vs_lbl:
+        if isinstance(r.vs_lbl, str) and len(r.vs_lbl) > 0 and np.isfinite(r.p_elbo):
             txt = f"{r.elbo_all:+.1f}  ({fmt_p_short(r.p_elbo)})"
         else:
             txt = f"{r.elbo_all:+.1f}"
@@ -512,7 +516,7 @@ def analyze_and_render():
         ax2.barh(yi, r.roc_all - 0.5, left=0.5, height=0.64, color=c_bar, alpha=0.88, edgecolor="#FFFFFF", lw=0.5, zorder=3)
         ax2.errorbar(r.roc_all, yi, xerr=1.96 * r.roc_se, fmt="none", ecolor=C_DARK, elinewidth=1.0, capsize=2.2, zorder=5)
         is_hi = r.cat in ("Ours", "Combo")
-        if r.vs_lbl:
+        if isinstance(r.vs_lbl, str) and len(r.vs_lbl) > 0 and np.isfinite(r.p_roc):
             txt = f"{r.roc_all:.3f} (Δ{r.droc:+.3f}, {fmt_p_short(r.p_roc)})"
         else:
             txt = f"{r.roc_all:.3f}"
@@ -533,7 +537,7 @@ def analyze_and_render():
         Patch(facecolor="#475569", label="Baselines: CD"),
         Patch(facecolor="#B45309", label="Direct annot. control"),
     ]
-    fig.legend(handles=leg_h, loc="upper center", bbox_to_anchor=(0.56, 0.985), ncol=4,
+    fig.legend(handles=leg_h, loc="upper center", bbox_to_anchor=(0.56, 0.995), ncol=4,
                columnspacing=1.1, handletextpad=0.45, fontsize=8.6)
     save_fig(fig, "nmi_fig5_finemapping.png")
     plt.close(fig)

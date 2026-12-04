@@ -203,7 +203,7 @@ def render_fig1():
     # Panel b
     ax2.set_ylim(0.445, 0.695)
     ax2.set_ylabel("Held-out TraitGym AUROC (N = 4,200)")
-    ax2.set_title("Disentangled SUTTON (0 GWAS labels)", loc="left", fontweight="bold", pad=6)
+    ax2.set_title("Disentangled SUTTON (no GWAS labels)", loc="left", fontweight="bold", pad=6)
     ax2.axhline(0.50, color=C_AXIS, lw=0.9, zorder=1)
     ax2.axhline(0.6174, color=C_GOLD, lw=1.1, ls=":", alpha=0.85, zorder=1)
     ax2.text(xmin * 1.4, 0.620, "CADD v1.7", ha="left", va="bottom", fontsize=8.5, color=C_GOLD, fontweight="bold")
@@ -232,7 +232,7 @@ def render_fig1():
                  arrowprops=dict(arrowstyle="<->", color=C_NAVY, lw=1.4), zorder=9)
     ax2.text(x40 * 0.65, 0.5*(y40_pub + y40_sut), "+0.069\n(p<5×10⁻⁴)", ha="right", va="center",
              fontsize=8.3, color=C_NAVY, fontweight="bold", linespacing=1.15)
-    ax2.annotate("Evo 2 40B/20B*\n0.628", (x40, y40_sut), xytext=(6, 10), textcoords="offset points",
+    ax2.annotate("Evo 2 40B*\n0.628", (x40, y40_sut), xytext=(6, 10), textcoords="offset points",
                  ha="right", va="bottom", fontsize=8.3, color=C_NAVY, fontweight="bold", linespacing=1.1)
 
     sp_s = stats.spearmanr(ms["log10_flops"].values, ms["sut_roc"].values).statistic
@@ -244,7 +244,7 @@ def render_fig1():
     # Panel c
     ax3.set_ylim(-11.0, 62.0)
     ax3.set_ylabel("494-locus fine-mapping ΔELBO (nats)")
-    ax3.set_title("Prospective tight-LD fine-mapping (0.05-step τ)", loc="left", fontweight="bold", pad=6)
+    ax3.set_title("Prospective GWAS fine-mapping (494 loci)", loc="left", fontweight="bold", pad=6)
     ax3.axhline(0.0, color=C_AXIS, lw=0.9, zorder=1)
     ax3.axhline(41.64, color=C_GOLD, lw=1.1, ls=":", alpha=0.85, zorder=1)
     ax3.axhline(41.08, color=C_TEAL, lw=1.0, ls="-.", alpha=0.70, zorder=1)
@@ -270,12 +270,12 @@ def render_fig1():
              fontsize=8.2, color=C_RED, fontweight="bold")
 
     y40_p = float(ms[ms["tag"] == "evo2_20b_40b"]["p500_fine"].iloc[0])
-    ax3.annotate("Evo 2 40B/20B*\n+45.1 nats", (x40, y40_p), xytext=(6, 8), textcoords="offset points",
+    ax3.annotate("Evo 2 40B*\n+45.1 nats", (x40, y40_p), xytext=(6, 8), textcoords="offset points",
                  ha="right", va="bottom", fontsize=8.2, color=C_NAVY, fontweight="bold", linespacing=1.1)
 
     ax3.text(0.03, 0.96,
              f"All 494 loci: R² = {res_p.rvalue**2:.2f}, {fmt_p_plain(res_p.pvalue)} (+{res_p.slope:.1f}/dec)\n"
-             f"Clean 493 loci: R² = {res_cl.rvalue**2:.2f}, {fmt_p_plain(res_cl.pvalue)}",
+             f"Excl. 1 multi-mode locus: R² = {res_cl.rvalue**2:.2f}, {fmt_p_plain(res_cl.pvalue)}",
              transform=ax3.transAxes, ha="left", va="top", fontsize=8.4, color=C_DARK, linespacing=1.32)
 
     handles = [
@@ -309,15 +309,15 @@ def render_fig3():
     # Panel a
     clean_ax(ax_a, "y")
     add_panel_label(ax_a, "a", x=-0.10, y=1.06)
-    ax_a.set_title("Enhancer readout ablation & Ti/Tv decoupling (Evo 2 40B/20B*)", loc="left", fontweight="bold", pad=6)
+    ax_a.set_title("Enhancer readout ablation & Ti/Tv decoupling (Evo 2 40B*)", loc="left", fontweight="bold", pad=6)
 
     steps = [
         ("Dense L2\n(no SAE)",       0.499, 0.761, C_RED),
         ("SAE L1\n(all 65K)",        0.444, 0.656, "#EA580C"),
         ("Linear SAE\n(|α·Δz|)",     0.553, 0.528, C_ORANGE),
-        ("Hard mask\n(signed)",      0.585, 0.578, "#0284C7"),
-        ("SAE-Mag\n(unsigned)",      0.629, 0.627, C_VIOLET),
-        ("Norm.\n(÷ u+m)",           0.668, 0.563, C_TEAL),
+        ("Mask\n(signed)",           0.585, 0.578, "#0284C7"),
+        ("Unsigned\n(SAE-Mag)",      0.629, 0.627, C_VIOLET),
+        ("Bg norm.\n(÷ u+m)",        0.668, 0.563, C_TEAL),
         ("SUTTON\n(+DHS wt)",        0.683, 0.541, C_NAVY),
         ("Ref-only\nSAE",            0.656, 0.536, "#64748B"),
         ("PhyloP+\n× DHS",           0.646, np.nan, "#94A3B8"),
@@ -337,7 +337,7 @@ def render_fig3():
     ax_a.set_ylim(0.40, 0.765)
     ax_a.set_ylabel("TraitGym Enhancers AUROC (N = 1,500)")
     ax_a.set_xticks(x)
-    ax_a.set_xticklabels([s[0] for s in steps], fontsize=7.9)
+    ax_a.set_xticklabels([s[0] for s in steps], fontsize=7.6)
 
     ax_a2 = ax_a.twinx()
     ax_a2.spines["top"].set_visible(False)
@@ -360,15 +360,15 @@ def render_fig3():
     order_m = ["Evo 2 1B_base", "Evo 2 7B_base", "Evo 2 7B (1M)", "Evo 2 40B/20B*"]
     sp = spec.set_index("model").loc[order_m].reset_index()
     xm = np.arange(len(sp))
-    xlabels_m = ["Evo 2 1B\n(d=1,920)", "Evo 2 7B\nbase\n(d=4,096)", "Evo 2 7B\n1M\n(d=4,096)", "Evo 2\n40B/20B*\n(d=8,192)"]
+    xlabels_m = ["Evo 2 1B\n(d=1,920)", "Evo 2 7B\nbase\n(d=4,096)", "Evo 2 7B\n1M\n(d=4,096)", "Evo 2\n40B*\n(d=8,192)"]
 
     l1 = ax_c.plot(xm, sp["nc_reg_cnt"], color=C_NAVY, marker="o", markersize=7.5, lw=2.3,
-                   label="Conserved NC-DHS latents (PhyloP≥0.3, w_dhs≥0.5)", zorder=5)
+                   label="Conserved accessible non-coding latents", zorder=5)
     for xi, yv in zip(xm, sp["nc_reg_cnt"]):
         ax_c.annotate(f"{int(yv)}", (xi, yv), xytext=(0, 7), textcoords="offset points",
                       ha="center", va="bottom", fontsize=9.0, fontweight="bold", color=C_NAVY)
     ax_c.set_ylim(60, 172)
-    ax_c.set_ylabel("Conserved NC-DHS latents (count)", color=C_NAVY)
+    ax_c.set_ylabel("Conserved accessible NC latents (count)", color=C_NAVY)
     ax_c.tick_params(axis="y", colors=C_NAVY)
     ax_c.set_xticks(xm)
     ax_c.set_xticklabels(xlabels_m, fontsize=8.5)
@@ -378,13 +378,13 @@ def render_fig3():
     ax_c2.spines["right"].set_color(C_ORANGE)
     ax_c2.tick_params(axis="y", colors=C_ORANGE, labelsize=9.0)
     l2 = ax_c2.plot(xm, sp["cds_dom_pct"], color=C_ORANGE, marker="s", markersize=7.0, lw=2.0, ls="--",
-                    label="CDS-dominant active latents (%)", zorder=4)
+                    label="Coding-dominant active latents (%)", zorder=4)
     for xi, yv in zip(xm, sp["cds_dom_pct"]):
         dy = -14 if xi > 0 else 7
         ax_c2.annotate(f"{yv:.1f}%", (xi, yv), xytext=(0, dy), textcoords="offset points",
                        ha="center", va="bottom" if dy > 0 else "top", fontsize=8.8, fontweight="bold", color=C_ORANGE)
     ax_c2.set_ylim(0, 31)
-    ax_c2.set_ylabel("CDS-dominant latents (% of active 65K)", color=C_ORANGE)
+    ax_c2.set_ylabel("Coding-dominant latents (% of active 65K)", color=C_ORANGE)
 
     lines_c = l1 + l2
     ax_c.legend(lines_c, [l.get_label() for l in lines_c], loc="upper center",
@@ -476,26 +476,22 @@ def render_fig4():
           ("−LLR", pm["me_easy_llr"].values, C_SLATE, "^", "--")]),
         (axes[1, 1], "d", "Mendelian Enhancers & Intronic (N = 150)", "AUROC", (0.42, 1.03), 0.50,
          [("SAE-Mag", pm["me_enh_regDom_mag_pure"].values, C_VIOLET, "o", "-"),
-          ("NC SAE-Mag", pm["me_enh_nc_dhs_mag"].values, C_TEAL, "s", "-."),
           ("Dense L2", pm["me_enh_dense_l2"].values, C_RED, "x", ":"),
           ("−LLR", pm["me_enh_llr"].values, C_SLATE, "^", "--")]),
 
-        (axes[2, 0], "e", "CAGI5 MPRA Promoters (4 elem., N = 782)", "Spearman ρ", (-0.12, 0.48), 0.0,
+        (axes[2, 0], "e", "CAGI5 MPRA Promoters (4 elements, N = 782)", "Spearman ρ", (-0.12, 0.48), 0.0,
          [("SAE-Mag", pm["mp_prom_regDom_mag_pure"].values, C_VIOLET, "o", "-"),
           ("SUTTON", pm["mp_prom_sutton_or"].values, C_NAVY, "s", "-."),
           ("Dense L2", pm["mp_prom_dense_l2"].values, C_RED, "x", ":")]),
         (axes[2, 1], "f", "CAGI5 MPRA Enhancers — Transitions (Ti, N = 552)", "Spearman ρ", (-0.15, 0.42), 0.0,
          [("SAE-Mag", pm["mp_enh_ti_regDom_mag_pure"].values, C_VIOLET, "o", "-"),
-          ("NC SAE-Mag", pm["mp_enh_ti_nc_dhs_mag"].values, C_TEAL, "s", "-."),
           ("Dense L2", pm["mp_enh_ti_dense_l2"].values, C_RED, "x", ":")]),
 
         (axes[3, 0], "g", "GTEx eQTL Promoters (N = 392)", "AUROC", (0.45, 0.635), 0.50,
          [("SUTTON", pm["gx_prom_sutton_or"].values, C_NAVY, "o", "-"),
-          ("NC SAE-Mag", pm["gx_prom_nc_dhs_mag"].values, C_TEAL, "s", "-."),
           ("Dense L2", pm["gx_prom_dense_l2"].values, C_RED, "x", ":")]),
         (axes[3, 1], "h", "GTEx eQTL Enhancers — Transversions (Tv, N = 360)", "AUROC", (0.44, 0.705), 0.50,
          [("SAE-Mag", pm["gx_enh_tv_regDom_mag_pure"].values, C_VIOLET, "o", "-"),
-          ("NC SAE-Mag", pm["gx_enh_tv_nc_dhs_mag"].values, C_TEAL, "s", "-."),
           ("Dense L2", pm["gx_enh_tv_dense_l2"].values, C_RED, "x", ":")]),
     ]
 
@@ -523,11 +519,11 @@ def render_fig4():
                        alpha=0.92, zorder=6)
             p_str = fmt_p_plain(res.pvalue) if res.pvalue < 0.05 else "n.s."
             v20 = yv[-1]
-            stat_lines.append((col, f"{name}: R²={res.rvalue**2:.2f} ({p_str}) · 20B*={v20:.3f}"))
+            stat_lines.append((col, f"{name}: R²={res.rvalue**2:.2f} ({p_str}) · 40B*={v20:.3f}"))
 
         for idx, (col, txt) in enumerate(stat_lines):
-            ax.text(0.025, 0.96 - idx * 0.112, txt, transform=ax.transAxes, ha="left", va="top",
-                    fontsize=8.2, color=col, fontweight="bold" if idx == 0 else "normal",
+            ax.text(0.025, 0.96 - idx * 0.115, txt, transform=ax.transAxes, ha="left", va="top",
+                    fontsize=8.4, color=col, fontweight="bold" if idx == 0 else "normal",
                     bbox=dict(facecolor="#FFFFFF", alpha=0.78, edgecolor="none", pad=0.8), zorder=9)
 
     axes[3, 0].set_xlabel("Pretraining compute, C ≈ 6ND (FLOPs)", labelpad=5)
@@ -535,18 +531,17 @@ def render_fig4():
 
     fig.text(0.28, 0.962, "Promoters & transcribed DNA", ha="center", va="bottom",
              fontsize=11.5, fontweight="bold", color=C_MUTED)
-    fig.text(0.74, 0.962, "Distal & proximal enhancers (Ti/Tv-stratified in f, h)", ha="center", va="bottom",
+    fig.text(0.74, 0.962, "Enhancers (Ti/Tv-stratified in f, h)", ha="center", va="bottom",
              fontsize=11.5, fontweight="bold", color=C_NAVY)
 
     leg_h = [
-        plt.Line2D([], [], color=C_NAVY,   marker="o", lw=1.8, markersize=6, label="SUTTON (norm. Track 1+2)"),
-        plt.Line2D([], [], color=C_VIOLET, marker="o", lw=1.8, markersize=6, label="SAE-Mag (unnorm. RegDom)"),
-        plt.Line2D([], [], color=C_TEAL,   marker="s", lw=1.5, ls="-.", markersize=5.5, label="NC SAE-Mag (unnorm. Track 2)"),
+        plt.Line2D([], [], color=C_NAVY,   marker="o", lw=1.8, markersize=6, label="SUTTON (normalized)"),
+        plt.Line2D([], [], color=C_VIOLET, marker="o", lw=1.8, markersize=6, label="SAE-Mag (unnormalized)"),
         plt.Line2D([], [], color=C_RED,    marker="x", lw=1.4, ls=":", markersize=6, label="Dense L2 (no SAE)"),
         plt.Line2D([], [], color=C_SLATE,  marker="^", lw=1.4, ls="--", markersize=5.5, label="Raw LM LLR / |LLR|"),
     ]
-    fig.legend(handles=leg_h, loc="upper center", bbox_to_anchor=(0.5, 0.946), ncol=5,
-               columnspacing=1.2, handletextpad=0.4, fontsize=8.8)
+    fig.legend(handles=leg_h, loc="upper center", bbox_to_anchor=(0.5, 0.946), ncol=4,
+               columnspacing=1.5, handletextpad=0.45, fontsize=9.0)
 
     save_fig(fig, "nmi_fig4_multitask_titv.png")
     plt.close(fig)

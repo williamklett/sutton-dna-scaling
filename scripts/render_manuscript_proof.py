@@ -19,8 +19,9 @@ PDF_DOCS = DOCS_DIR / "SUTTON_Manuscript_Proof_v2.pdf"
 def latex_to_html_math(expr: str) -> str:
     """Deterministic, zero-network LaTeX-to-HTML math formatter for all expressions in PAPER_DRAFT_v1."""
     s = expr.strip()
-    # Clean spacing & escaped underscores first
+    # Clean spacing, arrows, & escaped underscores first (BEFORE \right so \rightarrow is never split!)
     s = s.replace(r"\_", "&#95;")
+    s = s.replace(r"\rightarrow", "&rarr;").replace(r"\to", "&rarr;")
     s = s.replace(r"\,", "&#8239;").replace(r"\;", "&#8201;").replace(r"\qquad", "&emsp;&emsp;").replace(r"\quad", "&emsp;")
     s = s.replace(r"\!", "").replace(r"\left", "").replace(r"\right", "").replace(r"\big", "")
 
@@ -82,6 +83,9 @@ def latex_to_html_math(expr: str) -> str:
         (r"\mu", "&mu;"),
         (r"\sigma", "&sigma;"),
         (r"\rho", "&rho;"),
+        (r"\rightarrow", "&rarr;"),
+        (r"\to", "&rarr;"),
+        (r"\sim", "~"),
         (r"\dots", "&hellip;"),
         (r"\ldots", "&hellip;"),
         (r"\text{–}", "&ndash;"),
@@ -400,10 +404,10 @@ figure.fig-block figcaption {
 .refs ol { padding-left: 18pt; font-size: 7.5pt; line-height: 1.25; }
 .refs li { margin-bottom: 1.1pt; }
 .ext-data-start { page-break-before: always; break-before: page; }
-.ext-data-start table { font-size: 6.7pt; line-height: 1.24; }
-.ext-data-start th, .ext-data-start td { padding: 2.7pt 3.2pt; }
-.ext-data-start p { font-size: 8.3pt; line-height: 1.36; color: #374151; margin: 3pt 0 5pt 0; }
-.ext-data-start p code { font-size: 8.2pt; }
+.ext-data-start table { font-size: 6.45pt; line-height: 1.19; }
+.ext-data-start th, .ext-data-start td { padding: 2.25pt 2.9pt; }
+.ext-data-start p { font-size: 8.2pt; line-height: 1.34; color: #374151; margin: 3pt 0 5pt 0; }
+.ext-data-start p code { font-size: 8.0pt; }
 """
 
 
@@ -446,7 +450,7 @@ def main():
 </head>
 <body>
   <div class="title-block">
-    <div class="kicker">Working Preprint Proof · Manuscript Draft v9 (NMI Format)</div>
+    <div class="kicker">Working Preprint Proof · Manuscript Draft v10 (NMI Format)</div>
     <h1 class="paper-title">{title}</h1>
     <div class="authors">William Klett</div>
     <div class="affil">Department of Electrical and Computer Engineering · Quantitative and Computational Biology (QCB 455) · Princeton University</div>

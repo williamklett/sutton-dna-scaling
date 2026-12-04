@@ -1,8 +1,8 @@
 # Sparse Autoencoders Reveal Hidden Regulatory Scaling in Genomic Language Models
 
-Code, derived benchmark tables, manuscript figures, and proof PDF for **"Sparse Autoencoders Reveal Hidden Regulatory Scaling in Genomic Language Models"** (*Manuscript Draft v9, Nature Machine Intelligence format*).
+Code, derived benchmark tables, manuscript figures, and proof PDF for **"Sparse Autoencoders Reveal Hidden Regulatory Scaling in Genomic Language Models"** (*Manuscript Draft v10, Nature Machine Intelligence format*).
 
-- **Typeset Manuscript Proof (22 pages):** [`docs/SUTTON_Manuscript_Proof_v2.pdf`](docs/SUTTON_Manuscript_Proof_v2.pdf)
+- **Typeset Manuscript Proof (19 pages):** [`docs/SUTTON_Manuscript_Proof_v2.pdf`](docs/SUTTON_Manuscript_Proof_v2.pdf)
 - **Full Manuscript Markdown:** [`docs/PAPER_DRAFT_v1.md`](docs/PAPER_DRAFT_v1.md)
 
 > **Core finding:** Large genomic language models (gLMs) score exons and promoters accurately yet appear to collapse on distal enhancers without compute scaling. Decomposing frozen mid-layer activations with `BatchTopK` sparse autoencoders (SAEs) across **16 frozen DNA language models**—14 multi-species checkpoints spanning four architectures (`9×10¹⁹` to `2.2×10²⁴` FLOPs) plus two human-only controls—improves all `16/16` models on held-out even-chromosome non-coding GWAS variants and restores log-linear enhancer compute scaling (`R² = 0.65`, `p = 4.9×10⁻⁴`) with zero GWAS supervision. Operating purely on single sequences at inference, our two-track SAE readout (**SUTTON**) outperforms direct even-chromosome lookup of its odd-chromosome calibration annotations (`+45.1` vs. `+26.2` nats), matches `AlphaGenome AVI` (`+41.6`) and `PolyFun` (`+41.1`) solo across `494` tight-LD disease loci on a unified `0.05`-step $\tau$ grid, and drives a three-way consensus ensemble (`AlphaGenome + GPN-Star-M447 + SUTTON`) to `+62.7` nats (`p = 0.0011` over `AlphaGenome + GPN-Star`).
@@ -25,17 +25,17 @@ Code, derived benchmark tables, manuscript figures, and proof PDF for **"Sparse 
 
 ![Mechanistic enhancer ablation, held-out GWAS rescues, and Evo 2 latent specialization](figures/manuscript/fig2_sae_biology.png)
 
-- **Not a higher-rank enhancer subspace:** Decoder SVD across matched `n = 300` conserved latents in `Evo 2 40B/20B*` shows comparable near-orthogonal geometry for coding (`PR = 249.4`), promoter (`258.1`), and enhancer (`220.0`) features.
+- **Not a higher-rank enhancer subspace:** Decoder SVD across matched `n = 300` conserved latents in `Evo 2 40B\*` shows comparable near-orthogonal geometry for coding (`PR = 249.4`), promoter (`258.1`), and enhancer (`220.0`) features.
 - **Three dense interference mechanisms (`Dense L2 0.499 → SUTTON 0.683`):** Background shift masking (`>93%` of perturbed latents are unannotated background; `0.499 → 0.585`), linear sign cancellation (unsigned `loss + gain` rectification `0.585 → 0.629`), and `Ti/Tv` substitution-chemistry normalization (`is_tv` AUROC drops from `0.761 → 0.541`; `0.629 → 0.683`).
-- **Single-latent GWAS rescues & specialization:** Concrete held-out rescues (e.g., T2D `chr10:79205218` via `HNF1 14.7×` latent `F44705`, `#1/16` vs. `Dense L2 #11/16`; Prostate Cancer `chr2:63050708` via `CREB/ATF 75.9×` latent `F32310`, `#1/49` vs. `#22/49` despite `94.4%` sign cancellation), alongside threefold `CDS` compression (`23.5% → 8.3%`) and `+62.5%` growth in conserved non-coding DHS latents (`88 → 143`) from `Evo 2 1B` to `40B/20B*`.
+- **Single-latent GWAS rescues & specialization:** Concrete held-out rescues (e.g., T2D `chr10:79205218` via `HNF1 14.7×` latent `F44705`, `#1/16` vs. `Dense L2 #11/16`; Prostate Cancer `chr2:63050708` via `CREB/ATF 75.9×` latent `F32310`, `#1/49` vs. `#22/49` despite `94.4%` sign cancellation), alongside threefold `CDS` compression (`23.5% → 8.3%`) and `+62.5%` growth in conserved non-coding DHS latents (`88 → 143`) from `Evo 2 1B` to `40B\*`.
 
 ---
 
 ### 3. Identically Supervised Dense Linear & Nonlinear MLP Controls (`0.05`-Step τ Grid)
 
-![Linear and nonlinear MLP probes versus SUTTON from Evo 2 1B to 40B/20B*](figures/manuscript/fig3_mlp_controls.png)
+![Linear and nonlinear MLP probes versus SUTTON from Evo 2 1B to 40B\*](figures/manuscript/fig3_mlp_controls.png)
 
-- Evaluated on the **identical `0.05`-step $\tau$ grid** across `494` tight-LD loci from `Evo 2 1B` (`d = 1,920`) to `40B/20B*` (`d = 8,192`):
+- Evaluated on the **identical `0.05`-step $\tau$ grid** across `494` tight-LD loci from `Evo 2 1B` (`d = 1,920`) to `40B\*` (`d = 8,192`):
   - **45 coding loci (positive control):** Every linear and nonlinear dense probe scales cleanly (`+24.2` to `+30.9` nats), matching `SUTTON` (`+31.4`).
   - **449 non-coding loci:** All linear probes degrade with scale (`+1.0`, `−1.1`, `−6.5`; `p = 0.004–0.020`), nonlinear perturbation MLPs lag `SUTTON` (`+0.8` to `+6.4` NC; `MLP-2048 Output-Δ` `p = 0.044`, `Res-MLP Output-Δ` `p = 0.0073` All / `0.018` NC, `Res-MLP Prod-Δ NC solo` `+0.84` vs. `NC SAE solo +14.81`, `p = 0.0065`), and two-track static MLPs trail (`+8.05`–`+9.67` vs. `+13.72` NC; `+35.9`–`+37.8` vs. `+45.1` All).
 
@@ -64,8 +64,8 @@ Code, derived benchmark tables, manuscript figures, and proof PDF for **"Sparse 
 
 ```text
 ├── docs/
-│   ├── PAPER_DRAFT_v1.md                  # Full manuscript Draft v9 (NMI format, 5 figures, 1 main + 6 Extended Data tables)
-│   └── SUTTON_Manuscript_Proof_v2.pdf     # Typeset 22-page manuscript proof PDF
+│   ├── PAPER_DRAFT_v1.md                  # Full manuscript Draft v10 (NMI format, 5 figures, 1 main + 6 Extended Data tables)
+│   └── SUTTON_Manuscript_Proof_v2.pdf     # Typeset 19-page manuscript proof PDF
 ├── figures/
 │   ├── manuscript/                        # 5 final NMI-style manuscript figures (fig1–fig5)
 │   ├── poster/                            # Earlier conference poster figures
@@ -83,7 +83,7 @@ Code, derived benchmark tables, manuscript figures, and proof PDF for **"Sparse 
 │   ├── step13d_fast_fine_tau_mlps_and_missing.py # Unified 0.05-step tau EB-SuSiE for MLPs, AlphaMissense, Borzoi, CADD, 3-Way NC
 │   ├── step14a_render_nmi_figs_1_3_4.py   # Renders Figures 1, 2, & 4
 │   ├── step14b_render_nmi_figs_2_5.py     # Renders Figures 3 & 5 (unified 0.05-step tau + 2,000-bootstrap CIs)
-│   └── render_manuscript_proof.py         # Deterministic HTML -> 22-page PDF proof renderer
+│   └── render_manuscript_proof.py         # Deterministic HTML -> 19-page PDF proof renderer
 └── results/                               # Derived benchmark tables, Extended Data TSVs, & per-locus EB-SuSiE outputs
 ```
 
